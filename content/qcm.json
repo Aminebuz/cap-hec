@@ -5827,6 +5827,179 @@
      "explanation": "NEARLY = presque. NEAR = près de (lieu)."
     }
    ]
+  },
+  {
+   "id": "2026-11-29-aprem",
+   "created": "2026-11-29T14:15:00+01:00",
+   "title": "Dimanche après-midi : priorités, Partie 6 et adverbes pièges",
+   "theme": "Priorités + Partie 6 + thème 16 adverbes pièges",
+   "questions": [
+    {
+     "prompt": "The ------- documents must be returned by Friday.",
+     "options": [
+      "sign",
+      "signing",
+      "signed",
+      "signature"
+     ],
+     "answer": 2,
+     "explanation": "-ED : les documents signés (ils ont été signés)."
+    },
+    {
+     "prompt": "The market conditions this year have been extremely -------.",
+     "options": [
+      "challenged",
+      "challenging",
+      "challenge",
+      "challenger"
+     ],
+     "answer": 1,
+     "explanation": "-ING : les conditions POSENT un défi → challenging."
+    },
+    {
+     "prompt": "The factory must ------- with environmental laws.",
+     "options": [
+      "comply",
+      "adhere",
+      "respect",
+      "obey to"
+     ],
+     "answer": 0,
+     "explanation": "comply WITH."
+    },
+    {
+     "prompt": "Part-time staff are not ------- for the bonus program.",
+     "options": [
+      "eligible",
+      "entitled",
+      "able",
+      "allowed"
+     ],
+     "answer": 0,
+     "explanation": "eligible FOR. (entitled TO, allowed TO)."
+    },
+    {
+     "prompt": "Seldom ------- such positive feedback from customers.",
+     "options": [
+      "we receive",
+      "do we receive",
+      "we do receive",
+      "receive we"
+     ],
+     "answer": 1,
+     "explanation": "INVERSION après Seldom : do + sujet + base verbale."
+    },
+    {
+     "prompt": "[Partie 6] « To: All Staff. The annual performance reviews will take place (1) ___ next week. Managers have (2) ___ received the evaluation forms. (3) ___ Employees who have not (4) ___ completed their self-assessment should do so by Friday. Thank you, Human Resources » — (1)",
+     "options": [
+      "during",
+      "while",
+      "since",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "DURING + nom (next week)."
+    },
+    {
+     "prompt": "[Partie 6] « To: All Staff. The annual performance reviews will take place (1) ___ next week. Managers have (2) ___ received the evaluation forms. (3) ___ Employees who have not (4) ___ completed their self-assessment should do so by Friday. Thank you, Human Resources » — (2)",
+     "options": [
+      "yet",
+      "already",
+      "still",
+      "soon"
+     ],
+     "answer": 1,
+     "explanation": "ALREADY + present perfect affirmatif (ont déjà reçu)."
+    },
+    {
+     "prompt": "[Partie 6] « To: All Staff. The annual performance reviews will take place (1) ___ next week. Managers have (2) ___ received the evaluation forms. (3) ___ Employees who have not (4) ___ completed their self-assessment should do so by Friday. Thank you, Human Resources » — (3)",
+     "options": [
+      "Each review will last approximately 30 minutes.",
+      "The cafeteria will be closed on Monday.",
+      "Our sales increased in October.",
+      "Parking permits are available online."
+     ],
+     "answer": 0,
+     "explanation": "Phrase à insérer : elle précise les entretiens annoncés (durée), juste avant la consigne aux employés."
+    },
+    {
+     "prompt": "[Partie 6] « To: All Staff. The annual performance reviews will take place (1) ___ next week. Managers have (2) ___ received the evaluation forms. (3) ___ Employees who have not (4) ___ completed their self-assessment should do so by Friday. Thank you, Human Resources » — (4)",
+     "options": [
+      "already",
+      "yet",
+      "still",
+      "soon"
+     ],
+     "answer": 1,
+     "explanation": "have not YET completed (pas encore) : yet en phrase négative. Placé entre not et le participe, c'est un usage soutenu correct."
+    },
+    {
+     "prompt": "I can ------- hear you; could you speak louder?",
+     "options": [
+      "hard",
+      "hardly",
+      "harder",
+      "hardest"
+     ],
+     "answer": 1,
+     "explanation": "HARDLY = à peine (sens négatif)."
+    },
+    {
+     "prompt": "Mr. Chen arrived ------- for the meeting and missed the introduction.",
+     "options": [
+      "late",
+      "lately",
+      "later than",
+      "latest"
+     ],
+     "answer": 0,
+     "explanation": "LATE = en retard. LATELY = récemment."
+    },
+    {
+     "prompt": "Have you spoken to the client -------?",
+     "options": [
+      "late",
+      "lately",
+      "last",
+      "latest"
+     ],
+     "answer": 1,
+     "explanation": "LATELY = ces derniers temps (avec le present perfect)."
+    },
+    {
+     "prompt": "The CEO will arrive -------, so please wait in the lobby.",
+     "options": [
+      "short",
+      "shortly",
+      "shorter",
+      "shortest"
+     ],
+     "answer": 1,
+     "explanation": "SHORTLY = bientôt, sous peu."
+    },
+    {
+     "prompt": "The two companies work ------- together on the new project.",
+     "options": [
+      "close",
+      "closely",
+      "closer than",
+      "closest"
+     ],
+     "answer": 1,
+     "explanation": "CLOSELY = étroitement (work closely together)."
+    },
+    {
+     "prompt": "The audience consisted ------- of students and young professionals.",
+     "options": [
+      "most",
+      "mostly",
+      "almost",
+      "mostest"
+     ],
+     "answer": 1,
+     "explanation": "MOSTLY = principalement. MOST = la plupart (adjectif/pronom)."
+    }
+   ]
   }
  ]
 }
