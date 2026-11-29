@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Blocus d'Ormuz : 158 navires détournés",
+     "text": "Le commandement américain dit avoir frappé et immobilisé un vraquier qui se dirigeait vers l'Iran ; au total, 158 navires ont été détournés et 6 immobilisés. Téhéran menace de garder le détroit fermé.",
+     "why": "Le blocus naval est une arme économique : il coupe les revenus pétroliers de l'Iran.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Taïwan : élections locales partagées et retour du nucléaire ?",
+     "text": "Le KMT garde Taipei, New Taipei et Taoyuan ; le DPP remporte Taichung, Tainan et Kaohsiung (3 grandes villes chacun). Un référendum semble avoir annulé la politique « patrie sans nucléaire », en attente de confirmation officielle.",
+     "why": "Taïwan importe presque toute son énergie : revenir au nucléaire est un choix stratégique, notamment pour ses usines de puces.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Pétrole : -20 % sur le mois malgré les tensions",
+     "text": "Le Brent a clôturé vendredi à 95,44 $, en hausse sur la semaine (+3,1 %) mais en baisse de près de 20 % sur novembre. L'OPEP+ se réunit aujourd'hui et devrait maintenir ses objectifs de production au 1er trimestre 2027.",
+     "why": "Comparer les variations hebdomadaires et mensuelles évite les conclusions trop rapides.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
+    },
+    {
+     "cat": "Économie",
+     "title": "Faillite de la compagnie aérienne Norse Atlantic",
+     "text": "La compagnie low-cost norvégienne dépose le bilan ; la hausse du prix du kérosène liée à la guerre en Iran a pesé sur ses comptes.",
+     "why": "Le carburant est le premier coût variable d'une compagnie aérienne : les low-cost à faibles marges y sont très exposées.",
+     "source": "World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
+    },
+    {
+     "cat": "Économie",
+     "title": "Black Friday : des promotions pas si exceptionnelles",
+     "text": "Selon le Groundwork Collaborative, environ deux tiers des produits en promotion chez Amazon pour le Black Friday avaient déjà été affichés au même prix, ou moins cher, auparavant. Amazon conteste.",
+     "why": "Un prix « barré » ne prouve pas une bonne affaire : il faut comparer à l'historique des prix.",
+     "source": "World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Les agents d'achat IA bloqués par les commerçants",
+     "text": "Les agents d'OpenAI, Meta et Google rencontrent des obstacles chez Amazon et d'autres e-commerçants, ce qui pourrait freiner leur développement.",
+     "why": "Les plateformes protègent leur relation directe avec le client, source de données et de publicité.",
+     "source": "World in Summary",
+     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
+    }
+   ],
+   "history": [
+    {
+     "title": "29 novembre 1877 : Edison présente le phonographe",
+     "text": "Thomas Edison fait la démonstration de son phonographe, la première machine capable d'enregistrer et de restituer la voix humaine."
+    },
+    {
+     "title": "29 novembre 1972 : sortie de Pong",
+     "text": "Atari lance Pong, l'un des premiers jeux vidéo à succès commercial : le début d'une industrie qui pèse aujourd'hui plus que le cinéma."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "29 nov.",
+     "t": "Réunion de l'OPEP+ ; ton bilan de la semaine à 18 h"
+    },
+    {
+     "date": "1er déc.",
+     "t": "Point candidatures (calendriers)"
+    },
+    {
+     "date": "9 déc.",
+     "t": "Décision de la Fed"
+    },
+    {
+     "date": "16 déc.",
+     "t": "Créer ton dossier Sciences Po"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Pourquoi le prix du kérosène est-il crucial pour une compagnie low-cost ?",
+     "options": [
+      "Il est fixé par l'État",
+      "C'est son premier coût variable, et ses marges sont faibles",
+      "Les low-cost n'utilisent pas de kérosène",
+      "Il n'a aucun impact"
+     ],
+     "answer": 1,
+     "explanation": "Avec des marges faibles, une hausse du carburant peut faire basculer une compagnie dans le rouge."
+    },
+    {
+     "prompt": "Qui a inventé le phonographe en 1877 ?",
+     "options": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Les frères Lumière"
+     ],
+     "answer": 1,
+     "explanation": "Thomas Edison, première machine à enregistrer et restituer la voix."
+    },
+    {
+     "prompt": "Un produit affiché « -30 % » le jour du Black Friday est-il forcément une bonne affaire ?",
+     "options": [
+      "Oui, toujours",
+      "Non, il faut comparer avec l'historique des prix",
+      "Oui, si c'est sur Amazon",
+      "Non, les promotions sont illégales"
+     ],
+     "answer": 1,
+     "explanation": "Le prix de référence a pu être gonflé : seul l'historique des prix permet de juger."
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "items": [
     {
@@ -1545,130 +1661,6 @@
      ],
      "answer": 2,
      "explanation": "L'UNESCO, fondée le 16 novembre 1945, a son siège à Paris (place de Fontenoy)."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Trump, Xi et Poutine réunis à Shenzhen le 19 novembre",
-     "text": "Selon la Maison-Blanche, les trois dirigeants se retrouveront en marge du sommet de l'APEC à Shenzhen. La réduction des armes nucléaires est au programme, l'Iran sera abordé, mais pas l'Ukraine selon un responsable américain.",
-     "why": "Une rencontre à trois des puissances nucléaires majeures est rare : à suivre pour l'équilibre mondial.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-14-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : accord de principe sur un échange de prisonniers",
-     "text": "Des pourparlers organisés par les États-Unis à Abu Dhabi ont abouti à un accord de principe sur ce qui serait le plus grand échange de prisonniers de la guerre. À Moscou, Vladimir Poutine maintiendrait ses exigences sur quatre régions ukrainiennes. Les Européens doivent rejoindre le prochain cycle de discussions.",
-     "why": "Montre qu'on peut avancer sur l'humanitaire même quand le fond (les territoires) bloque.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-14-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Qatar et Turquie signent un pacte de défense mutuelle",
-     "text": "Les deux pays s'engagent à se défendre mutuellement, dans un Golfe sous tension autour du détroit d'Ormuz. L'ONU compte au moins 25 marins morts dans la zone depuis février.",
-     "why": "Les alliances régionales se recomposent quand la sécurité du Golfe est menacée.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-14-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Le pétrole recule, Wall Street finit la semaine en hausse",
-     "text": "Le Brent a clôturé vendredi à 95,84 $ (environ -2,5 % sur la semaine, deuxième baisse hebdomadaire d'affilée), le WTI à 88,56 $. L'AIE note que les stocks mondiaux de pétrole ont augmenté de 52 millions de barils en octobre. Le S&P 500 a perdu 0,4 % vendredi mais gagne 2,5 % sur la semaine.",
-     "why": "Des stocks qui montent = plus d'offre disponible, ce qui pèse sur les prix du baril.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-14-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Nvidia : semaine historique et résultats mardi",
-     "text": "Nvidia a subi la plus forte perte de capitalisation hebdomadaire jamais enregistrée. Harvey Jones devient le premier président du conseil d'administration, Colette Kress assure l'intérim de la direction, et trois commissions de la Chambre entendront Jensen Huang le 1er décembre. Les résultats trimestriels sont attendus mardi.",
-     "why": "Séparer président du conseil et directeur général est un principe classique de gouvernance d'entreprise.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-14-november-2026"
-    },
-    {
-     "cat": "Économie",
-     "title": "États-Unis : tous les vols au départ cloués au sol",
-     "text": "La FAA a stoppé tous les départs pendant environ cinq heures vendredi après une panne de télécommunications dans les centres de contrôle aérien. Au moins 600 vols ont été déroutés ; les autorités ne voient pas de signe de cyberattaque.",
-     "why": "Une première depuis janvier 2023 : la fragilité des infrastructures critiques a un coût économique direct.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-14-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Microsoft 365 rétabli, une faille dans les extensions de Cursor",
-     "text": "Microsoft 365 est revenu après deux jours de panne. Cursor a publié un rapport sur des extensions piégées introduites dans sa boutique via une clé de fournisseur volée : une attaque de la chaîne d'approvisionnement logicielle.",
-     "why": "La « supply chain » concerne aussi le logiciel : un seul maillon compromis peut toucher des milliers d'utilisateurs.",
-     "source": "Deep Gains",
-     "url": "https://deepgains.substack.com/p/morning-brief-saturday-november-14-aef"
-    }
-   ],
-   "history": [
-    {
-     "title": "15 novembre 1920 : la Société des Nations se réunit",
-     "text": "La première Assemblée de la SDN s'ouvre à Genève avec 41 pays. Elle échouera à empêcher la Seconde Guerre mondiale et l'ONU la remplacera en 1945."
-    },
-    {
-     "title": "15 novembre 1988 : le vol de la navette Bourane",
-     "text": "La navette spatiale soviétique fait deux tours de la Terre et atterrit seule, sans équipage, grâce à son pilote automatique. Ce sera son unique vol."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "Mardi 17 nov.",
-     "t": "Résultats trimestriels de Nvidia"
-    },
-    {
-     "date": "19 nov.",
-     "t": "Rencontre Trump – Xi – Poutine à Shenzhen (APEC)"
-    },
-    {
-     "date": "20 nov.",
-     "t": "Fin de la COP31"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Audition de Jensen Huang à la Chambre des représentants"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Où doivent se rencontrer Trump, Xi et Poutine le 19 novembre ?",
-     "options": [
-      "Genève",
-      "Shenzhen",
-      "Abu Dhabi",
-      "Moscou"
-     ],
-     "answer": 1,
-     "explanation": "À Shenzhen, en marge du sommet de l'APEC (Coopération économique Asie-Pacifique)."
-    },
-    {
-     "prompt": "Les stocks mondiaux de pétrole augmentent. Effet attendu sur le prix du baril ?",
-     "options": [
-      "Plutôt à la hausse",
-      "Plutôt à la baisse",
-      "Aucun effet",
-      "Il double"
-     ],
-     "answer": 1,
-     "explanation": "Plus d'offre disponible par rapport à la demande → pression à la baisse. Le Brent a d'ailleurs reculé deux semaines d'affilée."
-    },
-    {
-     "prompt": "Qui assure désormais la présidence du conseil d'administration de Nvidia ?",
-     "options": [
-      "Jensen Huang",
-      "Colette Kress",
-      "Harvey Jones",
-      "Lisa Su"
-     ],
-     "answer": 2,
-     "explanation": "Harvey Jones devient le premier président du conseil ; Colette Kress est directrice générale par intérim."
     }
    ]
   }

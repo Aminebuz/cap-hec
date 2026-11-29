@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "created": "2026-11-12T16:30:00",
@@ -5652,6 +5652,179 @@
      ],
      "answer": 1,
      "explanation": "INVERSION : Only when… → auxiliaire + sujet (can you)."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-matin",
+   "created": "2026-11-29T08:45:00+01:00",
+   "title": "Dimanche matin : priorités, inversions et adverbes pièges",
+   "theme": "Priorités + thème 15 inversions + thème 16 adverbes pièges",
+   "questions": [
+    {
+     "prompt": "The ------- terms of the agreement will be sent to you by email.",
+     "options": [
+      "revise",
+      "revising",
+      "revised",
+      "revision"
+     ],
+     "answer": 2,
+     "explanation": "-ED (sens passif) : les termes ont été révisés → the revised terms."
+    },
+    {
+     "prompt": "The new policy has had a ------- effect on employee morale.",
+     "options": [
+      "surprised",
+      "surprising",
+      "surprise",
+      "surprisingly"
+     ],
+     "answer": 1,
+     "explanation": "-ING : l'effet SURPREND → a surprising effect."
+    },
+    {
+     "prompt": "All visitors must ------- with the security procedures.",
+     "options": [
+      "comply",
+      "adhere",
+      "respect",
+      "obey to"
+     ],
+     "answer": 0,
+     "explanation": "comply WITH."
+    },
+    {
+     "prompt": "Full-time employees are ------- to health insurance.",
+     "options": [
+      "eligible",
+      "entitled",
+      "able",
+      "capable"
+     ],
+     "answer": 1,
+     "explanation": "be entitled TO (avoir droit à)."
+    },
+    {
+     "prompt": "------- the rain, the outdoor concert went ahead as planned.",
+     "options": [
+      "Although",
+      "Despite",
+      "Even though",
+      "Because"
+     ],
+     "answer": 1,
+     "explanation": "DESPITE + nom."
+    },
+    {
+     "prompt": "Ms. Grant's ------- to the team was greatly appreciated.",
+     "options": [
+      "dedicated",
+      "dedicate",
+      "dedication",
+      "dedicating"
+     ],
+     "answer": 2,
+     "explanation": "Possessif + NOM : dedication."
+    },
+    {
+     "prompt": "The supervisor insisted that every report ------- checked twice.",
+     "options": [
+      "is",
+      "be",
+      "was",
+      "been"
+     ],
+     "answer": 1,
+     "explanation": "RAPPEL : subjonctif passif → be checked."
+    },
+    {
+     "prompt": "Not only ------- the deadline, but she also exceeded expectations.",
+     "options": [
+      "she met",
+      "did she meet",
+      "she did meet",
+      "met she"
+     ],
+     "answer": 1,
+     "explanation": "INVERSION : Not only did + sujet + base verbale."
+    },
+    {
+     "prompt": "Rarely ------- the factory close during the summer.",
+     "options": [
+      "does",
+      "do",
+      "is",
+      "has"
+     ],
+     "answer": 0,
+     "explanation": "INVERSION après Rarely : does + sujet singulier (the factory) + base verbale."
+    },
+    {
+     "prompt": "------- it not been for your help, we would never have finished on time.",
+     "options": [
+      "Was",
+      "Were",
+      "Had",
+      "Should"
+     ],
+     "answer": 2,
+     "explanation": "INVERSION : Had it not been for = If it had not been for (sans ton aide). Structure figée type 3."
+    },
+    {
+     "prompt": "The shipment has ------- arrived, so we can start production.",
+     "options": [
+      "yet",
+      "already",
+      "still",
+      "soon"
+     ],
+     "answer": 1,
+     "explanation": "ADVERBES : already (déjà) avec le present perfect en phrase affirmative. yet = négatif/question."
+    },
+    {
+     "prompt": "We have not received the invoice -------.",
+     "options": [
+      "already",
+      "yet",
+      "still",
+      "soon"
+     ],
+     "answer": 1,
+     "explanation": "YET en fin de phrase négative (pas encore)."
+    },
+    {
+     "prompt": "The team ------- worked late to finish the project.",
+     "options": [
+      "hard",
+      "hardly",
+      "harder",
+      "hardest"
+     ],
+     "answer": 0,
+     "explanation": "HARD = dur (adverbe) ; HARDLY = à peine (sens négatif). « hardly worked » = ont à peine travaillé."
+    },
+    {
+     "prompt": "The new manager is ------- respected by her colleagues.",
+     "options": [
+      "high",
+      "highly",
+      "higher",
+      "height"
+     ],
+     "answer": 1,
+     "explanation": "HIGHLY + participe = très (highly respected). « high » = haut (sens physique)."
+    },
+    {
+     "prompt": "The project is ------- finished; only the final review remains.",
+     "options": [
+      "near",
+      "nearly",
+      "nearby",
+      "nearest"
+     ],
+     "answer": 1,
+     "explanation": "NEARLY = presque. NEAR = près de (lieu)."
     }
    ]
   }
