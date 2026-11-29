@@ -5794,7 +5794,7 @@
      "explanation": "YET en fin de phrase négative (pas encore)."
     },
     {
-     "prompt": "The team ------- worked late to finish the project.",
+     "prompt": "The team worked very ------- to finish the project on time.",
      "options": [
       "hard",
       "hardly",
@@ -5802,7 +5802,7 @@
       "hardest"
      ],
      "answer": 0,
-     "explanation": "HARD = dur (adverbe) ; HARDLY = à peine (sens négatif). « hardly worked » = ont à peine travaillé."
+     "explanation": "HARD = dur (adverbe : work hard). HARDLY = à peine (sens négatif) : « worked hardly » = ont à peine travaillé."
     },
     {
      "prompt": "The new manager is ------- respected by her colleagues.",
