@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "created": "2026-11-12T16:30:00",
@@ -5998,6 +5998,179 @@
      ],
      "answer": 1,
      "explanation": "MOSTLY = principalement. MOST = la plupart (adjectif/pronom)."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-matin",
+   "created": "2026-11-30T08:45:00",
+   "title": "QCM du matin – 30/11",
+   "theme": "Priorités + thème 16 adverbes pièges",
+   "questions": [
+    {
+     "prompt": "------- the delivery was delayed, the client renewed the contract.",
+     "options": [
+      "Because of",
+      "Even though",
+      "In spite of",
+      "Despite"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – Even though / although + PHRASE (sujet + verbe). Despite / in spite of + NOM."
+    },
+    {
+     "prompt": "Some of the equipment ------- damaged during the move.",
+     "options": [
+      "have been",
+      "are",
+      "was",
+      "were"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – Some of + INDÉNOMBRABLE (equipment) → verbe SINGULIER : was."
+    },
+    {
+     "prompt": "Both the marketing director and the sales manager ------- the conference next week.",
+     "options": [
+      "are attending",
+      "attends",
+      "is attending",
+      "has attended"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – Both A and B → PLURIEL ; next week + présent continu (futur planifié)."
+    },
+    {
+     "prompt": "The two firms have agreed to share customer data with -------.",
+     "options": [
+      "itself",
+      "others",
+      "one",
+      "each other"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – each other = l'un avec l'autre (réciproque)."
+    },
+    {
+     "prompt": "The new branch ------- by the mayor last Tuesday.",
+     "options": [
+      "was opened",
+      "is opening",
+      "opened",
+      "has been opened"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – « by the mayor » → PASSIF ; last Tuesday → prétérit : was opened."
+    },
+    {
+     "prompt": "The conference attracted more ------- 2,000 participants.",
+     "options": [
+      "of",
+      "as",
+      "than",
+      "to"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – more THAN + nombre."
+    },
+    {
+     "prompt": "The board recommended that the CFO ------- the budget before Friday.",
+     "options": [
+      "revise",
+      "to revise",
+      "revises",
+      "revised"
+     ],
+     "answer": 0,
+     "explanation": "RAPPEL subjonctif – recommend that + sujet + BASE VERBALE."
+    },
+    {
+     "prompt": "This year, the company received ------- complaints than last year.",
+     "options": [
+      "fewer",
+      "less",
+      "little",
+      "few"
+     ],
+     "answer": 0,
+     "explanation": "RAPPEL – FEWER + pluriel dénombrable + than."
+    },
+    {
+     "prompt": "Have you visited the new showroom -------?",
+     "options": [
+      "late",
+      "lately",
+      "latest",
+      "later"
+     ],
+     "answer": 1,
+     "explanation": "Thème 16 – lately = récemment (avec present perfect) ; late = en retard / tard."
+    },
+    {
+     "prompt": "Mr. Ortiz will be with you -------; please take a seat.",
+     "options": [
+      "shortness",
+      "shortly",
+      "shorter",
+      "short"
+     ],
+     "answer": 1,
+     "explanation": "Thème 16 – shortly = bientôt, sous peu. Short = court."
+    },
+    {
+     "prompt": "The renovation is ------- complete; only the painting remains.",
+     "options": [
+      "near",
+      "nearest",
+      "nearby",
+      "nearly"
+     ],
+     "answer": 3,
+     "explanation": "Thème 16 – nearly = presque. Near / nearby = près (lieu)."
+    },
+    {
+     "prompt": "Ms. Tanaka is a ------- qualified engineer with fifteen years of experience.",
+     "options": [
+      "high",
+      "higher",
+      "highly",
+      "height"
+     ],
+     "answer": 2,
+     "explanation": "Thème 16 – highly + adjectif = très (highly qualified, highly recommended). High = haut."
+    },
+    {
+     "prompt": "The manual was sent last week, but the team has ------- not read it.",
+     "options": [
+      "already",
+      "still",
+      "yet",
+      "ever"
+     ],
+     "answer": 1,
+     "explanation": "Thème 16 – has STILL not + pp = n'a toujours pas. Yet se place en fin de phrase (has not read it yet)."
+    },
+    {
+     "prompt": "The employees at the new branch are ------- recent graduates.",
+     "options": [
+      "utmost",
+      "most",
+      "mostly",
+      "almost"
+     ],
+     "answer": 2,
+     "explanation": "Thème 16 – mostly = principalement. Most = la plupart (most employees) ; almost = presque."
+    },
+    {
+     "prompt": "Please follow the safety instructions ------- to avoid accidents.",
+     "options": [
+      "closely",
+      "closed",
+      "closer",
+      "close"
+     ],
+     "answer": 0,
+     "explanation": "Thème 16 – closely = attentivement, de près. Close = proche."
     }
    ]
   }

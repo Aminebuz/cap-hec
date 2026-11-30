@@ -1,6 +1,138 @@
 {
  "days": [
   {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "cat": "Politique",
+     "title": "Espagne : la droite obtient la majorité absolue",
+     "text": "Aux législatives de dimanche, le PP arrive en tête avec 132 sièges (33 %) devant le PSOE (116). Vox passe de 33 à 52 sièges. Le bloc de droite dépasse les 176 sièges nécessaires à la majorité. La participation atteint 79,5 %, son deuxième plus haut niveau depuis le retour de la démocratie.",
+     "why": "La 4e économie de la zone euro bascule à droite, ce qui pèsera sur les débats européens (budget, immigration).",
+     "source": "Catalan News",
+     "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Duterte jugé à la CPI à partir d'aujourd'hui",
+     "text": "L'ancien président philippin comparaît devant la Cour pénale internationale pour crimes contre l'humanité, liés aux exécutions extrajudiciaires de sa « guerre contre la drogue ».",
+     "why": "C'est un test pour la CPI : peut-elle juger un ancien chef d'État pour des crimes commis pendant son mandat ?",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-69"
+    },
+    {
+     "cat": "Économie",
+     "title": "UE : pas d'accord sur le budget 2028-2034",
+     "text": "Les dirigeants européens ont quitté Bruxelles sans accord sur le prochain budget pluriannuel ni sur un prêt de 45 milliards d'euros à l'Ukraine. Ils se retrouveront les 17 et 18 décembre.",
+     "why": "Le cadre financier pluriannuel fixe les dépenses de l'UE pour 7 ans : agriculture, cohésion, défense.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/29/morning-briefing-november-29-2026"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Wall Street : plus de 5 % de hausse sur la semaine",
+     "text": "Le Nasdaq a gagné 2,31 % vendredi lors de la séance écourtée après Thanksgiving, et les trois grands indices américains ont pris plus de 5 % sur la semaine. Le Brent finit à 95,44 $, environ 20 % sous son pic d'octobre.",
+     "why": "Une séance écourtée a peu de volume : les mouvements y sont souvent plus amples.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/29/morning-briefing-november-29-2026"
+    },
+    {
+     "cat": "Économie",
+     "title": "Black Friday en ligne record aux États-Unis",
+     "text": "Selon Adobe, les Américains ont dépensé 13,1 milliards de dollars en ligne pour le Black Friday, un record en hausse de 11,1 %.",
+     "why": "Les dépenses de consommation représentent environ 70 % du PIB américain : le Black Friday sert de baromètre.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/29/morning-briefing-november-29-2026"
+    },
+    {
+     "cat": "Tech",
+     "title": "Des hackers utilisent l'IA pour accélérer leurs attaques",
+     "text": "Microsoft affirme que six groupes de pirates, dont Salt Typhoon, utilisent ARTEX, un outil d'IA qui accélère des attaques déjà connues.",
+     "why": "L'IA réduit le temps entre la découverte d'une faille et son exploitation : la cybersécurité devient un enjeu de vitesse.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/29/morning-briefing-november-29-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Malouines : le tribunal de la mer rejette la demande argentine",
+     "text": "Par 18 voix contre 3, le Tribunal international du droit de la mer refuse de suspendre le projet pétrolier Sea Lion (2,1 milliards de dollars), mené par Navitas Petroleum et Rockhopper Exploration.",
+     "why": "Le pétrole offshore ravive le contentieux de souveraineté entre Londres et Buenos Aires.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-69"
+    }
+   ],
+   "history": [
+    {
+     "title": "30 novembre 1966 : indépendance de la Barbade",
+     "text": "L'île des Caraïbes devient indépendante du Royaume-Uni ; elle deviendra une république en 2021, le même jour."
+    },
+    {
+     "title": "30 novembre 1999 : la « bataille de Seattle »",
+     "text": "Des dizaines de milliers de manifestants altermondialistes perturbent le sommet de l'OMC : un symbole de la contestation de la mondialisation."
+    },
+    {
+     "title": "30 novembre 2022 : lancement de ChatGPT",
+     "text": "OpenAI rend public son agent conversationnel, qui déclenche la course mondiale à l'IA générative."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "30 nov.",
+     "t": "Ouverture du procès Duterte à la CPI"
+    },
+    {
+     "date": "1er déc.",
+     "t": "Point candidatures (calendriers)"
+    },
+    {
+     "date": "9 déc.",
+     "t": "Décision de la Fed"
+    },
+    {
+     "date": "16 déc.",
+     "t": "Créer ton dossier Sciences Po"
+    },
+    {
+     "date": "17-18 déc.",
+     "t": "Sommet européen (budget, prêt à l'Ukraine)"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quel parti arrive en tête aux législatives espagnoles du 29 novembre ?",
+     "options": [
+      "Le PSOE",
+      "Le PP",
+      "Vox",
+      "Sumar"
+     ],
+     "answer": 1,
+     "explanation": "Le PP obtient 132 sièges ; avec Vox (52), la droite dépasse la majorité absolue de 176 sièges."
+    },
+    {
+     "prompt": "Devant quelle juridiction Rodrigo Duterte est-il jugé ?",
+     "options": [
+      "La Cour internationale de justice",
+      "La Cour pénale internationale",
+      "La Cour européenne des droits de l'homme",
+      "Un tribunal de Manille"
+     ],
+     "answer": 1,
+     "explanation": "La CPI (La Haye) juge des individus ; la CIJ règle des différends entre États."
+    },
+    {
+     "prompt": "Combien d'années couvre le cadre financier pluriannuel de l'UE ?",
+     "options": [
+      "3 ans",
+      "5 ans",
+      "7 ans",
+      "10 ans"
+     ],
+     "answer": 2,
+     "explanation": "Le prochain couvre 2028-2034, soit 7 ans."
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "items": [
     {
@@ -1537,130 +1669,6 @@
      ],
      "answer": 1,
      "explanation": "Environ 22 millions de personnes, via Maileva, filiale numérique du groupe La Poste."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : l'OTAN contre le Donbass ?",
-     "text": "Selon Volodymyr Zelensky, la délégation américaine a proposé à Abu Dhabi une adhésion à l'OTAN en échange d'un retrait ukrainien de tout le Donbass. Il soumettrait de tels termes à un référendum. Un document russe non officiel demande aussi que l'OTAN retire ses forces des pays entrés après 1997.",
-     "why": "Le cœur du conflit : territoires contre garanties de sécurité.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-15-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Sommet Trump – Xi – Poutine cette semaine",
-     "text": "La Maison-Blanche confirme une première rencontre à trois en marge de l'APEC à Shenzhen. L'Ukraine ne devrait pas y être discutée.",
-     "why": "Les trois premières puissances militaires réunies : un événement rare pour l'équilibre mondial.",
-     "source": "Deep Gains",
-     "url": "https://deepgains.substack.com/p/morning-brief-sunday-november-15-281"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Taïwan : manœuvres chinoises de grande ampleur",
-     "text": "Selon des responsables taïwanais cités par Reuters, la Chine a rassemblé plus de 100 navires dans le Pacifique occidental et autour de Taïwan début novembre, des exercices plus importants que les précédents. Pékin parle d'activité de routine.",
-     "why": "Taïwan produit l'essentiel des puces les plus avancées du monde : toute tension y touche l'économie mondiale.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-15-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "L'or chute, les taux américains montent",
-     "text": "L'once d'or est tombée à environ 3 852 $ jeudi, un plus bas depuis près d'un an, après environ 6 % de baisse en trois jours. L'inflation américaine des prix à la production atteint 6,5 % sur un an et le taux à 10 ans américain monte vers 5,15 %.",
-     "why": "Quand les taux montent, l'or (qui ne rapporte pas d'intérêts) devient moins attractif : c'est le coût d'opportunité.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-15-november-2026"
-    },
-    {
-     "cat": "Économie",
-     "title": "L'Italie inflige 887 millions de dollars d'amende à Meta",
-     "text": "L'autorité italienne sanctionne Meta pour l'accès aux photos des utilisateurs Android.",
-     "why": "L'Europe reste le régulateur le plus actif face aux géants du numérique.",
-     "source": "Deep Gains",
-     "url": "https://deepgains.substack.com/p/morning-brief-sunday-november-15-281"
-    },
-    {
-     "cat": "Tech",
-     "title": "SpaceX rattrape un Starship revenu de l'orbite",
-     "text": "Pour la première fois, SpaceX a récupéré un Starship de retour d'orbite.",
-     "why": "La réutilisation des fusées fait chuter le coût d'accès à l'espace.",
-     "source": "Deep Gains",
-     "url": "https://deepgains.substack.com/p/morning-brief-sunday-november-15-281"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Yémen : les forces gouvernementales reprennent un carrefour clé",
-     "text": "Appuyées par l'aviation saoudienne, les forces pro-gouvernementales ont repris le carrefour d'al Shatt le 13 novembre, un jour après l'avancée des Houthis. La coalition dit avoir intercepté deux missiles visant Riyad.",
-     "why": "Le Yémen est un front indirect de la rivalité entre l'Arabie saoudite et l'Iran.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-15-november-2026"
-    }
-   ],
-   "history": [
-    {
-     "title": "16 novembre 1945 : naissance de l'UNESCO",
-     "text": "37 pays signent à Londres l'acte constitutif de l'Organisation des Nations unies pour l'éducation, la science et la culture. Son siège est à Paris."
-    },
-    {
-     "title": "16 novembre 1532 : Pizarro capture Atahualpa",
-     "text": "À Cajamarca, le conquistador espagnol capture l'empereur inca avec moins de 200 hommes : le début de la chute de l'Empire inca."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "Mardi 17 nov.",
-     "t": "Résultats trimestriels de Nvidia"
-    },
-    {
-     "date": "18-19 nov.",
-     "t": "Sommet de l'APEC à Shenzhen, rencontre Trump – Xi – Poutine"
-    },
-    {
-     "date": "20 nov.",
-     "t": "Fin de la COP31"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Audition de Jensen Huang au Congrès"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Pourquoi l'or baisse-t-il quand les taux d'intérêt montent ?",
-     "options": [
-      "L'or devient plus rare",
-      "L'or ne rapporte pas d'intérêts : les obligations deviennent plus attractives",
-      "Les banques centrales interdisent l'or",
-      "Le dollar baisse toujours"
-     ],
-     "answer": 1,
-     "explanation": "C'est le coût d'opportunité : détenir de l'or, c'est renoncer aux intérêts d'une obligation, qui deviennent plus élevés."
-    },
-    {
-     "prompt": "Quel échange aurait été proposé à l'Ukraine à Abu Dhabi, selon Zelensky ?",
-     "options": [
-      "L'adhésion à l'UE contre la Crimée",
-      "L'adhésion à l'OTAN contre un retrait du Donbass",
-      "Un cessez-le-feu contre des sanctions levées",
-      "Des armes contre des élections"
-     ],
-     "answer": 1,
-     "explanation": "Selon Zelensky : OTAN contre retrait de tout le Donbass, qu'il soumettrait à référendum."
-    },
-    {
-     "prompt": "Où se trouve le siège de l'UNESCO ?",
-     "options": [
-      "Genève",
-      "New York",
-      "Paris",
-      "Londres"
-     ],
-     "answer": 2,
-     "explanation": "L'UNESCO, fondée le 16 novembre 1945, a son siège à Paris (place de Fontenoy)."
     }
    ]
   }
