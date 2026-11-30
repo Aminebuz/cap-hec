@@ -6173,6 +6173,179 @@
      "explanation": "Thème 16 – closely = attentivement, de près. Close = proche."
     }
    ]
+  },
+  {
+   "id": "2026-11-30-aprem",
+   "created": "2026-11-30T14:15:00",
+   "title": "QCM de l'après-midi – 30/11",
+   "theme": "Priorités + Partie 6 + mélange type examen",
+   "questions": [
+    {
+     "prompt": "The sales figures for the last quarter were very -------.",
+     "options": [
+      "encouragement",
+      "encouraged",
+      "encouraging",
+      "encourage"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – -ING = qui provoque l'effet (des chiffres encourageants). -ED = ce qu'une personne ressent."
+    },
+    {
+     "prompt": "All employees must adhere ------- the new dress code.",
+     "options": [
+      "for",
+      "with",
+      "to",
+      "on"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – adhere TO (mais comply WITH)."
+    },
+    {
+     "prompt": "Several investors are ------- in the new project.",
+     "options": [
+      "interest",
+      "interested",
+      "interests",
+      "interesting"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – une personne est interestED IN quelque chose."
+    },
+    {
+     "prompt": "All of the information in the report ------- accurate.",
+     "options": [
+      "were",
+      "have been",
+      "are",
+      "is"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – All of + INDÉNOMBRABLE (information) → singulier : is."
+    },
+    {
+     "prompt": "The meeting will go ahead ------- the director cannot attend.",
+     "options": [
+      "as though",
+      "as a result of",
+      "despite",
+      "even if"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – even if + phrase = même si. Despite / as a result of + nom."
+    },
+    {
+     "prompt": "[Partie 6] « To: All employees. Our office will move to the Harbor Tower building (1) ___ Monday, January 11. Movers will pack all equipment on Friday afternoon, so please (2) ___ your personal items from your desk by noon. (3) ___ Staff who have questions should contact the facilities team. We (4) ___ your cooperation during this transition. » — (1)",
+     "options": [
+      "during",
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 1,
+     "explanation": "ON + jour / date (on Monday, January 11)."
+    },
+    {
+     "prompt": "[Partie 6] « To: All employees. Our office will move to the Harbor Tower building (1) ___ Monday, January 11. Movers will pack all equipment on Friday afternoon, so please (2) ___ your personal items from your desk by noon. (3) ___ Staff who have questions should contact the facilities team. We (4) ___ your cooperation during this transition. » — (2)",
+     "options": [
+      "to remove",
+      "removing",
+      "remove",
+      "removed"
+     ],
+     "answer": 2,
+     "explanation": "Please + BASE VERBALE (impératif)."
+    },
+    {
+     "prompt": "[Partie 6] « To: All employees. Our office will move to the Harbor Tower building (1) ___ Monday, January 11. Movers will pack all equipment on Friday afternoon, so please (2) ___ your personal items from your desk by noon. (3) ___ Staff who have questions should contact the facilities team. We (4) ___ your cooperation during this transition. » — (3)",
+     "options": [
+      "The cafeteria menu changes every week.",
+      "The building was constructed in 1985.",
+      "Our sales grew by 10% last year.",
+      "Boxes and labels will be provided at the reception desk."
+     ],
+     "answer": 3,
+     "explanation": "Phrase à insérer : elle suit logiquement « retirez vos affaires » (cartons fournis pour les emballer)."
+    },
+    {
+     "prompt": "[Partie 6] « To: All employees. Our office will move to the Harbor Tower building (1) ___ Monday, January 11. Movers will pack all equipment on Friday afternoon, so please (2) ___ your personal items from your desk by noon. (3) ___ Staff who have questions should contact the facilities team. We (4) ___ your cooperation during this transition. » — (4)",
+     "options": [
+      "appreciate",
+      "appreciating",
+      "appreciation",
+      "appreciative"
+     ],
+     "answer": 0,
+     "explanation": "Après le sujet « We », il faut un VERBE conjugué : we appreciate."
+    },
+    {
+     "prompt": "Ms. Lopez, ------- team won the innovation award, will speak at the gala.",
+     "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (relatifs) – whose + nom = dont l'équipe."
+    },
+    {
+     "prompt": "If the shipment ------- on time, we would not have lost the client.",
+     "options": [
+      "arrives",
+      "arrived",
+      "has arrived",
+      "had arrived"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (conditionnels) – would have + pp → If + PLUS-QUE-PARFAIT (had arrived)."
+    },
+    {
+     "prompt": "The new laptop model is ------- than the previous one.",
+     "options": [
+      "lightly",
+      "lightest",
+      "lighter",
+      "more light"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (comparatifs) – adjectif court + -ER + than."
+    },
+    {
+     "prompt": "Should you ------- any assistance, please contact the front desk.",
+     "options": [
+      "required",
+      "requiring",
+      "requires",
+      "require"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (inversions) – Should + sujet + BASE VERBALE = si jamais vous avez besoin."
+    },
+    {
+     "prompt": "The contract ------- by both parties next week.",
+     "options": [
+      "will be signed",
+      "will sign",
+      "has signed",
+      "signed"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (passif) – « by both parties » + next week → passif futur : will be signed."
+    },
+    {
+     "prompt": "The number of applicants ------- increased significantly this year.",
+     "options": [
+      "have",
+      "are",
+      "has",
+      "were"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (accord) – THE number of → singulier (≠ A number of → pluriel)."
+    }
+   ]
   }
  ]
 }
