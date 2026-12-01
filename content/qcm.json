@@ -6519,6 +6519,179 @@
      "explanation": "Mélange (collocations) – conduct a survey / a study / an inspection."
     }
    ]
+  },
+  {
+   "id": "2026-12-01-aprem",
+   "created": "2026-12-01T14:15:00",
+   "title": "QCM de l'après-midi – 1/12",
+   "theme": "Priorités + Partie 6 + mélange type examen",
+   "questions": [
+    {
+     "prompt": "------- the hotel was fully booked, the manager found a room for the guest.",
+     "options": [
+      "Despite",
+      "Although",
+      "Due to",
+      "Regardless"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – Although + PHRASE. Despite / due to + nom ; regardless OF."
+    },
+    {
+     "prompt": "Some of the documents ------- missing from the file.",
+     "options": [
+      "has been",
+      "were",
+      "was",
+      "is"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – Some of + PLURIEL (documents) → verbe pluriel : were."
+    },
+    {
+     "prompt": "The two departments rarely communicate with -------.",
+     "options": [
+      "it",
+      "each other",
+      "other",
+      "itself"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – each other = l'un avec l'autre."
+    },
+    {
+     "prompt": "The board was ------- by the proposal.",
+     "options": [
+      "impressive",
+      "impressing",
+      "impression",
+      "impressed"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – -ED = ce qu'on ressent : impressED by. Impressive = qui impressionne."
+    },
+    {
+     "prompt": "All applicants must be eligible ------- employment in the EU.",
+     "options": [
+      "at",
+      "to",
+      "for",
+      "with"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – eligible FOR."
+    },
+    {
+     "prompt": "[Partie 6] « Dear Ms. Rivera, Thank you for your recent order. Unfortunately, the desk you ordered is (1) ___ out of stock. We expect to receive new inventory (2) ___ two weeks. (3) ___ We apologize for any inconvenience and (4) ___ your patience. » — (1)",
+     "options": [
+      "temporize",
+      "temporariness",
+      "temporarily",
+      "temporary"
+     ],
+     "answer": 2,
+     "explanation": "Adverbe devant un adjectif : temporarily out of stock."
+    },
+    {
+     "prompt": "[Partie 6] « Dear Ms. Rivera, Thank you for your recent order. Unfortunately, the desk you ordered is (1) ___ out of stock. We expect to receive new inventory (2) ___ two weeks. (3) ___ We apologize for any inconvenience and (4) ___ your patience. » — (2)",
+     "options": [
+      "between",
+      "within",
+      "among",
+      "since"
+     ],
+     "answer": 1,
+     "explanation": "WITHIN + durée = d'ici / dans un délai de."
+    },
+    {
+     "prompt": "[Partie 6] « Dear Ms. Rivera, Thank you for your recent order. Unfortunately, the desk you ordered is (1) ___ out of stock. We expect to receive new inventory (2) ___ two weeks. (3) ___ We apologize for any inconvenience and (4) ___ your patience. » — (3)",
+     "options": [
+      "In the meantime, you may cancel your order for a full refund.",
+      "Our company was founded twenty years ago.",
+      "The desk is available in three colors.",
+      "Please submit your job application online."
+     ],
+     "answer": 0,
+     "explanation": "Phrase à insérer : « In the meantime » relie l'attente de 2 semaines à une solution pour le client."
+    },
+    {
+     "prompt": "[Partie 6] « Dear Ms. Rivera, Thank you for your recent order. Unfortunately, the desk you ordered is (1) ___ out of stock. We expect to receive new inventory (2) ___ two weeks. (3) ___ We apologize for any inconvenience and (4) ___ your patience. » — (4)",
+     "options": [
+      "thankful",
+      "grateful",
+      "thank you for",
+      "thanks to"
+     ],
+     "answer": 2,
+     "explanation": "« We apologize… and thank you for your patience » : deux verbes coordonnés après We."
+    },
+    {
+     "prompt": "The seminar ------- by more than 200 people last month.",
+     "options": [
+      "has attended",
+      "attended",
+      "was attended",
+      "attends"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (passif) – by + agent ; last month → was attended."
+    },
+    {
+     "prompt": "This year's sales were ------- higher than last year's.",
+     "options": [
+      "most",
+      "more",
+      "much",
+      "very"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (comparatifs) – MUCH + comparatif (much higher). Jamais « very higher »."
+    },
+    {
+     "prompt": "Mr. Davis, ------- we hired last month, has already been promoted.",
+     "options": [
+      "which",
+      "what",
+      "whom",
+      "whose"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (relatifs) – whom = complément (we hired him)."
+    },
+    {
+     "prompt": "Neither the manager nor the employees ------- aware of the change.",
+     "options": [
+      "is",
+      "has been",
+      "were",
+      "was"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (accord) – neither… nor : le verbe s'accorde avec le sujet le plus proche (employees → were)."
+    },
+    {
+     "prompt": "The company decided ------- its headquarters to Lyon.",
+     "options": [
+      "to move",
+      "move",
+      "moving",
+      "moved"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (infinitif) – decide TO + verbe."
+    },
+    {
+     "prompt": "------- the new system, orders are processed twice as fast.",
+     "options": [
+      "Even though",
+      "Unless",
+      "So that",
+      "Thanks to"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (connecteurs) – Thanks to + NOM = grâce à. Les autres introduisent une phrase."
+    }
+   ]
   }
  ]
 }
