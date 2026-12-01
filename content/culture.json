@@ -1,6 +1,138 @@
 {
  "days": [
   {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Ormuz : une guerre des mines",
+     "text": "L'Iran affirme qu'un 3e pétrolier a heurté une mine près de l'île de Ghanam (non confirmé). L'armée américaine dit avoir détruit un drone naval iranien avant qu'il ne pose des mines. Depuis le 1er mars, 203 incidents maritimes ont été recensés.",
+     "why": "Environ un cinquième du pétrole mondial transite par Ormuz : chaque incident fait monter les primes d'assurance et le prix du fret.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : Zelensky prêt à geler le front",
+     "text": "Le président ukrainien se dit prêt à une pause des combats sur la ligne de contact, sans reconnaître les annexions russes. Dans la nuit, la Russie a lancé 139 drones ; des sous-stations électriques ont été touchées dans six régions.",
+     "why": "Un gel sans reconnaissance juridique ressemble au modèle coréen de 1953 : armistice, mais pas de paix.",
+     "source": "AND Magazine / The Boston Report",
+     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Espagne : Sánchez reconnaît sa défaite",
+     "text": "Après la victoire du bloc PP-Vox aux législatives, le Premier ministre socialiste a concédé. Le futur gouvernement dépend d'un vote d'investiture au Congrès.",
+     "why": "En régime parlementaire, gagner l'élection ne suffit pas : il faut une majorité pour investir le chef du gouvernement.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/30/morning-briefing-november-30-2026"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Pétrole : -20 % en novembre",
+     "text": "Le brut signe sa première baisse mensuelle en cinq mois : le Brent est vers 95 $ contre plus de 110 $ en octobre, à cause de la hausse des stocks. L'OPEP+ repousse sa décision sur les quotas 2027 au 6 juin 2027.",
+     "why": "Les stocks sont un indicateur clé : quand ils montent, l'offre dépasse la demande et le prix baisse.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
+    },
+    {
+     "cat": "Économie",
+     "title": "Cyber Monday : 15,1 milliards attendus",
+     "text": "Adobe prévoit un record de 15,1 milliards de dollars de ventes en ligne aux États-Unis (+6,2 %), après 13,1 milliards au Black Friday. Le trafic venu des assistants IA a doublé.",
+     "why": "L'IA devient un nouveau canal d'acquisition pour le e-commerce, à côté de Google et des réseaux sociaux.",
+     "source": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/30/morning-briefing-november-30-2026"
+    },
+    {
+     "cat": "Tech",
+     "title": "Nvidia convoqué par le Congrès",
+     "text": "Le PDG Jensen Huang sera auditionné à huis clos par trois commissions de la Chambre, puis publiquement jeudi par la commission bancaire du Sénat : comment des puces avancées sont-elles arrivées en Chine ?",
+     "why": "Les contrôles à l'export de puces sont l'arme principale de Washington dans la course technologique avec Pékin.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Groenland : accord de défense Danemark – États-Unis",
+     "text": "Le Parlement danois a approuvé (109-0) un accord qui modernise le pacte de 1951 : extension de la base de Pituffik, nouvelles zones de défense et participation au bouclier antimissile Golden Dome.",
+     "why": "L'Arctique devient stratégique : routes maritimes, ressources et proximité avec la Russie.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
+    }
+   ],
+   "history": [
+    {
+     "title": "1er décembre 1955 : Rosa Parks refuse de céder sa place",
+     "text": "À Montgomery (Alabama), son arrestation déclenche le boycott des bus, moment fondateur du mouvement des droits civiques."
+    },
+    {
+     "title": "1er décembre 1959 : signature du traité sur l'Antarctique",
+     "text": "Douze pays font du continent une zone de paix et de recherche scientifique, sans activité militaire."
+    },
+    {
+     "title": "1er décembre 2009 : entrée en vigueur du traité de Lisbonne",
+     "text": "Il crée la présidence stable du Conseil européen et le Haut représentant pour les affaires étrangères."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "1er déc.",
+     "t": "Point candidatures (calendriers) ce soir"
+    },
+    {
+     "date": "4 déc.",
+     "t": "Fin visée de ta certification HEC"
+    },
+    {
+     "date": "9 déc.",
+     "t": "Décision de la Fed"
+    },
+    {
+     "date": "11 déc.",
+     "t": "Fin du financement du gouvernement américain"
+    },
+    {
+     "date": "16 déc.",
+     "t": "Créer ton dossier Sciences Po"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Pourquoi le prix du pétrole a-t-il baissé en novembre malgré les tensions à Ormuz ?",
+     "options": [
+      "Les stocks ont augmenté",
+      "L'OPEP+ a fermé ses puits",
+      "Le dollar s'est effondré",
+      "La Chine a cessé d'importer"
+     ],
+     "answer": 0,
+     "explanation": "Des stocks en hausse signalent une offre supérieure à la demande."
+    },
+    {
+     "prompt": "Quel traité est entré en vigueur le 1er décembre 2009 ?",
+     "options": [
+      "Maastricht",
+      "Rome",
+      "Lisbonne",
+      "Nice"
+     ],
+     "answer": 2,
+     "explanation": "Le traité de Lisbonne a réformé les institutions de l'UE."
+    },
+    {
+     "prompt": "Pourquoi Jensen Huang (Nvidia) est-il convoqué par le Congrès ?",
+     "options": [
+      "Pour une fraude comptable",
+      "Parce que des puces avancées sont arrivées en Chine",
+      "Pour un projet de fusion",
+      "Pour des licenciements"
+     ],
+     "answer": 1,
+     "explanation": "Les contrôles à l'export visent à priver la Chine des puces d'IA les plus puissantes."
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "items": [
     {
@@ -1545,130 +1677,6 @@
      ],
      "answer": 1,
      "explanation": "Plus d'offre que de demande (excédent) → baisse des prix : environ -20 % pour le Brent sur le mois."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Trois porte-avions américains au Moyen-Orient",
-     "text": "Selon le New York Times, l'USS Theodore Roosevelt rejoint deux autres porte-avions américains dans la région. L'Iran a lancé dimanche une attaque de drones contre Bahreïn, la deuxième en trois jours. Le président du Parlement iranien dit Téhéran prêt « à la négociation ou à la guerre ».",
-     "why": "Trois porte-avions dans une même zone, c'est un signal militaire très fort de dissuasion.",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    },
-    {
-     "cat": "France",
-     "title": "Cyberattaque contre une filiale de La Poste : 22 millions de personnes touchées",
-     "text": "Une cyberattaque contre Maileva, filiale numérique du groupe La Poste, a compromis les données d'environ 22 millions de personnes.",
-     "why": "La cybersécurité est devenue un risque majeur pour les entreprises, et un coût (amendes RGPD, réputation).",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "L'Estonie fermera sa frontière avec la Russie le 1er décembre",
-     "text": "Tous les points de passage seront fermés après une tentative de sabotage déjouée contre une entreprise de défense. Par ailleurs, des forces navales européennes ont découvert qu'un pétrolier suspect de la « flotte fantôme » russe battait un faux pavillon.",
-     "why": "La « flotte fantôme » sert à contourner les sanctions sur le pétrole russe.",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    },
-    {
-     "cat": "Économie",
-     "title": "Canada et Chine : allègement des droits de douane",
-     "text": "Les deux pays ont conclu un accord d'allègement tarifaire et de nouveaux contrats commerciaux. Au Royaume-Uni, le chômage recule à 4,6 % sur juillet-septembre.",
-     "why": "Quand les relations avec Washington se tendent, ses partenaires diversifient leurs échanges.",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    },
-    {
-     "cat": "Tech",
-     "title": "Échec d'un lancement pour les satellites d'Amazon",
-     "text": "La fusée Vulcan d'United Launch Alliance n'a pas réussi à placer en orbite 40 satellites Amazon Leo (internet par satellite), à la suite d'une anomalie en vol.",
-     "why": "Amazon court derrière Starlink (SpaceX) : chaque échec retarde son réseau.",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    },
-    {
-     "cat": "Tech",
-     "title": "Voyager 1 à un « jour-lumière » de la Terre",
-     "text": "Le 18 novembre, la sonde lancée en 1977 sera à environ 25,9 milliards de km : un signal mettra 24 h à l'atteindre, 48 h aller-retour.",
-     "why": "L'objet humain le plus lointain jamais envoyé, toujours en contact après 49 ans.",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Gaza : appel à faire entrer 150 000 tentes",
-     "text": "L'Australie, le Canada, l'Italie et le Royaume-Uni demandent à Israël d'ouvrir les points de passage avant l'hiver ; les premières inondations aggravent la situation des déplacés.",
-     "why": "La crise humanitaire reste au cœur de la diplomatie régionale.",
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-16-2026/4126094"
-    }
-   ],
-   "history": [
-    {
-     "title": "17 novembre 1869 : inauguration du canal de Suez",
-     "text": "Conçu par Ferdinand de Lesseps, il relie la Méditerranée à la mer Rouge et évite le contournement de l'Afrique : environ 12 % du commerce mondial y passe aujourd'hui."
-    },
-    {
-     "title": "17 novembre 1989 : la « révolution de velours »",
-     "text": "Une manifestation étudiante à Prague lance le mouvement qui fait tomber en quelques semaines le régime communiste tchécoslovaque, sans violence ; Václav Havel devient président."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "Mardi 17 nov.",
-     "t": "Résultats trimestriels de Nvidia"
-    },
-    {
-     "date": "18-19 nov.",
-     "t": "Sommet de l'APEC à Shenzhen (Trump – Xi – Poutine)"
-    },
-    {
-     "date": "20 nov.",
-     "t": "Fin de la COP31"
-    },
-    {
-     "date": "1er déc.",
-     "t": "L'Estonie ferme sa frontière avec la Russie"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que relie le canal de Suez ?",
-     "options": [
-      "L'Atlantique et le Pacifique",
-      "La Méditerranée et la mer Rouge",
-      "La mer Noire et la Méditerranée",
-      "Le golfe Persique et l'océan Indien"
-     ],
-     "answer": 1,
-     "explanation": "Inauguré le 17 novembre 1869, il relie la Méditerranée à la mer Rouge."
-    },
-    {
-     "prompt": "À quoi sert la « flotte fantôme » russe ?",
-     "options": [
-      "Patrouiller en Arctique",
-      "Contourner les sanctions sur le pétrole",
-      "Transporter des touristes",
-      "Surveiller l'OTAN"
-     ],
-     "answer": 1,
-     "explanation": "Des pétroliers vieillissants, souvent sous faux pavillon, exportent le pétrole russe malgré les sanctions."
-    },
-    {
-     "prompt": "Combien de personnes sont touchées par la cyberattaque contre la filiale de La Poste ?",
-     "options": [
-      "2,2 millions",
-      "22 millions",
-      "220 000",
-      "220 millions"
-     ],
-     "answer": 1,
-     "explanation": "Environ 22 millions de personnes, via Maileva, filiale numérique du groupe La Poste."
     }
    ]
   }

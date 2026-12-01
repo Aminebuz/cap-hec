@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
   {
    "created": "2026-11-12T16:30:00",
@@ -6344,6 +6344,179 @@
      ],
      "answer": 2,
      "explanation": "Mélange (accord) – THE number of → singulier (≠ A number of → pluriel)."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-matin",
+   "created": "2026-12-01T08:45:00",
+   "title": "QCM du matin – 1/12",
+   "theme": "Priorités + MÉLANGE type examen",
+   "questions": [
+    {
+     "prompt": "Please refer to the ------- price in our last email.",
+     "options": [
+      "quotes",
+      "quoted",
+      "quote",
+      "quoting"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – -ED = sens passif : the quoted price (le prix qui a été indiqué)."
+    },
+    {
+     "prompt": "All suppliers are required to comply ------- the safety regulations.",
+     "options": [
+      "to",
+      "with",
+      "at",
+      "for"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – comply WITH (adhere TO)."
+    },
+    {
+     "prompt": "Both the CEO and the CFO ------- present at the press conference yesterday.",
+     "options": [
+      "was",
+      "has been",
+      "were",
+      "is"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – Both A and B → PLURIEL ; yesterday → prétérit : were."
+    },
+    {
+     "prompt": "The factory ------- in 1998 by the founder's father.",
+     "options": [
+      "built",
+      "was built",
+      "has been built",
+      "is built"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – « by the founder's father » → passif ; in 1998 → prétérit : was built."
+    },
+    {
+     "prompt": "Our company strives ------- the highest quality standards.",
+     "options": [
+      "maintaining",
+      "maintain",
+      "maintained",
+      "to maintain"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – strive TO + verbe (s'efforcer de)."
+    },
+    {
+     "prompt": "The ------- of the new software took three weeks.",
+     "options": [
+      "installs",
+      "installed",
+      "install",
+      "installation"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (nature des mots) – The + NOM + of."
+    },
+    {
+     "prompt": "By the end of next year, the company ------- three new stores.",
+     "options": [
+      "opens",
+      "has opened",
+      "will have opened",
+      "opened"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (temps) – By the end of + futur → futur antérieur : will have opened."
+    },
+    {
+     "prompt": "Mr. Kim prefers to review the contracts -------.",
+     "options": [
+      "himself",
+      "he",
+      "him",
+      "his"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (pronoms) – réfléchi d'insistance : lui-même."
+    },
+    {
+     "prompt": "The report must be submitted ------- Friday at 5 p.m.",
+     "options": [
+      "among",
+      "since",
+      "until",
+      "by"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (prépositions) – BY = date limite ; until = durée jusqu'à."
+    },
+    {
+     "prompt": "------- you complete the form, your request cannot be processed.",
+     "options": [
+      "Because",
+      "Although",
+      "Unless",
+      "If"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (connecteurs) – Unless = à moins que / si… ne… pas."
+    },
+    {
+     "prompt": "The manager agreed ------- the budget for the training program.",
+     "options": [
+      "increased",
+      "to increase",
+      "increasing",
+      "increase"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (infinitif) – agree TO + verbe."
+    },
+    {
+     "prompt": "------- employee must wear a badge in the building.",
+     "options": [
+      "Several",
+      "All",
+      "Every",
+      "Many"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (quantifieurs) – Every + nom SINGULIER (employee). All / many / several + pluriel."
+    },
+    {
+     "prompt": "The customers were ------- with the quick delivery.",
+     "options": [
+      "satisfied",
+      "satisfaction",
+      "satisfy",
+      "satisfying"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (participes) – une personne est satisfiED (elle ressent)."
+    },
+    {
+     "prompt": "The new procedure has ------- been implemented in all branches.",
+     "options": [
+      "ever",
+      "yet",
+      "still",
+      "already"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (adverbes) – has ALREADY been = a déjà été. Yet se met en fin de phrase négative/interrogative."
+    },
+    {
+     "prompt": "The company will ------- a survey to measure customer satisfaction.",
+     "options": [
+      "arrive",
+      "apply",
+      "conduct",
+      "attend"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (collocations) – conduct a survey / a study / an inspection."
     }
    ]
   }
