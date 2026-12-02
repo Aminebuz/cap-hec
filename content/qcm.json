@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
   {
    "created": "2026-11-12T16:30:00",
@@ -6690,6 +6690,179 @@
      ],
      "answer": 3,
      "explanation": "Mélange (connecteurs) – Thanks to + NOM = grâce à. Les autres introduisent une phrase."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-matin",
+   "created": "2026-12-02T08:45:00",
+   "title": "QCM du matin – 2/12",
+   "theme": "Priorités + MÉLANGE type examen",
+   "questions": [
+    {
+     "prompt": "Are you ------- in joining the finance committee?",
+     "options": [
+      "interest",
+      "interests",
+      "interested",
+      "interesting"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – une personne est interestED IN."
+    },
+    {
+     "prompt": "The renovation project cost more ------- $2 million.",
+     "options": [
+      "to",
+      "than",
+      "of",
+      "as"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – more THAN + nombre."
+    },
+    {
+     "prompt": "The new regulations ------- last month.",
+     "options": [
+      "introduce",
+      "introduced",
+      "were introduced",
+      "have introduced"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – les règles SUBISSENT l'action ; last month → passif prétérit : were introduced."
+    },
+    {
+     "prompt": "The CEO said that the company ------- a new branch the following year.",
+     "options": [
+      "will opened",
+      "opened",
+      "opening",
+      "would open"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – discours rapporté (said that…) : will → WOULD + base verbale."
+    },
+    {
+     "prompt": "Ms. Silva will ------- as head of marketing in January.",
+     "options": [
+      "take in",
+      "take off",
+      "take up",
+      "take over"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – take over = prendre la relève / reprendre un poste."
+    },
+    {
+     "prompt": "It is essential that every visitor ------- a badge at all times.",
+     "options": [
+      "wears",
+      "wearing",
+      "to wear",
+      "wear"
+     ],
+     "answer": 3,
+     "explanation": "RAPPEL subjonctif – it is essential that + sujet + BASE VERBALE."
+    },
+    {
+     "prompt": "The new policy will be applied ------- to all employees.",
+     "options": [
+      "equally",
+      "equal",
+      "equality",
+      "equalize"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (nature des mots) – adverbe qui modifie le verbe « be applied »."
+    },
+    {
+     "prompt": "Mr. Lee ------- for the company since 2015.",
+     "options": [
+      "works",
+      "has worked",
+      "is working",
+      "worked"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (temps) – since + date → present perfect."
+    },
+    {
+     "prompt": "The conference room, ------- was renovated last year, can hold 80 people.",
+     "options": [
+      "where",
+      "who",
+      "what",
+      "which"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (relatifs) – which = sujet pour une chose, après une virgule."
+    },
+    {
+     "prompt": "The museum will be closed ------- the holidays.",
+     "options": [
+      "beside",
+      "along",
+      "while",
+      "during"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (prépositions) – during + NOM ; while + phrase."
+    },
+    {
+     "prompt": "We look forward to ------- you at the annual meeting.",
+     "options": [
+      "seen",
+      "have seen",
+      "seeing",
+      "see"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (gérondif) – look forward TO + -ING (to est une préposition)."
+    },
+    {
+     "prompt": "The second quarter was ------- profitable as the first.",
+     "options": [
+      "as",
+      "such",
+      "more",
+      "so"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (comparatifs) – AS + adjectif + AS = aussi… que."
+    },
+    {
+     "prompt": "There is ------- time left before the deadline, so please hurry.",
+     "options": [
+      "many",
+      "few",
+      "several",
+      "little"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (quantifieurs) – LITTLE + indénombrable (time)."
+    },
+    {
+     "prompt": "Only after the contract was signed ------- the payment.",
+     "options": [
+      "sent they",
+      "they did send",
+      "they sent",
+      "did they send"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (inversions) – Only after… en tête → inversion : did + sujet + verbe."
+    },
+    {
+     "prompt": "If sales ------- next quarter, the company will hire more staff.",
+     "options": [
+      "increase",
+      "had increased",
+      "would increase",
+      "increased"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (conditionnels) – will dans la principale → If + PRÉSENT."
     }
    ]
   }
