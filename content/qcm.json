@@ -6865,6 +6865,179 @@
      "explanation": "Mélange (conditionnels) – will dans la principale → If + PRÉSENT."
     }
    ]
+  },
+  {
+   "id": "2026-12-02-aprem",
+   "created": "2026-12-02T14:15:00",
+   "title": "QCM de l'après-midi – 2/12",
+   "theme": "Priorités + Partie 6 + mélange type examen",
+   "questions": [
+    {
+     "prompt": "Please find the ------- file with the meeting agenda.",
+     "options": [
+      "attach",
+      "attached",
+      "attaching",
+      "attaches"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – -ED = sens passif : the attached file (le fichier qui est joint)."
+    },
+    {
+     "prompt": "The renovation was carried out in accordance ------- local building codes.",
+     "options": [
+      "by",
+      "for",
+      "to",
+      "with"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – in accordance WITH."
+    },
+    {
+     "prompt": "Both the hotel and the restaurant ------- fully booked for New Year's Eve.",
+     "options": [
+      "has been",
+      "was",
+      "is",
+      "are"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – Both A and B → PLURIEL."
+    },
+    {
+     "prompt": "------- the budget was limited, the event was a great success.",
+     "options": [
+      "Even though",
+      "Instead of",
+      "Because of",
+      "Despite"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – Even though + PHRASE ; despite / because of / instead of + nom."
+    },
+    {
+     "prompt": "Some of the furniture ------- delivered damaged.",
+     "options": [
+      "was",
+      "are",
+      "have been",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – Some of + INDÉNOMBRABLE (furniture) → singulier : was."
+    },
+    {
+     "prompt": "[Partie 6] « Northfield Library is pleased to announce a free workshop on personal finance. The session (1) ___ by Dr. Helen Moore, a certified financial planner. Participants will learn how to create a budget and (2) ___ for retirement. (3) ___ To reserve a seat, please register (4) ___ our website before December 15. » — (1)",
+     "options": [
+      "will lead",
+      "leading",
+      "will be led",
+      "has led"
+     ],
+     "answer": 2,
+     "explanation": "« by Dr. Helen Moore » → PASSIF futur : will be led."
+    },
+    {
+     "prompt": "[Partie 6] « Northfield Library is pleased to announce a free workshop on personal finance. The session (1) ___ by Dr. Helen Moore, a certified financial planner. Participants will learn how to create a budget and (2) ___ for retirement. (3) ___ To reserve a seat, please register (4) ___ our website before December 15. » — (2)",
+     "options": [
+      "saved",
+      "to saving",
+      "save",
+      "saving"
+     ],
+     "answer": 2,
+     "explanation": "Parallélisme : how to create… and (how to) SAVE."
+    },
+    {
+     "prompt": "[Partie 6] « Northfield Library is pleased to announce a free workshop on personal finance. The session (1) ___ by Dr. Helen Moore, a certified financial planner. Participants will learn how to create a budget and (2) ___ for retirement. (3) ___ To reserve a seat, please register (4) ___ our website before December 15. » — (3)",
+     "options": [
+      "Dr. Moore enjoys hiking on weekends.",
+      "Our books can be borrowed for three weeks.",
+      "The library was renovated in 2010.",
+      "Space is limited to 30 participants."
+     ],
+     "answer": 3,
+     "explanation": "Phrase à insérer : les places limitées expliquent la phrase suivante (réservez votre place)."
+    },
+    {
+     "prompt": "[Partie 6] « Northfield Library is pleased to announce a free workshop on personal finance. The session (1) ___ by Dr. Helen Moore, a certified financial planner. Participants will learn how to create a budget and (2) ___ for retirement. (3) ___ To reserve a seat, please register (4) ___ our website before December 15. » — (4)",
+     "options": [
+      "through",
+      "until",
+      "during",
+      "among"
+     ],
+     "answer": 0,
+     "explanation": "register THROUGH our website = via notre site."
+    },
+    {
+     "prompt": "The manager asked ------- to finish the report by Friday.",
+     "options": [
+      "our",
+      "ours",
+      "we",
+      "us"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (pronoms) – ask + COMPLÉMENT (us) + to + verbe."
+    },
+    {
+     "prompt": "The company's profits rose ------- 15% last year.",
+     "options": [
+      "at",
+      "on",
+      "by",
+      "of"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (prépositions) – rise / fall BY + pourcentage."
+    },
+    {
+     "prompt": "------- it rains, the picnic will be moved indoors.",
+     "options": [
+      "Unless",
+      "If",
+      "Whether",
+      "Despite"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (connecteurs) – If = s'il pleut. Unless donnerait le sens inverse ; whether exige « or not »."
+    },
+    {
+     "prompt": "Ms. Kim is considered the most ------- candidate for the position.",
+     "options": [
+      "qualified",
+      "qualify",
+      "qualifying",
+      "qualification"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (participes) – qualifiED = qualifié(e)."
+    },
+    {
+     "prompt": "The meeting has been postponed ------- further notice.",
+     "options": [
+      "until",
+      "within",
+      "since",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (prépositions) – until further notice = jusqu'à nouvel ordre."
+    },
+    {
+     "prompt": "Hardly ------- the presentation when the power went out.",
+     "options": [
+      "did she started",
+      "she started",
+      "had she started",
+      "she had started"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (inversions) – Hardly en tête → inversion : had + sujet + pp… when."
+    }
+   ]
   }
  ]
 }
