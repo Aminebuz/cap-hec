@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
   {
    "created": "2026-11-12T16:30:00",
@@ -7036,6 +7036,179 @@
      ],
      "answer": 2,
      "explanation": "Mélange (inversions) – Hardly en tête → inversion : had + sujet + pp… when."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-matin",
+   "created": "2026-12-03T08:45:00",
+   "title": "QCM du matin – 3/12",
+   "theme": "Priorités + MÉLANGE type examen",
+   "questions": [
+    {
+     "prompt": "The two companies agreed to support ------- during the merger.",
+     "options": [
+      "each other",
+      "itself",
+      "another",
+      "theirs"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – each other = mutuellement (réciproque)."
+    },
+    {
+     "prompt": "The flight will depart on time ------- the weather is poor.",
+     "options": [
+      "even if",
+      "owing to",
+      "in spite of",
+      "as though"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – even if + phrase = même si. Owing to / in spite of + nom."
+    },
+    {
+     "prompt": "The desks are fully ------- before they are delivered.",
+     "options": [
+      "assembled",
+      "assembling",
+      "assemble",
+      "assembly"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – are + participe passé (passif) : fully assembled = entièrement montés."
+    },
+    {
+     "prompt": "Our team strives ------- excellent customer service.",
+     "options": [
+      "to provide",
+      "providing",
+      "provided",
+      "provide"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – strive TO + verbe."
+    },
+    {
+     "prompt": "The agency will ------- an inspection of the factory next month.",
+     "options": [
+      "consist",
+      "conduct",
+      "comply",
+      "participate"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – conduct an inspection / a survey / a study."
+    },
+    {
+     "prompt": "We appreciate your generous -------.",
+     "options": [
+      "contribution",
+      "contributed",
+      "contributes",
+      "contribute"
+     ],
+     "answer": 0,
+     "explanation": "RAPPEL – possessif + (adjectif) + NOM."
+    },
+    {
+     "prompt": "The new software is extremely ------- to use.",
+     "options": [
+      "easiness",
+      "easy",
+      "ease",
+      "easily"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (nature des mots) – be + (adverbe) + ADJECTIF : extremely easy."
+    },
+    {
+     "prompt": "The shipment ------- yesterday afternoon.",
+     "options": [
+      "arrived",
+      "arrives",
+      "has arrived",
+      "will arrive"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (temps) – yesterday → prétérit (jamais present perfect)."
+    },
+    {
+     "prompt": "Each of the participants ------- a certificate at the end of the course.",
+     "options": [
+      "are receiving",
+      "receive",
+      "receives",
+      "have received"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (accord) – Each of + pluriel → verbe SINGULIER."
+    },
+    {
+     "prompt": "The candidate ------- résumé impressed us will be interviewed tomorrow.",
+     "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (relatifs) – whose + nom = dont le CV."
+    },
+    {
+     "prompt": "The company is considering ------- a new office in Lyon.",
+     "options": [
+      "opening",
+      "to open",
+      "open",
+      "opened"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (gérondif) – consider + -ING."
+    },
+    {
+     "prompt": "This was the ------- quarter in the company's history.",
+     "options": [
+      "most successful",
+      "more successful",
+      "success",
+      "successfully"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (superlatifs) – the + MOST + adjectif long (in the company's history)."
+    },
+    {
+     "prompt": "We received ------- applications than we expected.",
+     "options": [
+      "little",
+      "much",
+      "more",
+      "less"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (quantifieurs) – more + pluriel + than. Less / little / much → indénombrable."
+    },
+    {
+     "prompt": "The office is ------- closed on Sundays.",
+     "options": [
+      "usual",
+      "usually",
+      "used",
+      "usage"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (adverbes) – adverbe de fréquence entre be et l'adjectif."
+    },
+    {
+     "prompt": "The new policy takes effect ------- January 1.",
+     "options": [
+      "at",
+      "on",
+      "in",
+      "during"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (prépositions) – ON + date précise."
     }
    ]
   }

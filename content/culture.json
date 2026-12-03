@@ -1,6 +1,126 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "cat": "Finance",
+     "title": "Mort de Warren Buffett à 96 ans",
+     "text": "Berkshire Hathaway annonce le décès de Warren Buffett le 1er décembre. Il avait pris le contrôle de Berkshire en 1965, une entreprise textile en déclin, et en a fait un conglomérat valant environ 1 200 milliards de dollars. Greg Abel est PDG depuis le 1er janvier 2026, et son fils Howard préside le conseil depuis septembre.",
+     "why": "C'est le père de l'investissement « value » : acheter de bonnes entreprises sous leur valeur et les garder longtemps. Une référence incontournable en entretien de finance.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-2-2026/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Pétrole : +5 % après les mines d'Ormuz",
+     "text": "Le Brent bondit à 94,79 $ (+5 %) et le WTI à 86,41 $ après l'annonce par l'Iran de trois pétroliers touchés par des mines. Le S&P 500 gagne 0,81 % et le Nasdaq 1,31 %.",
+     "why": "Un choc d'offre fait monter le prix du pétrole, ce qui nourrit l'inflation et la pression sur les banques centrales.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-2-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "États-Unis : 7,7 millions d'offres d'emploi",
+     "text": "Les offres d'emploi (JOLTS) montent à 7,739 millions en octobre, au plus haut depuis mai 2024. L'indice ISM manufacturier reste à 55,4, en zone d'expansion.",
+     "why": "Un marché du travail tendu fait pression sur les salaires, donc sur l'inflation : un argument pour une hausse des taux de la Fed le 9 décembre.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-2-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Sénat américain : Schumer reconduit",
+     "text": "Les démocrates réélisent Chuck Schumer à leur tête (38 voix contre 12 pour Chris Van Hollen). La Chambre adopte une grande loi sur l'énergie, dont la Maison-Blanche dit qu'elle pourrait débloquer jusqu'à 1 500 milliards de dollars d'investissements.",
+     "why": "La simplification des permis de construire (permitting) est un enjeu clé pour les réseaux électriques et les data centers de l'IA.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-2-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Soudan : les Émirats quittent le « Quad » de médiation",
+     "text": "Les Émirats arabes unis, accusés de soutenir les paramilitaires des FSR, quittent le groupe de médiation mené par les États-Unis, faute de « consensus total » sur la fin de la guerre.",
+     "why": "La guerre au Soudan est l'une des pires crises humanitaires au monde ; le départ d'un acteur clé fragilise la médiation.",
+     "source": "Morning Star",
+     "url": "https://www.morningstaronline.co.uk/article/world-brief-72"
+    },
+    {
+     "cat": "Tech",
+     "title": "Cyberattaque contre le Canada",
+     "text": "Environ 125 000 documents ont été touchés par une intrusion dans le système de permis d'exportation du ministère canadien des Affaires étrangères ; 4 600 personnes et organisations ont été prévenues.",
+     "why": "Les données des permis d'exportation révèlent des chaînes d'approvisionnement sensibles, comme la défense ou les technologies.",
+     "source": "Morning Star",
+     "url": "https://www.morningstaronline.co.uk/article/world-brief-72"
+    }
+   ],
+   "history": [
+    {
+     "title": "3 décembre 1967 : première greffe du cœur",
+     "text": "Le chirurgien Christiaan Barnard réalise au Cap (Afrique du Sud) la première transplantation cardiaque humaine."
+    },
+    {
+     "title": "3 décembre 1984 : catastrophe de Bhopal",
+     "text": "Une fuite de gaz toxique dans une usine d'Union Carbide en Inde tue des milliers de personnes : l'une des pires catastrophes industrielles de l'histoire."
+    },
+    {
+     "title": "3 décembre 1992 : premier SMS",
+     "text": "L'ingénieur Neil Papworth envoie « Merry Christmas » depuis un ordinateur vers un téléphone mobile au Royaume-Uni."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "3 déc.",
+     "t": "Audition de Jensen Huang (Nvidia) au Sénat"
+    },
+    {
+     "date": "4 déc.",
+     "t": "Fin visée de ta certification HEC ; emploi américain (NFP)"
+    },
+    {
+     "date": "9 déc.",
+     "t": "Décision de la Fed"
+    },
+    {
+     "date": "16 déc.",
+     "t": "Créer ton dossier Sciences Po"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Qui dirige Berkshire Hathaway depuis le 1er janvier 2026 ?",
+     "options": [
+      "Howard Buffett",
+      "Charlie Munger",
+      "Greg Abel",
+      "Ajit Jain"
+     ],
+     "answer": 2,
+     "explanation": "Greg Abel est PDG ; Howard Buffett est président du conseil depuis septembre 2026."
+    },
+    {
+     "prompt": "Quelle stratégie d'investissement est associée à Warren Buffett ?",
+     "options": [
+      "Le trading haute fréquence",
+      "Le value investing",
+      "Le capital-risque",
+      "La vente à découvert"
+     ],
+     "answer": 1,
+     "explanation": "Acheter des entreprises solides en dessous de leur valeur intrinsèque, sur le long terme."
+    },
+    {
+     "prompt": "Pourquoi des offres d'emploi élevées peuvent-elles pousser la Fed à monter ses taux ?",
+     "options": [
+      "Elles font baisser les salaires",
+      "Elles signalent un marché du travail tendu, donc des pressions inflationnistes",
+      "Elles réduisent la consommation",
+      "Elles font baisser le dollar"
+     ],
+     "answer": 1,
+     "explanation": "Les entreprises se disputent les salariés, les salaires montent, les prix suivent."
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "items": [
     {
@@ -1569,122 +1689,6 @@
      ],
      "answer": 2,
      "explanation": "+3,3 % par an contre +2,9 % pour le PIB : l'économie s'électrifie."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Sommet Trump – Xi – Poutine aujourd'hui à Shenzhen",
-     "text": "Trump est arrivé à Shenzhen pour l'APEC après une étape à Manille ; Poutine y est aussi. Au programme de la rencontre à trois : l'Iran, l'Ukraine, le contrôle des armes nucléaires et le commerce. Une rencontre avec Kim Jong-un est évoquée mais pas confirmée.",
-     "why": "Une première rencontre à trois entre les dirigeants des États-Unis, de la Chine et de la Russie.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-18-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Iran : frappes américaines et ripostes",
-     "text": "Des avions américains ont frappé un site de lancement de missiles sur l'île de Qeshm. L'armée iranienne dit avoir visé des installations américaines au Koweït ; Bahreïn a intercepté une troisième attaque en une semaine. Trois porte-avions américains sont désormais dans la zone.",
-     "why": "L'escalade dans le Golfe pèse sur le transport maritime et le prix de l'énergie.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-18-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole : -20 % en novembre, mais +50 % sur l'année",
-     "text": "Le Brent tournait autour de 92,6 $ mercredi. Les stocks américains de brut ont augmenté de 5,28 millions de barils sur une semaine (API), et l'AIE prévoit un excédent de 1,7 million de barils par jour au 4e trimestre. L'OPEP+ se réunit le 29 novembre.",
-     "why": "Comparer les variations sur différentes périodes (mois / année) évite les conclusions hâtives.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-18-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Cybersécurité : alerte sur une faille Java critique",
-     "text": "L'agence américaine CISA demande de corriger d'urgence une faille critique de Java surnommée « Java4Shell ». Le FBI alerte aussi sur un outil de piratage piloté par l'IA, utilisé depuis août, qui obtient parfois des accès privilégiés en moins de trois heures.",
-     "why": "L'IA accélère aussi les attaques : la cybersécurité devient un enjeu stratégique pour toutes les entreprises.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-18-november-2026"
-    },
-    {
-     "cat": "Finance",
-     "title": "Visa et JPMorgan visés par un groupe de hackers",
-     "text": "Un groupe se faisant appeler n0n affirme avoir piraté les deux entreprises. Visa dit que l'incident vient d'un prestataire en Asie-Pacifique et que ses systèmes ne sont pas touchés ; JPMorgan attribue sa récente panne à un bug logiciel.",
-     "why": "Le risque fournisseur (« third-party risk ») est l'une des premières failles des grandes banques.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-18-november-2026"
-    },
-    {
-     "cat": "Économie",
-     "title": "Norvège : cyberattaque en cours chez Equinor",
-     "text": "Le géant pétrolier et gazier norvégien a détecté une attaque sur une partie de ses systèmes informatiques, sans vol de données ni impact sur la production à ce stade.",
-     "why": "Equinor est un fournisseur clé de gaz pour l'Europe depuis la baisse des livraisons russes.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-18-november-2026"
-    }
-   ],
-   "history": [
-    {
-     "title": "19 novembre 1863 : le discours de Gettysburg",
-     "text": "En pleine guerre de Sécession, Abraham Lincoln prononce en 2 minutes l'un des discours les plus célèbres de l'histoire : « un gouvernement du peuple, par le peuple, pour le peuple »."
-    },
-    {
-     "title": "19 novembre 1977 : Sadate à Jérusalem",
-     "text": "Le président égyptien Anouar el-Sadate devient le premier dirigeant arabe à se rendre officiellement en Israël. Cette visite mène aux accords de Camp David (1978) et à la paix israélo-égyptienne (1979)."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "19 nov.",
-     "t": "Rencontre Trump – Xi – Poutine à Shenzhen"
-    },
-    {
-     "date": "20 nov.",
-     "t": "Fin de la COP31"
-    },
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Audition de Jensen Huang au Congrès"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quelle célèbre formule vient du discours de Gettysburg (1863) ?",
-     "options": [
-      "« Je pense donc je suis »",
-      "« Un gouvernement du peuple, par le peuple, pour le peuple »",
-      "« I have a dream »",
-      "« Liberté, égalité, fraternité »"
-     ],
-     "answer": 1,
-     "explanation": "Lincoln, 19 novembre 1863. La formule est reprise dans l'article 2 de la Constitution française de 1958."
-    },
-    {
-     "prompt": "Le Brent a perdu environ 20 % en novembre. Sur l'année, il est :",
-     "options": [
-      "en baisse de 50 %",
-      "stable",
-      "en hausse de plus de 50 %",
-      "en baisse de 20 %"
-     ],
-     "answer": 2,
-     "explanation": "+50 % sur l'année malgré -20 % sur le mois : toujours regarder la période de comparaison."
-    },
-    {
-     "prompt": "Qu'est-ce que le « third-party risk » pour une banque ?",
-     "options": [
-      "Le risque de taux",
-      "Le risque lié à ses prestataires et fournisseurs",
-      "Le risque de change",
-      "Le risque lié à ses actionnaires"
-     ],
-     "answer": 1,
-     "explanation": "Une faille chez un prestataire peut toucher la banque : c'est ce que dit Visa ici."
     }
    ]
   }
