@@ -7211,6 +7211,179 @@
      "explanation": "Mélange (prépositions) – ON + date précise."
     }
    ]
+  },
+  {
+   "id": "2026-12-03-aprem",
+   "created": "2026-12-03T14:15:00",
+   "title": "QCM de l'après-midi – 3/12",
+   "theme": "Priorités + Partie 6 + mélange type examen",
+   "questions": [
+    {
+     "prompt": "The new project has been very ------- for the whole team.",
+     "options": [
+      "challenges",
+      "challenging",
+      "challenge",
+      "challenged"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – -ING = qui provoque (un projet stimulant / difficile)."
+    },
+    {
+     "prompt": "All staff must adhere ------- the company's code of conduct.",
+     "options": [
+      "for",
+      "on",
+      "with",
+      "to"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – adhere TO (comply WITH)."
+    },
+    {
+     "prompt": "Customers ------- in the offer should call our sales team.",
+     "options": [
+      "interest",
+      "interesting",
+      "interested",
+      "interests"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – des personnes interestED IN."
+    },
+    {
+     "prompt": "The company now employs more ------- 500 people.",
+     "options": [
+      "to",
+      "than",
+      "as",
+      "of"
+     ],
+     "answer": 1,
+     "explanation": "PRIORITÉ – more THAN + nombre."
+    },
+    {
+     "prompt": "The old warehouse ------- down in 2019.",
+     "options": [
+      "tore",
+      "has torn",
+      "is tearing",
+      "was torn"
+     ],
+     "answer": 3,
+     "explanation": "PRIORITÉ – l'entrepôt SUBIT l'action ; in 2019 → passif prétérit : was torn down."
+    },
+    {
+     "prompt": "[Partie 6] « Dear customers, Our online banking service will be unavailable on Saturday from 1 a.m. to 5 a.m. (1) ___ scheduled maintenance. During this period, you will not be able to (2) ___ transfers. (3) ___ We apologize for any inconvenience this may cause and thank you for your (4) ___. » — (1)",
+     "options": [
+      "due to",
+      "so that",
+      "although",
+      "because"
+     ],
+     "answer": 0,
+     "explanation": "due to + NOM (scheduled maintenance). Because / although / so that + phrase."
+    },
+    {
+     "prompt": "[Partie 6] « Dear customers, Our online banking service will be unavailable on Saturday from 1 a.m. to 5 a.m. (1) ___ scheduled maintenance. During this period, you will not be able to (2) ___ transfers. (3) ___ We apologize for any inconvenience this may cause and thank you for your (4) ___. » — (2)",
+     "options": [
+      "make",
+      "making",
+      "made",
+      "makes"
+     ],
+     "answer": 0,
+     "explanation": "be able to + BASE VERBALE ; make a transfer = effectuer un virement."
+    },
+    {
+     "prompt": "[Partie 6] « Dear customers, Our online banking service will be unavailable on Saturday from 1 a.m. to 5 a.m. (1) ___ scheduled maintenance. During this period, you will not be able to (2) ___ transfers. (3) ___ We apologize for any inconvenience this may cause and thank you for your (4) ___. » — (3)",
+     "options": [
+      "However, card payments in stores will not be affected.",
+      "Interest rates are expected to rise next year.",
+      "Please visit our new branch in Lyon.",
+      "Our bank was founded in 1902."
+     ],
+     "answer": 0,
+     "explanation": "Phrase à insérer : « However » nuance la phrase d'avant (pas de virements, mais les paiements par carte fonctionnent)."
+    },
+    {
+     "prompt": "[Partie 6] « Dear customers, Our online banking service will be unavailable on Saturday from 1 a.m. to 5 a.m. (1) ___ scheduled maintenance. During this period, you will not be able to (2) ___ transfers. (3) ___ We apologize for any inconvenience this may cause and thank you for your (4) ___. » — (4)",
+     "options": [
+      "understand",
+      "understanding",
+      "understood",
+      "understandable"
+     ],
+     "answer": 1,
+     "explanation": "your + NOM : thank you for your understanding."
+    },
+    {
+     "prompt": "The board has not ------- reached a decision on the merger.",
+     "options": [
+      "soon",
+      "yet",
+      "still",
+      "already"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (adverbes) – has not YET + pp = n'a pas encore."
+    },
+    {
+     "prompt": "Please send the report to Mr. Klein and ------- by Friday.",
+     "options": [
+      "I",
+      "mine",
+      "me",
+      "my"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (pronoms) – après une préposition (to … and …) → pronom complément : me."
+    },
+    {
+     "prompt": "Applicants must submit their forms ------- the end of the month.",
+     "options": [
+      "until",
+      "since",
+      "during",
+      "by"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (prépositions) – BY = au plus tard (date limite)."
+    },
+    {
+     "prompt": "The more you practice, the ------- you will become.",
+     "options": [
+      "better",
+      "good",
+      "best",
+      "well"
+     ],
+     "answer": 0,
+     "explanation": "Mélange (comparatifs) – the more…, the + COMPARATIF."
+    },
+    {
+     "prompt": "The new branch will open ------- the company secures financing.",
+     "options": [
+      "despite",
+      "during",
+      "because of",
+      "once"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (connecteurs) – once + phrase = dès que. Despite / during / because of + nom."
+    },
+    {
+     "prompt": "It is recommended that each employee ------- the safety training.",
+     "options": [
+      "completed",
+      "completing",
+      "complete",
+      "completes"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (subjonctif) – it is recommended that + BASE VERBALE."
+    }
+   ]
   }
  ]
 }
