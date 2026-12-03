@@ -7059,133 +7059,133 @@
     {
      "prompt": "The flight will depart on time ------- the weather is poor.",
      "options": [
-      "even if",
       "owing to",
+      "even if",
       "in spite of",
       "as though"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "PRIORITÉ – even if + phrase = même si. Owing to / in spite of + nom."
     },
     {
      "prompt": "The desks are fully ------- before they are delivered.",
      "options": [
-      "assembled",
       "assembling",
       "assemble",
+      "assembled",
       "assembly"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "PRIORITÉ – are + participe passé (passif) : fully assembled = entièrement montés."
     },
     {
      "prompt": "Our team strives ------- excellent customer service.",
      "options": [
-      "to provide",
       "providing",
       "provided",
-      "provide"
+      "provide",
+      "to provide"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "PRIORITÉ – strive TO + verbe."
     },
     {
      "prompt": "The agency will ------- an inspection of the factory next month.",
      "options": [
-      "consist",
       "conduct",
+      "consist",
       "comply",
       "participate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "PRIORITÉ – conduct an inspection / a survey / a study."
     },
     {
      "prompt": "We appreciate your generous -------.",
      "options": [
-      "contribution",
       "contributed",
+      "contribution",
       "contributes",
       "contribute"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "RAPPEL – possessif + (adjectif) + NOM."
     },
     {
      "prompt": "The new software is extremely ------- to use.",
      "options": [
       "easiness",
-      "easy",
       "ease",
+      "easy",
       "easily"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "Mélange (nature des mots) – be + (adverbe) + ADJECTIF : extremely easy."
     },
     {
      "prompt": "The shipment ------- yesterday afternoon.",
      "options": [
-      "arrived",
       "arrives",
       "has arrived",
-      "will arrive"
+      "will arrive",
+      "arrived"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "Mélange (temps) – yesterday → prétérit (jamais present perfect)."
     },
     {
      "prompt": "Each of the participants ------- a certificate at the end of the course.",
      "options": [
+      "receives",
       "are receiving",
       "receive",
-      "receives",
       "have received"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "Mélange (accord) – Each of + pluriel → verbe SINGULIER."
     },
     {
      "prompt": "The candidate ------- résumé impressed us will be interviewed tomorrow.",
      "options": [
       "who",
+      "whose",
       "whom",
-      "which",
-      "whose"
+      "which"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "Mélange (relatifs) – whose + nom = dont le CV."
     },
     {
      "prompt": "The company is considering ------- a new office in Lyon.",
      "options": [
-      "opening",
       "to open",
       "open",
+      "opening",
       "opened"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "Mélange (gérondif) – consider + -ING."
     },
     {
      "prompt": "This was the ------- quarter in the company's history.",
      "options": [
-      "most successful",
       "more successful",
       "success",
-      "successfully"
+      "successfully",
+      "most successful"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "Mélange (superlatifs) – the + MOST + adjectif long (in the company's history)."
     },
     {
      "prompt": "We received ------- applications than we expected.",
      "options": [
+      "more",
       "little",
       "much",
-      "more",
       "less"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "Mélange (quantifieurs) – more + pluriel + than. Less / little / much → indénombrable."
     },
     {
@@ -7203,11 +7203,11 @@
      "prompt": "The new policy takes effect ------- January 1.",
      "options": [
       "at",
-      "on",
       "in",
+      "on",
       "during"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "Mélange (prépositions) – ON + date précise."
     }
    ]
