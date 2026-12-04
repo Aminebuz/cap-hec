@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
   {
    "created": "2026-11-12T16:30:00",
@@ -7382,6 +7382,179 @@
      ],
      "answer": 2,
      "explanation": "Mélange (subjonctif) – it is recommended that + BASE VERBALE."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-matin",
+   "created": "2026-12-04T08:45:00",
+   "title": "QCM du matin – 4/12",
+   "theme": "Priorités + MÉLANGE type examen",
+   "questions": [
+    {
+     "prompt": "All products must comply ------- European safety standards.",
+     "options": [
+      "with",
+      "on",
+      "to",
+      "at"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – comply WITH."
+    },
+    {
+     "prompt": "Both the training sessions and the workshop ------- free of charge.",
+     "options": [
+      "are",
+      "is",
+      "was",
+      "has been"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – Both A and B → PLURIEL."
+    },
+    {
+     "prompt": "The ------- price includes delivery and installation.",
+     "options": [
+      "quoted",
+      "quote",
+      "quotes",
+      "quoting"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – -ED = sens passif : the quoted price (le prix indiqué dans le devis)."
+    },
+    {
+     "prompt": "Mr. Patel told us that he ------- the contract the next day.",
+     "options": [
+      "signing",
+      "has signed",
+      "would sign",
+      "will signed"
+     ],
+     "answer": 2,
+     "explanation": "PRIORITÉ – discours rapporté (told us that…) : will → WOULD + base verbale."
+    },
+    {
+     "prompt": "Some of the money ------- used to renovate the lobby.",
+     "options": [
+      "was",
+      "have been",
+      "are",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "PRIORITÉ – Some of + INDÉNOMBRABLE (money) → singulier."
+    },
+    {
+     "prompt": "There were ------- accidents this year than last year.",
+     "options": [
+      "less",
+      "little",
+      "much",
+      "fewer"
+     ],
+     "answer": 3,
+     "explanation": "RAPPEL – FEWER + pluriel dénombrable."
+    },
+    {
+     "prompt": "The bookstore offers ------- prices for students.",
+     "options": [
+      "competition",
+      "compete",
+      "competitive",
+      "competitively"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (nature des mots) – ADJECTIF devant le nom : competitive prices."
+    },
+    {
+     "prompt": "Next month, Ms. Diaz ------- with the company for ten years.",
+     "options": [
+      "worked",
+      "will have worked",
+      "works",
+      "has worked"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (temps) – next month + for ten years → futur antérieur : will have worked."
+    },
+    {
+     "prompt": "The results of the survey ------- next week.",
+     "options": [
+      "have announced",
+      "will announce",
+      "announced",
+      "will be announced"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (passif) – les résultats SONT annoncés : will be announced."
+    },
+    {
+     "prompt": "In the end, the decision was ------- to make.",
+     "options": [
+      "we",
+      "ours",
+      "our",
+      "us"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (pronoms) – pronom possessif seul : it was ours to make (c'était à nous de décider)."
+    },
+    {
+     "prompt": "The meeting room is located ------- the second floor.",
+     "options": [
+      "at",
+      "on",
+      "in",
+      "over"
+     ],
+     "answer": 1,
+     "explanation": "Mélange (prépositions) – ON + étage (on the second floor)."
+    },
+    {
+     "prompt": "Please arrive early ------- we can start on time.",
+     "options": [
+      "unless",
+      "whereas",
+      "so that",
+      "even though"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (connecteurs) – so that + phrase = afin que."
+    },
+    {
+     "prompt": "Mr. Okafor is responsible for ------- new staff.",
+     "options": [
+      "to train",
+      "trained",
+      "training",
+      "train"
+     ],
+     "answer": 2,
+     "explanation": "Mélange (gérondif) – préposition (for) + -ING."
+    },
+    {
+     "prompt": "Should you have any questions, please do not hesitate ------- us.",
+     "options": [
+      "contacting",
+      "contacted",
+      "contact",
+      "to contact"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (inversions / infinitif) – hesitate TO + verbe."
+    },
+    {
+     "prompt": "The new policy will take ------- next Monday.",
+     "options": [
+      "affect",
+      "effectively",
+      "effective",
+      "effect"
+     ],
+     "answer": 3,
+     "explanation": "Mélange (collocations) – take effect = entrer en vigueur. Effect = nom ; affect = verbe."
     }
    ]
   }
