@@ -1,6 +1,134 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "cat": "Marchés",
+     "title": "La tech chute, le bitcoin au plus bas depuis 2 ans",
+     "text": "Selon le Wall Street Journal, OpenAI n'atteint pas ses objectifs de chiffre d'affaires du 4e trimestre. Les contrats à terme sur le Nasdaq 100 perdent 2,19 %, et les valeurs des puces reculent avant l'ouverture : AMD -6,3 %, Intel -5,8 %, Nvidia -4,3 %. Le bitcoin tombe à environ 51 500 $, son plus bas niveau depuis deux ans.",
+     "why": "Quand la croissance d'un acteur phare de l'IA déçoit, tout le secteur est revalorisé : c'est la question d'une bulle de l'IA.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
+    },
+    {
+     "cat": "Finance",
+     "title": "Fed : hausse de taux attendue les 8 et 9 décembre",
+     "text": "Les marchés anticipent une hausse d'un quart de point, avec 10 % de probabilité pour un demi-point. Pour le rapport sur l'emploi de novembre, les économistes attendent +90 000 emplois (contre +165 000 en octobre) et un chômage stable à 4,1 %. Donald Trump réclame, lui, des baisses de taux au président de la Fed, Kevin Warsh.",
+     "why": "L'indépendance de la banque centrale face au pouvoir politique est un grand classique des oraux de finance.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "États-Unis : vers un accord pour éviter le shutdown",
+     "text": "Le financement fédéral expire le 11 décembre. Républicains et démocrates voient une issue ; les démocrates veulent limiter la guerre contre l'Iran. Au Congrès, les démocrates atteignent 260 sièges à la Chambre, leur plus forte majorité depuis 1990, et prévoient d'interdire le trading d'actions aux élus.",
+     "why": "Interdire aux parlementaires de boursicoter vise les conflits d'intérêts et les délits d'initié.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : 918 drones dans la nuit, l'OTAN sous tension",
+     "text": "Moscou dit avoir abattu 918 drones ukrainiens au-dessus de plus de 20 régions. Les frappes russes de la veille ont fait au moins 24 morts. Des missiles et des drones sont tombés en Pologne, et Varsovie demande à l'OTAN d'abattre les missiles au-dessus de l'Ukraine.",
+     "why": "Un incident sur le sol d'un pays membre pourrait poser la question de l'article 5 de l'OTAN.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "L'Iran saisit l'ONU contre le blocus américain",
+     "text": "Téhéran demande au Conseil de sécurité de pousser les États-Unis à lever leur blocus naval des ports iraniens.",
+     "why": "Un blocus naval prive un pays de ses exportations de pétrole : c'est une arme économique autant que militaire.",
+     "source": "US News America (BBC)",
+     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
+    },
+    {
+     "cat": "France",
+     "title": "Meurtre raciste en région parisienne",
+     "text": "Un homme de 39 ans est mis en examen pour le meurtre de Pengo Bossio Wangi, 26 ans, et pour la tentative de meurtre de sept autres personnes, dont un enfant. Selon l'AFP, il visait des personnes qui lui semblaient musulmanes, africaines ou maghrébines.",
+     "why": "En droit français, le mobile raciste est une circonstance aggravante qui alourdit les peines.",
+     "source": "Morning Star (AFP)",
+     "url": "https://morningstaronline.co.uk/article/wibs"
+    },
+    {
+     "cat": "Politique",
+     "title": "Philippines : Sara Duterte face à sa destitution",
+     "text": "La vice-présidente témoigne à son procès en destitution, qu'elle qualifie de persécution politique. Si elle est condamnée pour enrichissement inexpliqué, elle pourrait être interdite de mandat, ce qui mettrait fin à sa candidature à la présidentielle de 2028.",
+     "why": "La famille Duterte est sous pression sur deux fronts : le père est jugé à la CPI, la fille devant le Sénat.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/wibs"
+    }
+   ],
+   "history": [
+    {
+     "title": "5 décembre 1791 : mort de Mozart",
+     "text": "Le compositeur meurt à Vienne à 35 ans, laissant son Requiem inachevé."
+    },
+    {
+     "title": "5 décembre 1933 : fin de la Prohibition aux États-Unis",
+     "text": "Le 21e amendement abroge l'interdiction de l'alcool, en vigueur depuis 1920."
+    },
+    {
+     "title": "5 décembre 2013 : mort de Nelson Mandela",
+     "text": "Le premier président noir d'Afrique du Sud, symbole de la lutte contre l'apartheid, meurt à 95 ans."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "8-9 déc.",
+     "t": "Réunion de la Fed"
+    },
+    {
+     "date": "11 déc.",
+     "t": "Date limite du budget américain"
+    },
+    {
+     "date": "16 déc.",
+     "t": "Créer ton dossier Sciences Po"
+    },
+    {
+     "date": "Mi-déc.",
+     "t": "Tes partiels de finance"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Qui préside la Réserve fédérale américaine ?",
+     "options": [
+      "Jerome Powell",
+      "Kevin Warsh",
+      "Janet Yellen",
+      "Christine Lagarde"
+     ],
+     "answer": 1,
+     "explanation": "Kevin Warsh a succédé à Jerome Powell ; Christine Lagarde préside la BCE."
+    },
+    {
+     "prompt": "Pourquoi une hausse des taux pèse-t-elle souvent sur les valeurs technologiques ?",
+     "options": [
+      "Elles versent de gros dividendes",
+      "Leur valeur repose sur des profits futurs, qui sont plus fortement actualisés",
+      "Elles sont très endettées en euros",
+      "Elles ne sont pas cotées"
+     ],
+     "answer": 1,
+     "explanation": "Un taux d'actualisation plus élevé réduit davantage la valeur des flux lointains : les valeurs de croissance y sont très sensibles."
+    },
+    {
+     "prompt": "Quel amendement a mis fin à la Prohibition en 1933 ?",
+     "options": [
+      "Le 1er",
+      "Le 18e",
+      "Le 21e",
+      "Le 25e"
+     ],
+     "answer": 2,
+     "explanation": "Le 18e l'avait instaurée (1920), le 21e l'a abrogée (1933)."
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "items": [
     {
@@ -1565,130 +1693,6 @@
      ],
      "answer": 1,
      "explanation": "John Major, conservateur, Premier ministre de 1990 à 1997."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Shenzhen : une « déclaration de paix » sans cessez-le-feu",
-     "text": "Trump, Xi et Poutine ont publié une déclaration commune sur les risques nucléaires et les flux d'énergie, mais aucun cessez-le-feu pour l'Ukraine ou l'Iran. Friedrich Merz et Emmanuel Macron refusent tout règlement négocié par les grandes puissances sans les Européens.",
-     "why": "Les Européens craignent un « nouveau Yalta », où les grandes puissances décident sans eux.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/11/20/global-news-brief-key-developments-around-the-world-november-20-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Guerre avec l'Iran : 48,3 milliards de dollars",
-     "text": "Le Pentagone chiffre le coût de la campagne à 48,3 milliards de dollars au 13 novembre. Le Sénat a rejeté (48 contre 51) une résolution pour limiter les pouvoirs de guerre du président. Trump dit qu'il ne décidera pas de la suite avant la nouvelle année.",
-     "why": "Le coût d'une guerre pèse sur le déficit public, et donc sur les taux d'intérêt.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-20-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole : troisième semaine de baisse",
-     "text": "Le Brent s'échange autour de 91 $ le baril, en route vers une troisième baisse hebdomadaire (environ -5 %). Les flux de brut à Ormuz sont revenus à peu près à leur niveau d'avant-guerre, même si une « prime de risque » demeure.",
-     "why": "La prime de risque géopolitique est la part du prix liée à la peur d'une coupure, pas à l'offre réelle.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-20-november-2026"
-    },
-    {
-     "cat": "Politique",
-     "title": "Sommet UE – Royaume-Uni à Bruxelles",
-     "text": "Deuxième sommet depuis le rapprochement : commerce, énergie, sécurité, migrations et mobilité des jeunes sont au programme.",
-     "why": "Le rapprochement post-Brexit peut rouvrir des programmes comme Erasmus pour les étudiants.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/11/20/global-news-brief-key-developments-around-the-world-november-20-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "Japon : inflation à 2,2 %, Chine : taux inchangés",
-     "text": "L'inflation sous-jacente japonaise a atteint 2,2 % en octobre. La Chine laisse son taux directeur de référence inchangé pour le 18e mois consécutif.",
-     "why": "La Chine garde des taux bas pour soutenir une économie qui ralentit.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/11/20/global-news-brief-key-developments-around-the-world-november-20-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "GTA VI : plus de 2 milliards de dollars de ventes",
-     "text": "Selon les premières estimations, Grand Theft Auto VI aurait généré plus de 2 milliards de dollars de revenus, en attente de confirmation de l'éditeur.",
-     "why": "L'industrie du jeu vidéo pèse plus lourd que le cinéma et la musique réunis.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/11/20/global-news-brief-key-developments-around-the-world-november-20-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : trois ponts de Kyiv touchés",
-     "text": "Une attaque de missiles russes a frappé trois ponts sur le Dniepr à Kyiv, faisant au moins 3 morts selon les premiers bilans.",
-     "why": "Les infrastructures (ponts, énergie) sont devenues des cibles centrales de la guerre.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/11/20/global-news-brief-key-developments-around-the-world-november-20-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "21 novembre 1783 : premier vol habité en montgolfière",
-     "text": "À Paris, Pilâtre de Rozier et le marquis d'Arlandes s'envolent dans un ballon des frères Montgolfier et parcourent environ 9 km en 25 minutes : le premier vol humain de l'histoire."
-    },
-    {
-     "title": "21 novembre 1995 : les accords de Dayton",
-     "text": "Négociés aux États-Unis, ils mettent fin à la guerre de Bosnie-Herzégovine (près de 100 000 morts). Ils seront signés officiellement à Paris le 14 décembre 1995."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "23 nov.",
-     "t": "Ta lettre de reco : prof de finance d'entreprise"
-    },
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Audition de Jensen Huang au Congrès"
-    },
-    {
-     "date": "Décembre",
-     "t": "Réunion de la Fed"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Qui a réalisé le premier vol humain en montgolfière en 1783 ?",
-     "options": [
-      "Les frères Wright",
-      "Pilâtre de Rozier et le marquis d'Arlandes",
-      "Louis Blériot",
-      "Jules Verne"
-     ],
-     "answer": 1,
-     "explanation": "Le 21 novembre 1783 à Paris, dans un ballon des frères Montgolfier."
-    },
-    {
-     "prompt": "Qu'est-ce qu'une « prime de risque géopolitique » sur le pétrole ?",
-     "options": [
-      "Une taxe de l'OPEP",
-      "La part du prix liée à la peur d'une perturbation",
-      "Un bonus versé aux pétroliers",
-      "Le coût du transport"
-     ],
-     "answer": 1,
-     "explanation": "Même quand les flux sont normaux, les acheteurs paient plus cher par crainte d'une coupure."
-    },
-    {
-     "prompt": "Pourquoi Merz et Macron s'inquiètent-ils d'un « nouveau Yalta » ?",
-     "options": [
-      "Ils veulent une conférence en Crimée",
-      "Ils refusent que les grandes puissances décident de l'Europe sans les Européens",
-      "Ils veulent rejoindre l'APEC",
-      "Ils contestent le prix du pétrole"
-     ],
-     "answer": 1,
-     "explanation": "À Yalta (1945), les grandes puissances avaient partagé l'Europe : le terme désigne un règlement imposé sans les pays concernés."
     }
    ]
   }
