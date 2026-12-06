@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "cat": "Marchés",
+     "title": "Le doute sur l'IA fait plonger le Nasdaq de 2,4 %",
+     "text": "Vendredi, le Nasdaq a perdu 2,36 % et le S&P 500 1,47 %. OpenAI a fini novembre avec 50 milliards de dollars de revenus annualisés, environ 20 % sous son objectif interne. Nvidia pourrait retarder la publication de son rapport trimestriel (10-Q), et Oracle tombe au plus bas depuis plus de trois ans.",
+     "why": "Un retard de publication des comptes inquiète toujours les investisseurs : il peut signaler un problème de contrôle interne.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "États-Unis : 6 000 emplois perdus en novembre",
+     "text": "L'économie américaine a perdu 6 000 emplois, alors qu'on attendait +90 000, mais le chômage baisse à 4,0 %. La confiance des consommateurs (Université du Michigan) remonte à 55,7. Les marchés attendent toujours une hausse des taux de 0,25 point mardi-mercredi, mais parient moins sur d'autres hausses en 2027.",
+     "why": "Monter les taux avec un marché du travail qui faiblit, c'est le dilemme de la stagflation : inflation forte, croissance faible.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Un F-16 américain abattu près d'Ormuz",
+     "text": "Le Pentagone pense à un missile sol-air iranien. Le pilote a été récupéré, d'abord par un drone naval Saronic, puis par une équipe de sauvetage. Les forces américaines ont détruit un nouveau drone iranien qui posait des mines.",
+     "why": "Chaque incident dans le détroit d'Ormuz fait monter le risque d'escalade et la prime de risque sur le pétrole.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Europe : la Belgique au bord de la crise, l'AfD vise un Land",
+     "text": "Le Premier ministre belge Bart De Wever relance lundi les discussions de coalition pour éviter la chute de son gouvernement. En Allemagne, l'AfD tente d'obtenir pour la première fois la présidence d'un Land, la Saxe-Anhalt ; l'issue reste incertaine.",
+     "why": "Une percée de l'extrême droite au pouvoir régional serait une première en Allemagne depuis 1945.",
+     "source": "Open Chronicle (Reuters)",
+     "url": "https://openchronicle.org/2026/12/05/global-news-brief-december-5-2026-open-chronicle/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Pakistan : attaque contre la mine géante de Reko Diq",
+     "text": "Des militants ont attaqué le projet de cuivre et d'or de Reko Diq, au Baloutchistan. Selon un titre ultérieur, 1 251 personnes ont été libérées ; le bilan définitif n'est pas confirmé.",
+     "why": "Le risque pays (sécurité, politique) pèse directement sur la valeur des grands projets miniers et sur leur financement.",
+     "source": "Open Chronicle",
+     "url": "https://openchronicle.org/2026/12/05/global-news-brief-december-5-2026-open-chronicle/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Le patron du MI6 alerte sur l'IA",
+     "text": "Blaise Metreweli, à la tête du renseignement extérieur britannique, met en garde contre des risques graves liés à l'IA et appelle à une coopération internationale.",
+     "why": "L'IA est devenue un enjeu de sécurité nationale, comme le nucléaire ou le cyber.",
+     "source": "Open Chronicle",
+     "url": "https://openchronicle.org/2026/12/05/global-news-brief-december-5-2026-open-chronicle/"
+    }
+   ],
+   "history": [
+    {
+     "title": "6 décembre 1917 : indépendance de la Finlande",
+     "text": "Profitant de la révolution russe, la Finlande proclame son indépendance vis-à-vis de la Russie."
+    },
+    {
+     "title": "6 décembre 1992 : destruction de la mosquée d'Ayodhya",
+     "text": "En Inde, des nationalistes hindous détruisent la mosquée Babri, déclenchant des violences intercommunautaires meurtrières."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "8-9 déc.",
+     "t": "Réunion de la Fed (hausse attendue)"
+    },
+    {
+     "date": "11 déc.",
+     "t": "Date limite du budget américain"
+    },
+    {
+     "date": "16 déc.",
+     "t": "Créer ton dossier Sciences Po"
+    },
+    {
+     "date": "17 déc.",
+     "t": "Howard Lutnick auditionné sur l'affaire Nvidia"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Qu'est-ce que le « 10-Q » d'une entreprise américaine cotée ?",
+     "options": [
+      "Son rapport annuel",
+      "Son rapport trimestriel déposé auprès de la SEC",
+      "Sa déclaration d'impôts",
+      "Son prospectus d'introduction en Bourse"
+     ],
+     "answer": 1,
+     "explanation": "Le 10-Q est trimestriel ; le 10-K est annuel."
+    },
+    {
+     "prompt": "Comment appelle-t-on la combinaison d'une inflation élevée et d'une croissance faible ?",
+     "options": [
+      "Déflation",
+      "Stagflation",
+      "Récession",
+      "Reflation"
+     ],
+     "answer": 1,
+     "explanation": "La stagflation complique la tâche des banques centrales : monter les taux freine encore la croissance."
+    },
+    {
+     "prompt": "De quel pays la Finlande a-t-elle proclamé son indépendance en 1917 ?",
+     "options": [
+      "La Suède",
+      "L'Allemagne",
+      "La Russie",
+      "Le Danemark"
+     ],
+     "answer": 2,
+     "explanation": "La Finlande était un grand-duché de l'Empire russe depuis 1809."
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "items": [
     {
@@ -1577,122 +1693,6 @@
      ],
      "answer": 1,
      "explanation": "Ellen Johnson Sirleaf, au Liberia (2005), prix Nobel de la paix 2011."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "cat": "Marchés",
-     "title": "Wall Street plonge : le Nasdaq efface ses gains de 2026",
-     "text": "Vendredi, le Nasdaq a chuté de 5,28 % et le S&P 500 de 3,7 %, qui entre en « correction ». Le S&P 500 signe sa pire semaine depuis avril 2025 (-8,6 %). Nvidia a perdu environ 14 %, sur fond d'enquête comptable de la SEC.",
-     "why": "Une « correction », c'est une baisse d'au moins 10 % depuis un sommet ; au-delà de 20 %, on parle de marché baissier (bear market).",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-21-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Des missiles russes tombent en Pologne",
-     "text": "Deux missiles russes, dont un missile de croisière Kh-101, et un drone présumé sont tombés dans le sud-est de la Pologne. L'OTAN dénonce une violation ; son secrétaire général Mark Rutte est attendu sur place.",
-     "why": "La Pologne est membre de l'OTAN : tout incident sur son sol pose la question de l'article 5 (défense collective).",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-21-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : plus de 400 drones et 110 missiles en une nuit",
-     "text": "L'attaque russe a fait huit morts et touché trois ponts sur le Dniepr à Kyiv.",
-     "why": "L'intensité des frappes montre que la guerre continue malgré les discussions diplomatiques.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-21-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Le Danemark expulse l'attaché militaire russe",
-     "text": "Selon les renseignements danois, la Russie est derrière un projet déjoué d'assassinat d'un rappeur ukraino-américain. Moscou dément.",
-     "why": "Expulser un diplomate est l'un des signaux de protestation les plus forts entre États.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-21-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole : troisième baisse hebdomadaire",
-     "text": "Le Brent a clôturé vendredi à 92,57 $ (-3,4 % sur la semaine), le WTI à 83,98 $ (-5,2 %). Les incidents maritimes à Ormuz sont pourtant au plus haut depuis mi-octobre.",
-     "why": "Le marché regarde surtout les flux réels, revenus à la normale, plus que les incidents isolés.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-21-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Rachats et levées de fonds dans la tech",
-     "text": "Databricks a levé des fonds sur une valorisation de 225 milliards de dollars ; Mailchimp a été vendu 3,68 milliards ; CrowdStrike discute avec Zscaler. Par ailleurs, des auteurs poursuivent six grands laboratoires d'IA pour l'utilisation de leurs livres.",
-     "why": "Les droits d'auteur sont l'un des grands risques juridiques des entreprises d'IA.",
-     "source": "Deep Gains",
-     "url": "https://deepgains.substack.com/p/morning-brief-saturday-november-21-9a7ed03f"
-    }
-   ],
-   "history": [
-    {
-     "title": "22 novembre 1963 : assassinat de John F. Kennedy",
-     "text": "Le 35e président des États-Unis est tué à Dallas, au Texas. Lyndon B. Johnson lui succède le jour même, à bord d'Air Force One."
-    },
-    {
-     "title": "22 novembre 1990 : Margaret Thatcher démissionne",
-     "text": "Après 11 ans au pouvoir, la « Dame de fer », première femme Première ministre britannique, quitte Downing Street après une fronde dans son propre parti. John Major lui succède."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "23 nov.",
-     "t": "Ta lettre de reco : prof de finance d'entreprise"
-    },
-    {
-     "date": "25 nov.",
-     "t": "Ton oral de gestion des risques"
-    },
-    {
-     "date": "26 nov.",
-     "t": "Inscription au TOEIC"
-    },
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que signifie « correction » sur un marché boursier ?",
-     "options": [
-      "Une hausse de 10 %",
-      "Une baisse d'au moins 10 % depuis un sommet",
-      "Une erreur de cotation",
-      "Une baisse de 50 %"
-     ],
-     "answer": 1,
-     "explanation": "Correction = -10 % ou plus ; marché baissier (bear market) = -20 % ou plus."
-    },
-    {
-     "prompt": "Pourquoi des missiles en Pologne inquiètent-ils autant ?",
-     "options": [
-      "La Pologne est dans l'UE mais pas dans l'OTAN",
-      "La Pologne est membre de l'OTAN (article 5 de défense collective)",
-      "La Pologne est neutre",
-      "La Pologne produit les missiles"
-     ],
-     "answer": 1,
-     "explanation": "Une attaque contre un membre de l'OTAN peut déclencher l'article 5 : une attaque contre l'un est une attaque contre tous."
-    },
-    {
-     "prompt": "Qui a succédé à Margaret Thatcher en 1990 ?",
-     "options": [
-      "Tony Blair",
-      "John Major",
-      "David Cameron",
-      "Gordon Brown"
-     ],
-     "answer": 1,
-     "explanation": "John Major, conservateur, Premier ministre de 1990 à 1997."
     }
    ]
   }
