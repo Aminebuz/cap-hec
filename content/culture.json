@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "cat": "Finance",
+     "title": "Nvidia chute de 7,8 % : comptes en retard",
+     "text": "Nvidia annonce qu'il publiera en retard son rapport trimestriel (10-Q), une première depuis 2006. L'entreprise invoque des « faiblesses significatives » de contrôle interne, liées à une enquête du conseil d'administration sur son PDG Jensen Huang. L'action a clôturé à 138,81 $ vendredi ; la date limite est le 9 décembre.",
+     "why": "Une « material weakness » de contrôle interne est un signal d'alerte majeur depuis la loi Sarbanes-Oxley : l'auditeur doit la signaler.",
+     "source": "Meskerem Morning Brief",
+     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "Semaine décisive : Fed et inflation",
+     "text": "Après un vendredi rouge (Nasdaq -2,37 %) dû à des créations d'emplois négatives (-6 000), la Fed rend sa décision le 9 décembre et de nouveaux chiffres d'inflation tombent cette semaine.",
+     "why": "L'inflation (CPI) est l'indicateur que la Fed surveille le plus pour fixer ses taux.",
+     "source": "Meskerem / Specterworks",
+     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ormuz : cinq pétroliers en feu",
+     "text": "Les Gardiens de la révolution iraniens disent que cinq pétroliers ont pris feu après des explosions ; l'agence maritime britannique en compte trois. Washington se demande si le F-16 tombé vendredi a été abattu par un tir ami.",
+     "why": "Un détroit fermé ou risqué renchérit le fret et l'assurance maritime : c'est un coût pour toute l'économie mondiale.",
+     "source": "Meskerem (Al Jazeera, AP)",
+     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "Barrick suspend la mine de Reko Diq",
+     "text": "Des militants ont tué 8 otages sur le site de cuivre et d'or au Pakistan (5 Pakistanais, 1 Australien, 2 Sud-Africains). L'opérateur Barrick suspend les travaux.",
+     "why": "Exemple concret de risque pays : il peut geler un projet minier de plusieurs milliards.",
+     "source": "Meskerem (AP, CNN)",
+     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Corne de l'Afrique : combats Éthiopie-Érythrée",
+     "text": "Des affrontements sont signalés près de Badme, zone frontalière disputée. Le Premier ministre éthiopien Abiy Ahmed accuse l'Érythrée d'armer des groupes contre son gouvernement.",
+     "why": "Badme avait déjà déclenché la guerre de 1998-2000, qui a fait des dizaines de milliers de morts.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Grèce : le portail fiscal coupé après une cyberattaque",
+     "text": "Athènes a fermé son portail des impôts pendant trois heures samedi après une attaque contre le système numérique central de l'État. L'auteur est inconnu.",
+     "why": "La numérisation des États en fait des cibles : la cybersécurité devient une question de souveraineté.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-74"
+    }
+   ],
+   "history": [
+    {
+     "title": "7 décembre 1941 : attaque de Pearl Harbor",
+     "text": "Le Japon attaque la flotte américaine à Hawaï ; les États-Unis entrent dans la Seconde Guerre mondiale le lendemain."
+    },
+    {
+     "title": "7 décembre 1972 : la « Bille bleue »",
+     "text": "L'équipage d'Apollo 17 prend la célèbre photo de la Terre entière, l'une des images les plus diffusées de l'histoire."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "9 déc.",
+     "t": "Décision de la Fed ; date limite du 10-Q de Nvidia"
+    },
+    {
+     "date": "11 déc.",
+     "t": "Date limite du budget américain"
+    },
+    {
+     "date": "17 déc.",
+     "t": "Audition de Howard Lutnick sur l'affaire Nvidia"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Que signale une « material weakness » dans les comptes d'une société cotée ?",
+     "options": [
+      "Une baisse du chiffre d'affaires",
+      "Une faiblesse significative du contrôle interne",
+      "Une dette trop élevée",
+      "Un dividende réduit"
+     ],
+     "answer": 1,
+     "explanation": "Elle signifie qu'une erreur importante dans les comptes pourrait ne pas être détectée à temps."
+    },
+    {
+     "prompt": "Quel indicateur d'inflation la Fed suit-elle de près chaque mois ?",
+     "options": [
+      "Le PIB",
+      "Le CPI (indice des prix à la consommation)",
+      "Le chômage",
+      "Le VIX"
+     ],
+     "answer": 1,
+     "explanation": "Le CPI (et le PCE) mesurent l'évolution des prix ; la Fed vise 2 % d'inflation."
+    },
+    {
+     "prompt": "Quel événement a fait entrer les États-Unis dans la Seconde Guerre mondiale ?",
+     "options": [
+      "Le débarquement de Normandie",
+      "L'attaque de Pearl Harbor",
+      "La bataille de Midway",
+      "L'invasion de la Pologne"
+     ],
+     "answer": 1,
+     "explanation": "Pearl Harbor, le 7 décembre 1941 ; le Congrès déclare la guerre au Japon le 8."
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "items": [
     {
@@ -1577,122 +1693,6 @@
      ],
      "answer": 1,
      "explanation": "Les meilleurs jours de Bourse suivent souvent les pires : rester investi et diversifié est la stratégie de long terme classique."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "items": [
-    {
-     "cat": "Marchés",
-     "title": "Wall Street : la pire semaine depuis avril 2025",
-     "text": "Le S&P 500 a perdu 8,6 % et le Nasdaq 10 % sur la semaine. Le S&P 500 et le Dow sont en correction, à plus de 10 % sous leurs records, et le Nasdaq a effacé ses gains de 2026.",
-     "why": "Une correction rappelle que les marchés montent rarement en ligne droite : la diversification sert à amortir ces chocs.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-22-november-2026"
-    },
-    {
-     "cat": "Finance",
-     "title": "Fed : une hausse de taux quasi certaine le 9 décembre",
-     "text": "Les contrats à terme sur les taux donnent plus de 90 % de probabilité d'une hausse d'un quart de point. Mercredi, publication de l'inflation PCE d'octobre (attendue à 3,2 % sur un an pour le PCE sous-jacent).",
-     "why": "Le PCE est l'indicateur d'inflation préféré de la Fed, plus que l'indice des prix à la consommation (CPI).",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-22-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Bahreïn : nouvelle attaque iranienne",
-     "text": "Les Gardiens de la révolution disent avoir frappé deux radars de défense antiaérienne Patriot américains. Bahreïn dit avoir intercepté plusieurs projectiles, mais un site industriel a pris feu (deux blessés). Les Émirats, le Koweït et l'Arabie saoudite condamnent l'attaque.",
-     "why": "Les monarchies du Golfe, qui accueillent des bases américaines, sont en première ligne.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-22-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Groenland : un filtre sur les investissements étrangers",
-     "text": "L'accord de sécurité entre les États-Unis, le Danemark et le Groenland interdit aux investisseurs hors OTAN et hors UE de prendre le contrôle de secteurs sensibles (infrastructures, mines). Le Groenland possède d'importants gisements de terres rares.",
-     "why": "Les terres rares sont indispensables aux batteries, aux éoliennes et à l'armement : la Chine en domine aujourd'hui la production.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-22-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Mer de Chine méridionale : une île artificielle géante",
-     "text": "Selon le centre d'analyse AMTI, les constructions chinoises sur le récif d'Antelope, dans les Paracels, pourraient en faire la plus grande île de la mer de Chine méridionale.",
-     "why": "Construire des îles permet à la Chine d'étendre ses revendications maritimes et militaires.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-22-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Dell, baromètre de la demande en serveurs IA",
-     "text": "Après une semaine noire pour les puces et l'infrastructure IA, les résultats de Dell, mardi soir, serviront de test de la demande réelle en serveurs.",
-     "why": "Les marchés cherchent à savoir si les investissements massifs dans l'IA vont se poursuivre.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-22-november-2026"
-    }
-   ],
-   "history": [
-    {
-     "title": "23 novembre 2005 : Ellen Johnson Sirleaf élue au Liberia",
-     "text": "Elle devient la première femme élue cheffe d'État en Afrique. Elle recevra le prix Nobel de la paix en 2011."
-    },
-    {
-     "title": "23 novembre 1889 : le premier « juke-box »",
-     "text": "À San Francisco, un phonographe à pièces est installé dans un bar : pour 5 cents, on écoute un morceau avec des tubes en guise d'écouteurs. L'ancêtre du streaming payant."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "25 nov.",
-     "t": "Ton oral de gestion des risques + inflation PCE aux États-Unis"
-    },
-    {
-     "date": "26 nov.",
-     "t": "Inscription au TOEIC ; Wall Street fermée (Thanksgiving)"
-    },
-    {
-     "date": "27 nov.",
-     "t": "Fin de la certification HEC"
-    },
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed sur les taux"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel est l'indicateur d'inflation préféré de la Fed ?",
-     "options": [
-      "Le CAC 40",
-      "Le PCE",
-      "Le PIB",
-      "Le VIX"
-     ],
-     "answer": 1,
-     "explanation": "Le PCE (Personal Consumption Expenditures) ; le CPI est l'autre grand indice d'inflation."
-    },
-    {
-     "prompt": "À quoi servent principalement les terres rares ?",
-     "options": [
-      "À l'agriculture",
-      "Aux batteries, aimants d'éoliennes et à l'électronique",
-      "Au béton",
-      "Au textile"
-     ],
-     "answer": 1,
-     "explanation": "Elles sont indispensables à la transition énergétique et à la défense, d'où leur importance stratégique."
-    },
-    {
-     "prompt": "Qui fut la première femme élue cheffe d'État en Afrique ?",
-     "options": [
-      "Wangari Maathai",
-      "Ellen Johnson Sirleaf",
-      "Joyce Banda",
-      "Ngozi Okonjo-Iweala"
-     ],
-     "answer": 1,
-     "explanation": "Ellen Johnson Sirleaf, au Liberia (2005), prix Nobel de la paix 2011."
     }
    ]
   }
