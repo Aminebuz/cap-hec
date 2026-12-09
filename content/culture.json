@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "cat": "Finance",
+     "title": "La Fed devrait remonter ses taux aujourd'hui",
+     "text": "Une hausse d'un quart de point, de 3,75-4,00 % à 4,00-4,25 %, est jugée probable à environ 95 % par CME FedWatch, malgré la perte de 6 000 emplois en novembre. Le gouverneur Christopher Waller juge même un demi-point « probablement nécessaire ».",
+     "why": "Relever les taux alors que l'emploi faiblit montre que la Fed fait passer la lutte contre l'inflation avant la croissance.",
+     "source": "AND Magazine / US News America",
+     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Tesla -10 %, Nvidia -5 %, pétrole en baisse",
+     "text": "Le S&P 500 perd 1,02 % lundi. Tesla chute de 10,4 % après l'arrêt des discussions de fusion avec SpaceX, faute d'accord sur la valorisation. Le Brent recule pour la 4e séance, vers 89-90 $. La réserve stratégique de pétrole américaine tombe à 267 millions de barils, au plus bas depuis 1982.",
+     "why": "En fusion, tout se joue sur la valorisation relative : sans accord sur le prix, il n'y a pas d'opération.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Shutdown vendredi soir ? Trump menace de retirer des troupes",
+     "text": "Le financement fédéral expire vendredi 11 décembre. Les républicains de la Chambre veulent prolonger le budget actuel jusqu'en mars ; le Sénat veut un paquet plus large. Trump affirme qu'un shutdown forcerait des retraits de troupes (Corée du Sud, Japon, Europe) et l'arrêt de l'aide à l'Ukraine.",
+     "why": "Environ 80 000 soldats américains sont stationnés en Europe : la sécurité européenne dépend en partie du budget américain.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Iran : Washington veut tarir ses revenus pétroliers",
+     "text": "Le secrétaire au Trésor Scott Bessent affirme que l'Iran perdra tous ses revenus pétroliers d'ici la fin du mois. Le Qatar condamne une attaque contre son méthanier Umm Slal. L'AIEA n'a plus accès aux sites nucléaires iraniens depuis juin 2025.",
+     "why": "Le Qatar est l'un des premiers exportateurs de GNL : toute attaque menace l'approvisionnement en gaz de l'Europe et de l'Asie.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Israël : vote de confiance serré",
+     "text": "Le gouvernement minoritaire de Gadi Eisenkot compte 47 soutiens contre 46 pour le bloc de Netanyahou. Le vote doit avoir lieu d'ici le 14 décembre ; s'il échoue, des élections suivraient sous 90 jours.",
+     "why": "Avec un parlement fragmenté, de petits partis peuvent faire et défaire les gouvernements.",
+     "source": "AND Magazine (Reuters)",
+     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
+    },
+    {
+     "cat": "Tech",
+     "title": "Des hackers liés à la Chine auraient piraté la CIA et le FBI",
+     "text": "Selon le New York Times, ils auraient utilisé l'outil d'IA Artex pour pénétrer des réseaux fédéraux. Pékin dément. Un système de paiement des fournisseurs du Département d'État est en panne depuis deux semaines.",
+     "why": "L'IA accélère les attaques : les entreprises et les États doivent adapter leur cybersécurité.",
+     "source": "AND Magazine",
+     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
+    }
+   ],
+   "history": [
+    {
+     "title": "9 décembre 1905 : loi de séparation des Églises et de l'État",
+     "text": "La France pose le principe de laïcité : l'État ne reconnaît ni ne finance aucun culte."
+    },
+    {
+     "title": "9 décembre 1948 : convention de l'ONU contre le génocide",
+     "text": "L'Assemblée générale adopte la convention qui définit et punit le crime de génocide."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "9 déc.",
+     "t": "Décision de la Fed ; date limite du 10-Q de Nvidia"
+    },
+    {
+     "date": "10 déc.",
+     "t": "Audition de Jensen Huang"
+    },
+    {
+     "date": "11 déc.",
+     "t": "Fin du financement fédéral américain"
+    },
+    {
+     "date": "14 déc.",
+     "t": "Vote de confiance à la Knesset"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Si la Fed relève ses taux d'un quart de point depuis 3,75-4,00 %, quelle sera la nouvelle fourchette ?",
+     "options": [
+      "3,50-3,75 %",
+      "4,00-4,25 %",
+      "4,25-4,50 %",
+      "4,50-4,75 %"
+     ],
+     "answer": 1,
+     "explanation": "Un quart de point = 0,25 point : 3,75-4,00 % devient 4,00-4,25 %."
+    },
+    {
+     "prompt": "Quelle loi française date du 9 décembre 1905 ?",
+     "options": [
+      "La loi sur les congés payés",
+      "La loi de séparation des Églises et de l'État",
+      "La loi Ferry sur l'école",
+      "La loi sur le droit de vote des femmes"
+     ],
+     "answer": 1,
+     "explanation": "Elle fonde la laïcité ; l'école gratuite et obligatoire date des lois Ferry (1881-1882)."
+    },
+    {
+     "prompt": "Pourquoi les négociations de fusion Tesla-SpaceX ont-elles échoué ?",
+     "options": [
+      "Un refus des autorités de la concurrence",
+      "Un désaccord sur la valorisation",
+      "Une faillite de SpaceX",
+      "Une décision de justice"
+     ],
+     "answer": 1,
+     "explanation": "Les deux parties n'ont pas trouvé d'accord sur la valeur de chaque entreprise."
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "items": [
     {
@@ -1577,122 +1693,6 @@
      ],
      "answer": 1,
      "explanation": "Thanksgiving, 4e jeudi de novembre, est un jour férié aux États-Unis."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "items": [
-    {
-     "cat": "Planète",
-     "title": "La COP31 se termine sans accord",
-     "text": "Le sommet climatique d'Antalya (Turquie) s'est achevé sans accord, l'Union européenne ayant rejeté le projet de « Pacte d'Antalya ».",
-     "why": "Sans consensus, les engagements de réduction des émissions avancent pays par pays, plus lentement.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-24-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Iran : 7 conditions avant toute négociation",
-     "text": "Le président du Parlement iranien exige notamment la fin du blocus, la levée des sanctions et le déblocage des avoirs gelés. Le Qatar tente une médiation après une rencontre avec JD Vance et Marco Rubio. Le Trésor américain a sanctionné une vingtaine de réseaux bancaires parallèles iraniens.",
-     "why": "Les avoirs gelés et les sanctions financières sont une arme économique majeure.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-24-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Europe : prête à négocier directement avec la Russie",
-     "text": "Friedrich Merz et Mark Rutte (OTAN) affirment que l'Europe est prête à des négociations directes avec Moscou, sans proposition formelle à ce stade. L'Ukraine dit avoir coulé une corvette russe au large de la Libye (non confirmé).",
-     "why": "Après le sommet de Shenzhen, l'Europe veut retrouver une place à la table.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-24-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "L'Estonie ferme ses 5 postes-frontières routiers avec la Russie",
-     "text": "À partir du 1er décembre ; le fret ferroviaire reste possible sous contrôle douanier.",
-     "why": "Les pays baltes renforcent leurs frontières face aux menaces hybrides (sabotage, migrations instrumentalisées).",
-     "source": "The Day Watch",
-     "url": "https://thedaywatch.substack.com/p/the-day-watch-morning-brief-24-november"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole au plus bas depuis trois mois",
-     "text": "Le Brent tourne autour de 88-89 $, plus de 20 % sous les sommets de fin octobre ; le WTI autour de 79-80 $.",
-     "why": "Un pétrole moins cher réduit l'inflation importée, une bonne nouvelle pour les pays consommateurs comme la France.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-24-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Nvidia : un comité « sécurité nationale » au conseil",
-     "text": "Après le retour de Jensen Huang, le conseil crée un comité de sécurité nationale et de contrôle des exportations ; l'action a clôturé en hausse de 31 % lundi. Washington ajoute 7 entreprises d'Asie du Sud-Est, dont un client de Nvidia à Singapour, à sa liste noire commerciale.",
-     "why": "Les puces d'IA sont devenues un enjeu de sécurité nationale, pas seulement commercial.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-24-november-2026"
-    }
-   ],
-   "history": [
-    {
-     "title": "25 novembre 1867 : Alfred Nobel et la dynamite",
-     "text": "Le chimiste suédois fait breveter sa dynamite aux États-Unis. Sa fortune financera plus tard les prix Nobel, créés par son testament en 1895."
-    },
-    {
-     "title": "25 novembre 1952 : « La Souricière » d'Agatha Christie",
-     "text": "La pièce est créée à Londres. Elle sera jouée sans interruption pendant des décennies : c'est la pièce restée le plus longtemps à l'affiche de l'histoire du théâtre."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "25 nov.",
-     "t": "Ton oral de gestion des risques ; inflation PCE aux États-Unis"
-    },
-    {
-     "date": "26 nov.",
-     "t": "Inscription au TOEIC ; Wall Street fermée (Thanksgiving)"
-    },
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+"
-    },
-    {
-     "date": "1er déc.",
-     "t": "L'Estonie ferme sa frontière routière avec la Russie"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Qu'a financé la fortune d'Alfred Nobel ?",
-     "options": [
-      "La tour Eiffel",
-      "Les prix Nobel",
-      "L'ONU",
-      "Les Jeux olympiques"
-     ],
-     "answer": 1,
-     "explanation": "Son testament de 1895 crée les prix Nobel, décernés depuis 1901."
-    },
-    {
-     "prompt": "Pourquoi un pétrole moins cher est-il plutôt une bonne nouvelle pour la France ?",
-     "options": [
-      "Elle exporte beaucoup de pétrole",
-      "Il réduit l'inflation importée et la facture énergétique",
-      "Il augmente les recettes de TVA",
-      "Il n'a aucun effet"
-     ],
-     "answer": 1,
-     "explanation": "La France importe presque tout son pétrole : un baril moins cher allège les coûts des entreprises et des ménages."
-    },
-    {
-     "prompt": "Comment s'est terminée la COP31 ?",
-     "options": [
-      "Par un accord historique",
-      "Sans accord, l'UE ayant rejeté le projet",
-      "Par la sortie de la Chine",
-      "Elle a été reportée"
-     ],
-     "answer": 1,
-     "explanation": "L'UE a rejeté le projet de « Pacte d'Antalya », jugé insuffisant."
     }
    ]
   }
