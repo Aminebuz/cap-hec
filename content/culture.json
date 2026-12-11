@@ -1,6 +1,130 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "cat": "Économie",
+     "title": "Inflation à 3,7 %, le Canada monte aussi ses taux",
+     "text": "Aux États-Unis, les prix à la consommation (CPI) baissent de 0,1 % en novembre grâce à l'essence, mais l'inflation reste à 3,7 % sur un an. L'inflation sous-jacente (PCE hors énergie et alimentation) atteint 3,3 %, son rythme le plus rapide depuis novembre 2023. La Banque du Canada relève son taux à 2,75 %, deuxième hausse d'affilée.",
+     "why": "L'inflation sous-jacente, sans énergie ni alimentation, montre la tendance de fond : c'est elle que les banques centrales regardent le plus.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Shutdown : dernier jour pour voter le budget",
+     "text": "Le Sénat a bloqué un grand plan de fin d'année (45 voix contre 50, il en fallait 60). La Chambre a adopté un budget provisoire jusqu'au 19 mars 2027 (344-74), qui doit encore passer au Sénat aujourd'hui. Sans loi signée avant minuit, l'État fédéral ferme samedi.",
+     "why": "La règle des 60 voix (« filibuster ») oblige la majorité à trouver des voix dans l'opposition.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Israël : la Knesset vote sur la fin de l'ère Netanyahou",
+     "text": "Les députés votent aujourd'hui sur le gouvernement de Gadi Eisenkot ; s'il est approuvé, il mettrait fin au mandat de Benyamin Netanyahou.",
+     "why": "Netanyahou est le Premier ministre resté le plus longtemps au pouvoir dans l'histoire d'Israël.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : Moscou revendique Orikhiv, Poutine en conférence",
+     "text": "Le chef d'état-major russe affirme avoir pris Orikhiv, ce que Kiev dément. Une frappe ukrainienne sur Taganrog aurait fait 8 morts. Vladimir Poutine tient aujourd'hui sa grande conférence de presse annuelle.",
+     "why": "Les revendications territoriales pèsent sur les négociations : chaque camp veut négocier en position de force.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
+    },
+    {
+     "cat": "Finance",
+     "title": "Nvidia publie enfin ses comptes",
+     "text": "Le groupe a déposé son rapport trimestriel en retard. L'acte d'accusation du 8 décembre vise trois hommes pour la contrebande de puces Nvidia vers la Chine, pour environ 2,5 milliards de dollars, mais il n'inculpe ni Nvidia ni Megaspeed. Jensen Huang est auditionné à huis clos aujourd'hui.",
+     "why": "Publier ses comptes rassure les marchés : un retard prolongé aurait pu entraîner des sanctions de la SEC.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Cyberattaques : l'aéroport de Singapour et 17 États américains touchés",
+     "text": "L'aéroport de Changi annonce le vol des données de 1,7 million de passagers. Aux États-Unis, des attaques utilisant l'IA ont visé les systèmes d'allocations chômage d'au moins 17 États.",
+     "why": "Les données personnelles valent cher : le RGPD impose aux entreprises européennes de signaler toute fuite sous 72 heures.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Corée du Sud : la présidente de la Cour suprême destituée par le Parlement",
+     "text": "Les députés votent sa destitution (169 contre 4) ; la Cour constitutionnelle décidera si elle quitte ses fonctions. Les critiques y voient une atteinte à l'indépendance de la justice.",
+     "why": "La séparation des pouvoirs suppose que le Parlement ne contrôle pas les juges.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-77"
+    }
+   ],
+   "history": [
+    {
+     "title": "11 décembre 1946 : création de l'UNICEF",
+     "text": "L'ONU crée un fonds d'urgence pour les enfants victimes de la Seconde Guerre mondiale."
+    },
+    {
+     "title": "11 décembre 1997 : adoption du protocole de Kyoto",
+     "text": "Premier accord international fixant aux pays industrialisés des objectifs chiffrés de réduction de leurs émissions de gaz à effet de serre."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "11 déc.",
+     "t": "Date limite du budget américain ; vote à la Knesset"
+    },
+    {
+     "date": "17-18 déc.",
+     "t": "Sommet européen (budget, prêt à l'Ukraine)"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Que mesure l'inflation « sous-jacente » (core) ?",
+     "options": [
+      "L'inflation de l'énergie seule",
+      "L'inflation hors énergie et alimentation",
+      "Les salaires",
+      "Le prix de l'immobilier"
+     ],
+     "answer": 1,
+     "explanation": "On retire les prix les plus volatils pour voir la tendance de fond."
+    },
+    {
+     "prompt": "Combien de voix faut-il au Sénat américain pour mettre fin à un « filibuster » ?",
+     "options": [
+      "50",
+      "51",
+      "60",
+      "67"
+     ],
+     "answer": 2,
+     "explanation": "60 sur 100 ; 67 est la majorité des deux tiers (traités, destitution)."
+    },
+    {
+     "prompt": "Quel accord climatique a été adopté le 11 décembre 1997 ?",
+     "options": [
+      "L'accord de Paris",
+      "Le protocole de Kyoto",
+      "Le protocole de Montréal",
+      "La COP 21"
+     ],
+     "answer": 1,
+     "explanation": "Kyoto (1997) ; l'accord de Paris date de 2015 (COP 21)."
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "items": [
     {
@@ -1577,122 +1701,6 @@
      ],
      "answer": 2,
      "explanation": "La Nouvelle-Zélande, en 1893. En France, en 1945."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Koweït : deux techniciens italiens tués par des drones iraniens",
-     "text": "Selon le ministre italien des Affaires étrangères, Antonio Tajani, deux civils italiens, techniciens de défense antiaérienne, ont été tués ; un Koweïtien et un Pakistanais ont été blessés.",
-     "why": "La guerre dans le Golfe touche désormais directement des ressortissants européens.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-26-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Le pétrole remonte au-dessus de 95 $",
-     "text": "Le Brent a clôturé mercredi à 94,61 $ (+3,5 %) et dépassait 96 $ jeudi, après la frappe revendiquée par les Houthis sur la raffinerie saoudienne de Ras Tanura, où les chargements auraient été suspendus. L'OPEP+ se réunit dimanche pour fixer les quotas 2027.",
-     "why": "Quand l'offre physique est menacée (raffinerie, terminal), le prix réagit immédiatement, même en période d'excédent.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-26-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Iran – États-Unis : contacts via Jared Kushner",
-     "text": "L'envoyé américain dit avoir rencontré des responsables iraniens et que « toutes les options » restent ouvertes ; Téhéran maintient ses sept conditions, dont la levée du blocus. Le Qatar joue les médiateurs.",
-     "why": "Les canaux discrets précèdent souvent les négociations officielles.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-26-november-2026"
-    },
-    {
-     "cat": "France",
-     "title": "Grève surprise à l'Eurostar",
-     "text": "Des trains Eurostar entre Paris et Londres ont été annulés à cause d'une grève inattendue.",
-     "why": "Le lien ferroviaire transmanche est vital pour le tourisme et les affaires entre la France et le Royaume-Uni.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-67"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : missiles et drones dans la nuit",
-     "text": "La Russie a tiré des missiles balistiques et 113 drones ; l'armée de l'air ukrainienne dit en avoir neutralisé 87.",
-     "why": "La guerre d'usure continue malgré les contacts diplomatiques.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-26-november-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "La Chine envoie un astronaute pakistanais dans l'espace",
-     "text": "Le vaisseau Shenzhou 24 transporte deux astronautes chinois et un Pakistanais.",
-     "why": "Le spatial est aussi un outil diplomatique : la Chine ouvre sa station à ses partenaires.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-67"
-    }
-   ],
-   "history": [
-    {
-     "title": "27 novembre 1942 : sabordage de la flotte à Toulon",
-     "text": "Pour empêcher les Allemands de s'en emparer, la marine française saborde près de 90 navires dans la rade de Toulon."
-    },
-    {
-     "title": "27 novembre 1967 : le « non » de De Gaulle au Royaume-Uni",
-     "text": "Lors d'une conférence de presse, le général de Gaulle s'oppose pour la deuxième fois à l'entrée du Royaume-Uni dans la Communauté économique européenne. Le pays n'y entrera qu'en 1973."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "28 nov.",
-     "t": "Élections locales à Taïwan"
-    },
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+ (quotas 2027)"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Point candidatures (calendriers Dauphine, ESCP, PGE)"
-    },
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed sur les taux"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Pourquoi la flotte française s'est-elle sabordée à Toulon en 1942 ?",
-     "options": [
-      "Pour éviter qu'elle tombe aux mains des Allemands",
-      "À cause d'une tempête",
-      "Pour rejoindre les Alliés",
-      "À la suite d'une mutinerie"
-     ],
-     "answer": 0,
-     "explanation": "Les marins ont coulé leurs propres navires plutôt que de les livrer à l'Allemagne."
-    },
-    {
-     "prompt": "En quelle année le Royaume-Uni a-t-il finalement rejoint la CEE ?",
-     "options": [
-      "1957",
-      "1967",
-      "1973",
-      "1992"
-     ],
-     "answer": 2,
-     "explanation": "En 1973, après deux refus du général de Gaulle (1963 et 1967)."
-    },
-    {
-     "prompt": "Qu'est-ce que l'OPEP+ va décider dimanche ?",
-     "options": [
-      "Le prix de l'essence en France",
-      "Les quotas de production de pétrole pour 2027",
-      "Le taux de la Fed",
-      "Le budget européen"
-     ],
-     "answer": 1,
-     "explanation": "Les pays producteurs fixent combien ils produisent, ce qui influence le prix du baril."
     }
    ]
   }
