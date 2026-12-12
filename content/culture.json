@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Israël : Eisenkot remplace Netanyahou",
+     "text": "La Knesset a approuvé par 58 voix contre 50 (11 abstentions) le gouvernement minoritaire de Gadi Eisenkot, ancien chef de l'armée. Il s'appuie notamment sur le parti ultra-orthodoxe Judaïsme unifié de la Torah. Benyamin Netanyahou quitte le pouvoir après plus de 19 ans au total, un record en Israël. Eisenkot promet une commission d'enquête sur les failles du 7 octobre.",
+     "why": "Un gouvernement minoritaire est fragile : il dépend de l'abstention d'une partie de l'opposition pour chaque vote important.",
+     "source": "GV Wire (AP)",
+     "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+    },
+    {
+     "cat": "Politique",
+     "title": "États-Unis : le shutdown est évité",
+     "text": "Le Sénat a voté (82-14) quelques heures avant minuit un budget provisoire qui finance la plupart des administrations jusqu'au 19 mars. Le grand paquet législatif et l'amendement limitant les frappes contre l'Iran ont été écartés. Le Congrès passe sous contrôle démocrate le 3 janvier.",
+     "why": "Un budget provisoire (continuing resolution) ne règle rien : il repousse simplement la négociation de trois mois.",
+     "source": "The Thursday Times",
+     "url": "https://thursdaytimes.com/2026/12/12/news/international/senate-passes-stopgap-bill-averting-us-government-shutdown/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Wall Street : pire séance depuis début novembre",
+     "text": "Jeudi, le Dow Jones a chuté de 3,13 %, le S&P 500 de 2,91 % et le Nasdaq de 3,03 %. Les 11 secteurs sont en baisse, et l'indice de la peur VIX bondit de 26,5 %, à 26,23. En cause : la hausse des taux de la Fed et les doutes sur le financement de l'IA. Nvidia perd 5,5 %, à 125,57 $.",
+     "why": "Le VIX mesure la volatilité attendue sur le S&P 500 : au-dessus de 20-25, les investisseurs sont nerveux.",
+     "source": "Meskerem (Reuters, Dow Jones)",
+     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "Inflation : 3,7 % sur un an en novembre",
+     "text": "Les prix ont baissé de 0,1 % sur le mois grâce à l'essence ; l'inflation sous-jacente est à 2,9 % sur un an, conforme aux attentes.",
+     "why": "Même avec une inflation qui ralentit, la Fed prévoit d'autres hausses : elle veut ramener durablement les prix vers 2 %.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ormuz : l'Iran menace les navires liés à Israël",
+     "text": "Téhéran annonce que les navires faisant escale dans des ports israéliens seront interdits du détroit d'Ormuz pendant 24 mois à partir de début 2027. La Chambre des représentants a voté une résolution pour limiter les pouvoirs de guerre de Trump contre l'Iran.",
+     "why": "Le transport maritime pourrait devoir choisir entre Israël et le Golfe : un risque pour les chaînes logistiques.",
+     "source": "Meskerem (Newsquawk)",
+     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Corne de l'Afrique : l'Érythrée mobilise",
+     "text": "La BBC décrit une mobilisation militaire de grande ampleur en Érythrée ; des combats sont signalés dans le Tigré. L'agence Fitch avertit qu'un nouveau conflit menacerait la reprise économique de l'Éthiopie.",
+     "why": "Les agences de notation intègrent le risque de guerre dans la note souveraine, ce qui renchérit l'emprunt d'un pays.",
+     "source": "Meskerem (BBC, Fitch)",
+     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "12 décembre 2015 : adoption de l'accord de Paris",
+     "text": "195 pays s'engagent à la COP 21 à limiter le réchauffement « bien en dessous » de 2 °C."
+    },
+    {
+     "title": "12 décembre 1901 : premier signal radio transatlantique",
+     "text": "Guglielmo Marconi capte à Terre-Neuve un message envoyé depuis la Cornouailles anglaise."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "17-18 déc.",
+     "t": "Sommet européen"
+    },
+    {
+     "date": "3 jan.",
+     "t": "Le Congrès américain passe aux démocrates"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "19 mars",
+     "t": "Nouvelle échéance budgétaire américaine"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Que mesure l'indice VIX ?",
+     "options": [
+      "Le cours de l'or",
+      "La volatilité attendue du S&P 500",
+      "Le taux de chômage",
+      "L'inflation"
+     ],
+     "answer": 1,
+     "explanation": "Surnommé « indice de la peur », il monte quand les investisseurs anticipent de fortes variations."
+    },
+    {
+     "prompt": "Jusqu'à quand le budget provisoire américain finance-t-il la plupart des administrations ?",
+     "options": [
+      "31 décembre 2026",
+      "19 mars 2027",
+      "30 septembre 2027",
+      "3 janvier 2027"
+     ],
+     "answer": 1,
+     "explanation": "Le 19 mars ; quelques postes (anciens combattants, Congrès) sont financés jusqu'au 30 septembre."
+    },
+    {
+     "prompt": "Quel accord climatique a été adopté le 12 décembre 2015 ?",
+     "options": [
+      "Le protocole de Kyoto",
+      "L'accord de Paris",
+      "Le Pacte vert européen",
+      "L'accord de Glasgow"
+     ],
+     "answer": 1,
+     "explanation": "À la COP 21 : objectif bien en dessous de 2 °C, si possible 1,5 °C."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "items": [
     {
@@ -1585,122 +1701,6 @@
      ],
      "answer": 1,
      "explanation": "Le prix de référence a pu être gonflé : seul l'historique des prix permet de juger."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "items": [
-    {
-     "cat": "Économie",
-     "title": "Washington propose de nouveaux droits de douane sur 14 économies",
-     "text": "Après des enquêtes sur les surcapacités industrielles, le représentant américain au Commerce propose jusqu'à 20 % sur la Chine, 15 % sur l'UE, le Japon, la Corée du Sud et Taïwan, 18 % sur plusieurs pays d'Asie du Sud-Est, et jusqu'à 25 % sur l'Inde. Ce sont des propositions, pas encore des droits en vigueur.",
-     "why": "Des droits de douane renchérissent les exportations européennes vers les États-Unis : ils pèsent sur les entreprises exportatrices françaises.",
-     "source": "TMGM",
-     "url": "https://tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-11-26"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Bourses en hausse, Séoul +4,8 %",
-     "text": "L'indice européen STOXX 600 a gagné 1,75 %. En Asie, le KOSPI coréen a bondi de 4,81 %, le Nikkei de 1,99 % et Shanghai de près de 3 %, Pékin annonçant un soutien accru aux marchés actions. Les contrats à terme américains montaient fortement avant la réouverture post-Thanksgiving.",
-     "why": "Quand un État soutient sa Bourse (fonds publics, incitations aux dividendes), les investisseurs anticipent une hausse.",
-     "source": "TMGM",
-     "url": "https://tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-11-26"
-    },
-    {
-     "cat": "Finance",
-     "title": "La Corée du Sud relève ses taux",
-     "text": "La Banque de Corée a monté son taux de 0,25 point, à 3,25 % (+0,75 point en 2026), et relevé fortement ses prévisions de croissance (3,9 % en 2026). Au Japon, l'inflation de Tokyo ralentit à 2,8 %.",
-     "why": "Une banque centrale relève ses taux pour freiner l'inflation quand l'économie tourne fort.",
-     "source": "TMGM",
-     "url": "https://tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-11-26"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole : +8 % en trois séances",
-     "text": "Le Brent dépasse 96 $ après une attaque qui a perturbé la raffinerie saoudienne de Jazan (un mort). L'OPEP+ se réunit dimanche et pourrait maintenir ses quotas jusqu'au 1er trimestre 2027.",
-     "why": "Les prix du pétrole restent très sensibles aux attaques sur les infrastructures du Golfe.",
-     "source": "TMGM",
-     "url": "https://tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-11-26"
-    },
-    {
-     "cat": "Politique",
-     "title": "BCE : un Espagnol en route pour la présidence",
-     "text": "Selon Reuters, les dirigeants européens s'apprêtaient à soutenir l'Espagnol Pablo Hernández de Cos pour la présidence de la Banque centrale européenne. Ce n'est pas encore une nomination officielle.",
-     "why": "La BCE fixe les taux d'intérêt de la zone euro : son président influence le coût du crédit en France.",
-     "source": "TMGM",
-     "url": "https://tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-11-26"
-    },
-    {
-     "cat": "Politique",
-     "title": "Serbie : un professeur candidat du mouvement étudiant",
-     "text": "Le mouvement étudiant serbe présente le professeur de chimie Radomir Saicic à l'élection présidentielle du 27 décembre, après sa victoire aux législatives d'octobre.",
-     "why": "Un mouvement né dans les universités devenu force politique : un cas rare en Europe.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-68"
-    }
-   ],
-   "history": [
-    {
-     "title": "28 novembre 1520 : Magellan entre dans le Pacifique",
-     "text": "Après avoir franchi le détroit qui porte aujourd'hui son nom, au sud de l'Amérique, Magellan atteint un océan si calme qu'il le baptise « Pacifique »."
-    },
-    {
-     "title": "28 novembre 1893 : les Néo-Zélandaises votent",
-     "text": "La Nouvelle-Zélande est le premier pays au monde où les femmes votent à une élection nationale. En France, il faudra attendre 1945."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+ (quotas 2027)"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Point candidatures (Dauphine, ESCP, PGE)"
-    },
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed"
-    },
-    {
-     "date": "18 déc.",
-     "t": "Décision de la Banque du Japon"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel droit de douane Washington propose-t-il sur l'Union européenne ?",
-     "options": [
-      "5 %",
-      "15 %",
-      "25 %",
-      "50 %"
-     ],
-     "answer": 1,
-     "explanation": "15 %, comme pour le Japon, la Corée du Sud et Taïwan ; ce n'est qu'une proposition à ce stade."
-    },
-    {
-     "prompt": "Pourquoi une banque centrale relève-t-elle ses taux ?",
-     "options": [
-      "Pour relancer l'économie",
-      "Pour freiner l'inflation",
-      "Pour baisser le chômage immédiatement",
-      "Pour dévaluer sa monnaie"
-     ],
-     "answer": 1,
-     "explanation": "Un crédit plus cher ralentit la demande, donc la hausse des prix."
-    },
-    {
-     "prompt": "Quel a été le premier pays où les femmes ont voté à une élection nationale ?",
-     "options": [
-      "La France",
-      "Le Royaume-Uni",
-      "La Nouvelle-Zélande",
-      "Les États-Unis"
-     ],
-     "answer": 2,
-     "explanation": "La Nouvelle-Zélande, en 1893. En France, en 1945."
     }
    ]
   }
