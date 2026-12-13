@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "cat": "Finance",
+     "title": "Broadcom : des résultats records grâce à l'IA",
+     "text": "Chiffre d'affaires trimestriel de 35,44 milliards de dollars (+97 %), dont 22,3 milliards liés aux puces d'IA (+245 %). Le groupe relève sa prévision 2027 de revenus IA à 125 milliards, augmente son dividende de 11 % et lance un rachat d'actions de 20 milliards. L'action bondit de 8,7 %.",
+     "why": "Rachat d'actions et hausse du dividende sont deux façons de rendre du cash aux actionnaires : un classique d'oral en finance d'entreprise.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Pétrole au plus bas depuis août",
+     "text": "Le Brent a perdu 5,41 $ à 84,77 $ et le WTI 4,71 $ à 77,20 $. Après la chute de jeudi (S&P 500 -2,9 %), Wall Street rebondit vendredi, portée par les semi-conducteurs (Nasdaq 100 +1,3 %).",
+     "why": "Un pétrole moins cher fait baisser l'inflation, ce qui peut freiner les futures hausses de taux.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : trêves de fêtes et échange de 3 404 prisonniers",
+     "text": "Donald Trump annonce que Vladimir Poutine accepte deux trêves (31 décembre-2 janvier et 6-8 janvier) et un échange de 1 702 prisonniers de chaque côté ; Volodymyr Zelensky soutient ces propositions. La veille, des frappes russes sur deux bus à Zaporijia ont fait au moins 25 morts, et une voiture piégée a tué un général à Kiev.",
+     "why": "Les trêves ponctuelles servent souvent de test de confiance avant de vraies négociations.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "G20 de Miami : Xi Jinping face à Trump",
+     "text": "Le sommet a lieu les 14 et 15 décembre au golf Trump National Doral. Au programme : IA, armes nucléaires et droits de douane. Trump dit vouloir prolonger la trêve commerciale avec la Chine, qui expire en janvier.",
+     "why": "Une trêve tarifaire entre les deux premières économies du monde pèse sur toutes les chaînes d'approvisionnement.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Iran : la Chambre veut encadrer les pouvoirs de guerre de Trump",
+     "text": "Les députés adoptent de justesse (213 voix contre 208) une résolution non contraignante demandant l'arrêt des hostilités avec l'Iran sans autorisation du Congrès.",
+     "why": "La Constitution américaine donne au Congrès le pouvoir de déclarer la guerre, mais les présidents l'ont souvent contourné.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Data centers IA : un chantier suspendu faute de financement",
+     "text": "Nscale, soutenu par Nvidia, met en pause un site en Virginie-Occidentale le temps de trouver des fonds. La nouvelle a contribué à la chute des valeurs de puces jeudi.",
+     "why": "Les data centers d'IA coûtent des milliards : leur financement par la dette devient un risque surveillé par les marchés.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "13 décembre 1545 : ouverture du concile de Trente",
+     "text": "L'Église catholique lance la Contre-Réforme en réponse au protestantisme."
+    },
+    {
+     "title": "13 décembre 2003 : capture de Saddam Hussein",
+     "text": "L'ancien dictateur irakien est retrouvé caché près de Tikrit par l'armée américaine."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "14-15 déc.",
+     "t": "Sommet du G20 à Miami"
+    },
+    {
+     "date": "17-18 déc.",
+     "t": "Sommet européen"
+    },
+    {
+     "date": "31 déc.",
+     "t": "Début de la trêve des fêtes en Ukraine"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quel est l'effet d'un rachat d'actions sur le bénéfice par action (BPA), à bénéfice égal ?",
+     "options": [
+      "Il baisse",
+      "Il augmente",
+      "Il ne change pas",
+      "Il devient négatif"
+     ],
+     "answer": 1,
+     "explanation": "Moins d'actions en circulation : le même bénéfice est réparti sur moins de titres."
+    },
+    {
+     "prompt": "Où se tient le sommet du G20 de décembre 2026 ?",
+     "options": [
+      "Pékin",
+      "Miami",
+      "Johannesburg",
+      "Paris"
+     ],
+     "answer": 1,
+     "explanation": "Au Trump National Doral, à Miami, les 14 et 15 décembre."
+    },
+    {
+     "prompt": "Quel concile a lancé la Contre-Réforme catholique ?",
+     "options": [
+      "Vatican II",
+      "Le concile de Trente",
+      "Le concile de Nicée",
+      "Le concile de Constance"
+     ],
+     "answer": 1,
+     "explanation": "Ouvert en 1545, il répond à la Réforme protestante."
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "items": [
     {
@@ -1585,122 +1701,6 @@
      ],
      "answer": 2,
      "explanation": "Le prochain couvre 2028-2034, soit 7 ans."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Blocus d'Ormuz : 158 navires détournés",
-     "text": "Le commandement américain dit avoir frappé et immobilisé un vraquier qui se dirigeait vers l'Iran ; au total, 158 navires ont été détournés et 6 immobilisés. Téhéran menace de garder le détroit fermé.",
-     "why": "Le blocus naval est une arme économique : il coupe les revenus pétroliers de l'Iran.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
-    },
-    {
-     "cat": "Politique",
-     "title": "Taïwan : élections locales partagées et retour du nucléaire ?",
-     "text": "Le KMT garde Taipei, New Taipei et Taoyuan ; le DPP remporte Taichung, Tainan et Kaohsiung (3 grandes villes chacun). Un référendum semble avoir annulé la politique « patrie sans nucléaire », en attente de confirmation officielle.",
-     "why": "Taïwan importe presque toute son énergie : revenir au nucléaire est un choix stratégique, notamment pour ses usines de puces.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole : -20 % sur le mois malgré les tensions",
-     "text": "Le Brent a clôturé vendredi à 95,44 $, en hausse sur la semaine (+3,1 %) mais en baisse de près de 20 % sur novembre. L'OPEP+ se réunit aujourd'hui et devrait maintenir ses objectifs de production au 1er trimestre 2027.",
-     "why": "Comparer les variations hebdomadaires et mensuelles évite les conclusions trop rapides.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
-    },
-    {
-     "cat": "Économie",
-     "title": "Faillite de la compagnie aérienne Norse Atlantic",
-     "text": "La compagnie low-cost norvégienne dépose le bilan ; la hausse du prix du kérosène liée à la guerre en Iran a pesé sur ses comptes.",
-     "why": "Le carburant est le premier coût variable d'une compagnie aérienne : les low-cost à faibles marges y sont très exposées.",
-     "source": "World in Summary",
-     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
-    },
-    {
-     "cat": "Économie",
-     "title": "Black Friday : des promotions pas si exceptionnelles",
-     "text": "Selon le Groundwork Collaborative, environ deux tiers des produits en promotion chez Amazon pour le Black Friday avaient déjà été affichés au même prix, ou moins cher, auparavant. Amazon conteste.",
-     "why": "Un prix « barré » ne prouve pas une bonne affaire : il faut comparer à l'historique des prix.",
-     "source": "World in Summary",
-     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Les agents d'achat IA bloqués par les commerçants",
-     "text": "Les agents d'OpenAI, Meta et Google rencontrent des obstacles chez Amazon et d'autres e-commerçants, ce qui pourrait freiner leur développement.",
-     "why": "Les plateformes protègent leur relation directe avec le client, source de données et de publicité.",
-     "source": "World in Summary",
-     "url": "https://www.worldinsummary.com/editions/2026-11-28/"
-    }
-   ],
-   "history": [
-    {
-     "title": "29 novembre 1877 : Edison présente le phonographe",
-     "text": "Thomas Edison fait la démonstration de son phonographe, la première machine capable d'enregistrer et de restituer la voix humaine."
-    },
-    {
-     "title": "29 novembre 1972 : sortie de Pong",
-     "text": "Atari lance Pong, l'un des premiers jeux vidéo à succès commercial : le début d'une industrie qui pèse aujourd'hui plus que le cinéma."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "29 nov.",
-     "t": "Réunion de l'OPEP+ ; ton bilan de la semaine à 18 h"
-    },
-    {
-     "date": "1er déc.",
-     "t": "Point candidatures (calendriers)"
-    },
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed"
-    },
-    {
-     "date": "16 déc.",
-     "t": "Créer ton dossier Sciences Po"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Pourquoi le prix du kérosène est-il crucial pour une compagnie low-cost ?",
-     "options": [
-      "Il est fixé par l'État",
-      "C'est son premier coût variable, et ses marges sont faibles",
-      "Les low-cost n'utilisent pas de kérosène",
-      "Il n'a aucun impact"
-     ],
-     "answer": 1,
-     "explanation": "Avec des marges faibles, une hausse du carburant peut faire basculer une compagnie dans le rouge."
-    },
-    {
-     "prompt": "Qui a inventé le phonographe en 1877 ?",
-     "options": [
-      "Nikola Tesla",
-      "Thomas Edison",
-      "Alexander Graham Bell",
-      "Les frères Lumière"
-     ],
-     "answer": 1,
-     "explanation": "Thomas Edison, première machine à enregistrer et restituer la voix."
-    },
-    {
-     "prompt": "Un produit affiché « -30 % » le jour du Black Friday est-il forcément une bonne affaire ?",
-     "options": [
-      "Oui, toujours",
-      "Non, il faut comparer avec l'historique des prix",
-      "Oui, si c'est sur Amazon",
-      "Non, les promotions sont illégales"
-     ],
-     "answer": 1,
-     "explanation": "Le prix de référence a pu être gonflé : seul l'historique des prix permet de juger."
     }
    ]
   }
