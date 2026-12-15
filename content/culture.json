@@ -1,6 +1,130 @@
 {
  "days": [
   {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "G20 de Miami : sommet sous tension",
+     "text": "Xi Jinping est présent en personne ; Vladimir Poutine intervient en vidéo. L'Afrique du Sud n'est pas invitée et le prince héritier saoudien a annulé sa venue à cause des combats avec les Houthis. Donald Trump signe un accord commercial avec le Vietnam. Le Royaume-Uni prendra la présidence du G20 l'an prochain.",
+     "why": "Le G20 représente environ 85 % du PIB mondial : c'est le principal forum de coordination économique entre grandes puissances.",
+     "source": "US News America / Just Security",
+     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+    },
+    {
+     "cat": "Finance",
+     "title": "BP vend ses actifs de mer du Nord",
+     "text": "Le groupe pétrolier cède son activité britannique en mer du Nord à Serica Energy pour un montant pouvant atteindre 3,6 milliards de dollars.",
+     "why": "Céder des actifs matures permet de réduire la dette et de recentrer l'entreprise : une opération de cession classique en finance d'entreprise.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Rebond attendu, ventes au détail aujourd'hui",
+     "text": "Après une semaine noire (Dow -3,5 %), les contrats à terme remontent lundi ; le Nikkei japonais gagne 1,9 %. Le taux à 10 ans américain est proche de 4,90 %. Oracle publie ses résultats lundi soir, les ventes au détail de novembre tombent mardi et Micron publie jeudi.",
+     "why": "Les ventes au détail mesurent la consommation, moteur d'environ 70 % du PIB américain.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+    },
+    {
+     "cat": "Planète",
+     "title": "Chine : séisme meurtrier dans le Gansu",
+     "text": "Un tremblement de terre de magnitude 5,8 a fait au moins 61 morts et plus de 90 blessés ; plus de 6 300 maisons sont endommagées.",
+     "why": "Les bâtiments ruraux, peu résistants, expliquent un bilan lourd pour un séisme de magnitude moyenne.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Espagne : Puigdemont rentre à Barcelone",
+     "text": "L'ancien président catalan revient après neuf ans d'exil, la Cour suprême ayant jugé qu'il pouvait rentrer sans être arrêté.",
+     "why": "Ce retour intervient alors que la droite (PP-Vox) vient de gagner les législatives : la question catalane revient au centre du jeu.",
+     "source": "Just Security",
+     "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Israël : commission d'enquête sur le 7 octobre",
+     "text": "Le gouvernement de Gadi Eisenkot vote une enquête d'État sur les failles ayant mené à l'attaque du 7 octobre 2023. Des milliers de partisans de la droite manifestent à Tel-Aviv contre le nouveau gouvernement.",
+     "why": "Netanyahou avait toujours refusé une commission d'enquête d'État, plus indépendante qu'une enquête gouvernementale.",
+     "source": "Just Security",
+     "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Panne mondiale chez Meta",
+     "text": "Instagram, Facebook et WhatsApp ont été inaccessibles dans le monde entier dimanche soir ; les services sont revenus lundi matin.",
+     "why": "Quand quelques plateformes concentrent la communication de milliards de personnes, chaque panne devient un risque systémique.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "15 décembre 1791 : ratification du Bill of Rights",
+     "text": "Les dix premiers amendements de la Constitution américaine (liberté d'expression, de religion…) entrent en vigueur."
+    },
+    {
+     "title": "15 décembre 1840 : retour des cendres de Napoléon",
+     "text": "Le corps de l'Empereur, ramené de Sainte-Hélène, est inhumé aux Invalides, à Paris."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "15 déc.",
+     "t": "Fin du G20 ; ventes au détail américaines"
+    },
+    {
+     "date": "17 déc.",
+     "t": "Résultats de Micron"
+    },
+    {
+     "date": "17-18 déc.",
+     "t": "Sommet européen"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quel pays prendra la présidence du G20 après les États-Unis ?",
+     "options": [
+      "La Chine",
+      "Le Royaume-Uni",
+      "L'Afrique du Sud",
+      "Le Brésil"
+     ],
+     "answer": 1,
+     "explanation": "La présidence tourne chaque année ; après les États-Unis (2026), c'est le Royaume-Uni."
+    },
+    {
+     "prompt": "Pourquoi une entreprise cède-t-elle souvent des actifs « matures » ?",
+     "options": [
+      "Pour augmenter sa dette",
+      "Pour se recentrer et réduire sa dette",
+      "Pour payer moins d'impôts uniquement",
+      "Pour quitter la Bourse"
+     ],
+     "answer": 1,
+     "explanation": "La cession rapporte du cash, qui sert à désendetter ou à investir dans les activités jugées plus stratégiques."
+    },
+    {
+     "prompt": "Que contient le Bill of Rights américain ?",
+     "options": [
+      "La déclaration d'indépendance",
+      "Les 10 premiers amendements de la Constitution",
+      "Le traité de Paris de 1783",
+      "La création de la Fed"
+     ],
+     "answer": 1,
+     "explanation": "Ratifié en 1791, il garantit notamment les libertés d'expression et de religion."
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "items": [
     {
@@ -1553,138 +1677,6 @@
      ],
      "answer": 1,
      "explanation": "Un crédit plus cher ralentit la demande, donc l'inflation… et la croissance."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Ormuz : une guerre des mines",
-     "text": "L'Iran affirme qu'un 3e pétrolier a heurté une mine près de l'île de Ghanam (non confirmé). L'armée américaine dit avoir détruit un drone naval iranien avant qu'il ne pose des mines. Depuis le 1er mars, 203 incidents maritimes ont été recensés.",
-     "why": "Environ un cinquième du pétrole mondial transite par Ormuz : chaque incident fait monter les primes d'assurance et le prix du fret.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : Zelensky prêt à geler le front",
-     "text": "Le président ukrainien se dit prêt à une pause des combats sur la ligne de contact, sans reconnaître les annexions russes. Dans la nuit, la Russie a lancé 139 drones ; des sous-stations électriques ont été touchées dans six régions.",
-     "why": "Un gel sans reconnaissance juridique ressemble au modèle coréen de 1953 : armistice, mais pas de paix.",
-     "source": "AND Magazine / The Boston Report",
-     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
-    },
-    {
-     "cat": "Politique",
-     "title": "Espagne : Sánchez reconnaît sa défaite",
-     "text": "Après la victoire du bloc PP-Vox aux législatives, le Premier ministre socialiste a concédé. Le futur gouvernement dépend d'un vote d'investiture au Congrès.",
-     "why": "En régime parlementaire, gagner l'élection ne suffit pas : il faut une majorité pour investir le chef du gouvernement.",
-     "source": "The Boston Report",
-     "url": "https://thebostonreport.com/2026/11/30/morning-briefing-november-30-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole : -20 % en novembre",
-     "text": "Le brut signe sa première baisse mensuelle en cinq mois : le Brent est vers 95 $ contre plus de 110 $ en octobre, à cause de la hausse des stocks. L'OPEP+ repousse sa décision sur les quotas 2027 au 6 juin 2027.",
-     "why": "Les stocks sont un indicateur clé : quand ils montent, l'offre dépasse la demande et le prix baisse.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
-    },
-    {
-     "cat": "Économie",
-     "title": "Cyber Monday : 15,1 milliards attendus",
-     "text": "Adobe prévoit un record de 15,1 milliards de dollars de ventes en ligne aux États-Unis (+6,2 %), après 13,1 milliards au Black Friday. Le trafic venu des assistants IA a doublé.",
-     "why": "L'IA devient un nouveau canal d'acquisition pour le e-commerce, à côté de Google et des réseaux sociaux.",
-     "source": "The Boston Report",
-     "url": "https://thebostonreport.com/2026/11/30/morning-briefing-november-30-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Nvidia convoqué par le Congrès",
-     "text": "Le PDG Jensen Huang sera auditionné à huis clos par trois commissions de la Chambre, puis publiquement jeudi par la commission bancaire du Sénat : comment des puces avancées sont-elles arrivées en Chine ?",
-     "why": "Les contrôles à l'export de puces sont l'arme principale de Washington dans la course technologique avec Pékin.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Groenland : accord de défense Danemark – États-Unis",
-     "text": "Le Parlement danois a approuvé (109-0) un accord qui modernise le pacte de 1951 : extension de la base de Pituffik, nouvelles zones de défense et participation au bouclier antimissile Golden Dome.",
-     "why": "L'Arctique devient stratégique : routes maritimes, ressources et proximité avec la Russie.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-30-november-2026"
-    }
-   ],
-   "history": [
-    {
-     "title": "1er décembre 1955 : Rosa Parks refuse de céder sa place",
-     "text": "À Montgomery (Alabama), son arrestation déclenche le boycott des bus, moment fondateur du mouvement des droits civiques."
-    },
-    {
-     "title": "1er décembre 1959 : signature du traité sur l'Antarctique",
-     "text": "Douze pays font du continent une zone de paix et de recherche scientifique, sans activité militaire."
-    },
-    {
-     "title": "1er décembre 2009 : entrée en vigueur du traité de Lisbonne",
-     "text": "Il crée la présidence stable du Conseil européen et le Haut représentant pour les affaires étrangères."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "1er déc.",
-     "t": "Point candidatures (calendriers) ce soir"
-    },
-    {
-     "date": "4 déc.",
-     "t": "Fin visée de ta certification HEC"
-    },
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Fin du financement du gouvernement américain"
-    },
-    {
-     "date": "16 déc.",
-     "t": "Créer ton dossier Sciences Po"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Pourquoi le prix du pétrole a-t-il baissé en novembre malgré les tensions à Ormuz ?",
-     "options": [
-      "Les stocks ont augmenté",
-      "L'OPEP+ a fermé ses puits",
-      "Le dollar s'est effondré",
-      "La Chine a cessé d'importer"
-     ],
-     "answer": 0,
-     "explanation": "Des stocks en hausse signalent une offre supérieure à la demande."
-    },
-    {
-     "prompt": "Quel traité est entré en vigueur le 1er décembre 2009 ?",
-     "options": [
-      "Maastricht",
-      "Rome",
-      "Lisbonne",
-      "Nice"
-     ],
-     "answer": 2,
-     "explanation": "Le traité de Lisbonne a réformé les institutions de l'UE."
-    },
-    {
-     "prompt": "Pourquoi Jensen Huang (Nvidia) est-il convoqué par le Congrès ?",
-     "options": [
-      "Pour une fraude comptable",
-      "Parce que des puces avancées sont arrivées en Chine",
-      "Pour un projet de fusion",
-      "Pour des licenciements"
-     ],
-     "answer": 1,
-     "explanation": "Les contrôles à l'export visent à priver la Chine des puces d'IA les plus puissantes."
     }
    ]
   }
