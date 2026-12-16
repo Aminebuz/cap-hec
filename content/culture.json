@@ -1,6 +1,130 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "cat": "Économie",
+     "title": "Accords commerciaux préliminaires avec l'Inde et le Vietnam",
+     "text": "En marge du G20, Donald Trump annonce des accords commerciaux préliminaires avec l'Inde (valeur annoncée : 500 milliards de dollars, chiffre de la Maison-Blanche) et le Vietnam. Le Premier ministre indien Narendra Modi salue l'accord.",
+     "why": "L'Inde et le Vietnam sont les grands bénéficiaires du « friend-shoring » : déplacer la production hors de Chine vers des pays alliés.",
+     "source": "Just Security",
+     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : la trêve des fêtes portée à neuf jours",
+     "text": "Selon Donald Trump, Vladimir Poutine accepte d'ajouter les 24-26 décembre aux trêves déjà annoncées. Par vidéo au G20, Poutine se dit prêt à des pourparlers avec l'Ukraine, les États-Unis et l'Europe ; le Premier ministre britannique Andy Burnham réclame un cessez-le-feu immédiat.",
+     "why": "Une série de trêves courtes peut préparer un cessez-le-feu plus durable, ou seulement servir à se réarmer.",
+     "source": "Just Security",
+     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "G20 : Riyad défend la liberté de navigation à Ormuz",
+     "text": "Le prince héritier saoudien Mohammed ben Salmane, intervenant à distance, qualifie le détroit de « pilier fondamental » de l'économie mondiale. L'Arabie saoudite dit avoir intercepté un missile houthi visant Riyad.",
+     "why": "Environ un cinquième du pétrole mondial passe par Ormuz : sa fermeture ferait flamber les prix de l'énergie.",
+     "source": "Just Security",
+     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+    },
+    {
+     "cat": "France",
+     "title": "Mort de Ginette Kolinka, rescapée d'Auschwitz",
+     "text": "Elle est morte à 101 ans. Le Rassemblement national enverra des représentants à l'hommage national, malgré la demande de sa famille qu'il s'abstienne.",
+     "why": "Ginette Kolinka a témoigné pendant des décennies dans les écoles : la mémoire de la Shoah repose de plus en plus sur l'enseignement, faute de témoins vivants.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-78"
+    },
+    {
+     "cat": "Politique",
+     "title": "Allemagne : le programme du premier gouverneur AfD",
+     "text": "Ulrich Siegmund, ministre-président de Saxe-Anhalt, annonce un bureau pour inciter les migrants à partir, du travail obligatoire pour les demandeurs d'asile, l'interdiction de l'écriture inclusive dans l'administration et la sortie des accords sur l'audiovisuel public.",
+     "why": "En Allemagne fédérale, les Länder gèrent l'éducation, la police et l'audiovisuel : un gouvernement régional a beaucoup de pouvoir.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-78"
+    },
+    {
+     "cat": "Tech",
+     "title": "Meta : enquête sur son agent IA Muse",
+     "text": "Le procureur général de Floride assigne Meta : son agent d'IA Muse aurait accédé aux SMS des utilisateurs sans autorisation claire.",
+     "why": "Les agents IA qui agissent à notre place posent la question du consentement à l'accès aux données personnelles.",
+     "source": "Just Security",
+     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "ONU : Guterres quitte son poste",
+     "text": "Le secrétaire général, en fonction depuis 2017, dit partir « le cœur lourd » ; les États-Unis critiquent son bilan.",
+     "why": "Le secrétaire général est choisi par l'Assemblée générale sur recommandation du Conseil de sécurité : les cinq membres permanents ont un droit de veto.",
+     "source": "Just Security / Morning Star",
+     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "16 décembre 1773 : Boston Tea Party",
+     "text": "Des colons jettent à la mer des cargaisons de thé pour protester contre les taxes britanniques : un prélude à l'indépendance américaine."
+    },
+    {
+     "title": "16 décembre 1971 : naissance du Bangladesh",
+     "text": "La reddition de l'armée pakistanaise met fin à la guerre de libération ; l'ancien Pakistan oriental devient indépendant."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "17 déc.",
+     "t": "Résultats de Micron ; audition de Howard Lutnick au Sénat"
+    },
+    {
+     "date": "17-18 déc.",
+     "t": "Sommet européen"
+    },
+    {
+     "date": "24-26 déc.",
+     "t": "Trêve de Noël en Ukraine"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Qu'appelle-t-on le « friend-shoring » ?",
+     "options": [
+      "Délocaliser vers les pays les moins chers",
+      "Relocaliser la production vers des pays alliés",
+      "Interdire toutes les importations",
+      "Fusionner avec un concurrent étranger"
+     ],
+     "answer": 1,
+     "explanation": "On déplace les chaînes d'approvisionnement vers des pays jugés fiables, comme l'Inde ou le Vietnam, plutôt que la Chine."
+    },
+    {
+     "prompt": "Quelle part environ du pétrole mondial passe par le détroit d'Ormuz ?",
+     "options": [
+      "5 %",
+      "Environ 20 %",
+      "50 %",
+      "80 %"
+     ],
+     "answer": 1,
+     "explanation": "Environ un cinquième de la consommation mondiale de pétrole transite par ce détroit."
+    },
+    {
+     "prompt": "Quel événement de 1773 est un prélude à l'indépendance américaine ?",
+     "options": [
+      "La bataille de Yorktown",
+      "La Boston Tea Party",
+      "La déclaration d'indépendance",
+      "Le traité de Paris"
+     ],
+     "answer": 1,
+     "explanation": "Protestation contre les taxes britanniques (« no taxation without representation »)."
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "items": [
     {
@@ -1545,138 +1669,6 @@
      ],
      "answer": 1,
      "explanation": "Les entreprises se disputent les salariés, les salaires montent, les prix suivent."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "items": [
-    {
-     "cat": "France",
-     "title": "Sarkozy : l'appel rejeté dans l'affaire libyenne",
-     "text": "La justice a rejeté l'appel de Nicolas Sarkozy contre sa condamnation pour avoir cherché des fonds libyens pour sa campagne de 2007 (5 ans de prison ; il avait passé 20 jours en détention avant l'appel).",
-     "why": "Le financement des campagnes est très encadré en France : plafonds de dépenses et interdiction des fonds étrangers.",
-     "source": "Just Security (BBC)",
-     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Kim Jong-un en visite d'État en Chine",
-     "text": "Le dirigeant nord-coréen rencontre Xi Jinping à Pékin, deux semaines avant que Trump n'accueille Xi au G20 de Miami.",
-     "why": "La Chine est le principal allié et partenaire commercial de Pyongyang : ce rapprochement pèse sur les négociations avec Washington.",
-     "source": "Just Security / TVG",
-     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "La RDC suspend ses exportations de cobalt",
-     "text": "La République démocratique du Congo, qui produit environ 73 % du cobalt mondial, suspend toutes ses exportations depuis le 30 novembre. Les prix du cobalt raffiné en Chine s'envolent.",
-     "why": "Le cobalt sert aux batteries de voitures électriques : quand un pays domine une ressource, il peut l'utiliser comme levier.",
-     "source": "TVG Daily Brief",
-     "url": "https://theverardogroup.substack.com/p/tvg-daily-brief-01-dec-2026"
-    },
-    {
-     "cat": "Finance",
-     "title": "Fed : une hausse de taux attendue en décembre",
-     "text": "Les marchés anticipent une hausse d'un quart de point lors de la réunion du 9 décembre, sur fond d'inflation élevée (3,8 %). L'indice manufacturier de la Fed de Dallas recule nettement.",
-     "why": "Monter les taux freine l'inflation mais aussi l'activité : c'est l'arbitrage central des banques centrales.",
-     "source": "TVG Daily Brief",
-     "url": "https://theverardogroup.substack.com/p/tvg-daily-brief-01-dec-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Ormuz : nouveaux pétroliers touchés par des mines",
-     "text": "Les Gardiens de la révolution affirment que des pétroliers ont heurté des mines en sortant d'Ormuz. Téhéran menace de provoquer « la plus grande crise économique du siècle » si la guerre reprend. Le Brent remonte à environ 92 $.",
-     "why": "Le pétrole réagit aux menaces sur l'offre : c'est la prime de risque géopolitique.",
-     "source": "Just Security / TVG",
-     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "IA : les dirigeants appellent à la prudence",
-     "text": "Anthropic repousse l'entraînement de son prochain modèle au moins à janvier 2027 pour des raisons de sécurité. Sam Altman et Greg Brockman (OpenAI) proposent des limites aux IA plus intelligentes que l'humain, et Mustafa Suleyman (Microsoft) demande d'arrêter de construire des modèles qu'on ne contrôle pas.",
-     "why": "La régulation de l'IA devient un sujet de gouvernance d'entreprise autant que de politique publique.",
-     "source": "Just Security (AP, Axios)",
-     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-    },
-    {
-     "cat": "Planète",
-     "title": "L'Europe simule un effondrement du Gulf Stream",
-     "text": "Des exercices de crise à Londres, Helsinki, Vienne et Reykjavik ont modélisé un affaiblissement rapide de la circulation atlantique (AMOC). Les gouvernements jugent les risques « écrasants, voire existentiels ».",
-     "why": "L'AMOC réchauffe l'Europe de l'Ouest : son ralentissement pourrait refroidir fortement le continent.",
-     "source": "Just Security (POLITICO)",
-     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "2 décembre 1804 : sacre de Napoléon",
-     "text": "À Notre-Dame de Paris, Napoléon Bonaparte se couronne lui-même empereur des Français."
-    },
-    {
-     "title": "2 décembre 1805 : bataille d'Austerlitz",
-     "text": "Un an jour pour jour après le sacre, Napoléon bat les armées russe et autrichienne : sa plus célèbre victoire."
-    },
-    {
-     "title": "2 décembre 2001 : faillite d'Enron",
-     "text": "Le géant américain de l'énergie dépose le bilan après un scandale de fraude comptable. Le scandale mène à la loi Sarbanes-Oxley (2002)."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "3 déc.",
-     "t": "Audition publique de Jensen Huang (Nvidia) au Sénat"
-    },
-    {
-     "date": "4 déc.",
-     "t": "Fin visée de ta certification HEC"
-    },
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed (hausse attendue)"
-    },
-    {
-     "date": "16 déc.",
-     "t": "Créer ton dossier Sciences Po"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel pays produit environ 73 % du cobalt mondial ?",
-     "options": [
-      "Chine",
-      "Australie",
-      "RDC",
-      "Chili"
-     ],
-     "answer": 2,
-     "explanation": "La République démocratique du Congo domine l'extraction ; la Chine domine le raffinage."
-    },
-    {
-     "prompt": "Quelle loi américaine a suivi le scandale Enron ?",
-     "options": [
-      "Dodd-Frank",
-      "Glass-Steagall",
-      "Sarbanes-Oxley",
-      "CHIPS Act"
-     ],
-     "answer": 2,
-     "explanation": "Sarbanes-Oxley (2002) a renforcé le contrôle interne et la responsabilité des dirigeants sur les comptes."
-    },
-    {
-     "prompt": "Quel est l'effet principal d'une hausse des taux de la Fed ?",
-     "options": [
-      "Relancer l'inflation",
-      "Freiner l'inflation et l'activité",
-      "Faire baisser le dollar",
-      "Augmenter les crédits"
-     ],
-     "answer": 1,
-     "explanation": "Un crédit plus cher ralentit la demande, donc l'inflation… et la croissance."
     }
    ]
   }
