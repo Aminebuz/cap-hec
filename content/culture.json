@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "cat": "Finance",
+     "title": "La Banque du Japon porte son taux à 1,5 %, un record depuis 31 ans",
+     "text": "La BoJ relève son taux de 25 points de base (7 voix contre 2). Le même jour, la BCE monte à 2,75 % et la Banque d'Angleterre reste à 4 %.",
+     "why": "Le Japon a longtemps eu des taux nuls ou négatifs : chaque hausse peut renforcer le yen et pousser des capitaux japonais à rentrer au pays.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Wall Street s'envole, Nvidia bondit de près de 12 %",
+     "text": "Jeudi, le S&P 500 gagne 3,19 % et le Nasdaq 4,14 % ; Nvidia clôture à 137,77 $. Vendredi matin, les contrats à terme reculent, Micron perd 5,4 % après ses résultats. C'est aussi un jour de « triple witching ».",
+     "why": "Triple witching : options sur actions, options sur indices et contrats à terme sur indices expirent le même jour, ce qui gonfle les volumes et la volatilité.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "L'Iran frappe au moins huit pétroliers en une journée",
+     "text": "C'est un record depuis le début de la guerre, en février. Le Brent est autour de 89,5 $ et prend environ 5 % sur la semaine.",
+     "why": "Une hausse durable du pétrole alimente l'inflation : c'est l'une des raisons des hausses de taux en Europe.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Fichiers Epstein : premier veto de Trump renversé",
+     "text": "La Chambre (415-5) puis le Sénat (98-1) passent outre son veto. La loi qui force la publication de nouveaux documents entre en vigueur.",
+     "why": "Aux États-Unis, il faut une majorité des deux tiers dans chaque chambre pour renverser un veto présidentiel : c'est rare.",
+     "source": "Meskerem (Reuters) / Morning Star",
+     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Le Japon adopte une nouvelle stratégie de sécurité nationale",
+     "text": "Le gouvernement prévoit plus de 66 300 milliards de yens (environ 321 milliards de livres) sur cinq ans pour l'armée et l'industrie de défense.",
+     "why": "La Constitution pacifiste japonaise (article 9) rend ce réarmement très débattu dans le pays.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-december-18"
+    },
+    {
+     "cat": "Économie",
+     "title": "Moody's relève la note de l'Éthiopie",
+     "text": "La note passe de Caa3 à Caa1, avec perspective positive, après l'accord des créanciers sur la restructuration d'une euro-obligation de 1 milliard de dollars.",
+     "why": "Une restructuration de dette réussie peut faire remonter la note d'un pays, ce qui réduit son coût d'emprunt futur.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "19 décembre 1932 : premier service international de la BBC",
+     "text": "Le BBC Empire Service, ancêtre de BBC World Service, commence à émettre."
+    },
+    {
+     "title": "19 décembre 1997 : sortie de Titanic",
+     "text": "Le film de James Cameron sort aux États-Unis et devient un record mondial au box-office."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "21 déc.",
+     "t": "Semaine du partiel de Quantitative methods"
+    },
+    {
+     "date": "25 déc.",
+     "t": "Noël"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Que désigne le « triple witching » ?",
+     "options": [
+      "Trois hausses de taux d'affilée",
+      "L'expiration simultanée de trois types de dérivés",
+      "Trois krachs en une semaine",
+      "La clôture de trois Bourses mondiales"
+     ],
+     "answer": 1,
+     "explanation": "Options sur actions, options sur indices et futures sur indices expirent le même jour (3e vendredi de mars, juin, septembre, décembre)."
+    },
+    {
+     "prompt": "Quelle majorité faut-il au Congrès américain pour renverser un veto ?",
+     "options": [
+      "La majorité simple",
+      "Les deux tiers dans chaque chambre",
+      "Les trois quarts du Sénat seulement",
+      "L'unanimité"
+     ],
+     "answer": 1,
+     "explanation": "Il faut les deux tiers de la Chambre et du Sénat (article I de la Constitution)."
+    },
+    {
+     "prompt": "Chez Moody's, quelle note est la plus élevée ?",
+     "options": [
+      "Caa3",
+      "Caa1",
+      "Ca",
+      "C"
+     ],
+     "answer": 1,
+     "explanation": "De la meilleure à la moins bonne : Caa1 > Caa2 > Caa3 > Ca > C. Toutes sont en catégorie spéculative."
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "items": [
     {
@@ -1545,134 +1661,6 @@
      ],
      "answer": 2,
      "explanation": "La Finlande était un grand-duché de l'Empire russe depuis 1809."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "items": [
-    {
-     "cat": "Marchés",
-     "title": "La tech chute, le bitcoin au plus bas depuis 2 ans",
-     "text": "Selon le Wall Street Journal, OpenAI n'atteint pas ses objectifs de chiffre d'affaires du 4e trimestre. Les contrats à terme sur le Nasdaq 100 perdent 2,19 %, et les valeurs des puces reculent avant l'ouverture : AMD -6,3 %, Intel -5,8 %, Nvidia -4,3 %. Le bitcoin tombe à environ 51 500 $, son plus bas niveau depuis deux ans.",
-     "why": "Quand la croissance d'un acteur phare de l'IA déçoit, tout le secteur est revalorisé : c'est la question d'une bulle de l'IA.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
-    },
-    {
-     "cat": "Finance",
-     "title": "Fed : hausse de taux attendue les 8 et 9 décembre",
-     "text": "Les marchés anticipent une hausse d'un quart de point, avec 10 % de probabilité pour un demi-point. Pour le rapport sur l'emploi de novembre, les économistes attendent +90 000 emplois (contre +165 000 en octobre) et un chômage stable à 4,1 %. Donald Trump réclame, lui, des baisses de taux au président de la Fed, Kevin Warsh.",
-     "why": "L'indépendance de la banque centrale face au pouvoir politique est un grand classique des oraux de finance.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "États-Unis : vers un accord pour éviter le shutdown",
-     "text": "Le financement fédéral expire le 11 décembre. Républicains et démocrates voient une issue ; les démocrates veulent limiter la guerre contre l'Iran. Au Congrès, les démocrates atteignent 260 sièges à la Chambre, leur plus forte majorité depuis 1990, et prévoient d'interdire le trading d'actions aux élus.",
-     "why": "Interdire aux parlementaires de boursicoter vise les conflits d'intérêts et les délits d'initié.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : 918 drones dans la nuit, l'OTAN sous tension",
-     "text": "Moscou dit avoir abattu 918 drones ukrainiens au-dessus de plus de 20 régions. Les frappes russes de la veille ont fait au moins 24 morts. Des missiles et des drones sont tombés en Pologne, et Varsovie demande à l'OTAN d'abattre les missiles au-dessus de l'Ukraine.",
-     "why": "Un incident sur le sol d'un pays membre pourrait poser la question de l'article 5 de l'OTAN.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "L'Iran saisit l'ONU contre le blocus américain",
-     "text": "Téhéran demande au Conseil de sécurité de pousser les États-Unis à lever leur blocus naval des ports iraniens.",
-     "why": "Un blocus naval prive un pays de ses exportations de pétrole : c'est une arme économique autant que militaire.",
-     "source": "US News America (BBC)",
-     "url": "https://usnewsamerica.com/the-morning-briefing-friday-december-4-2026/"
-    },
-    {
-     "cat": "France",
-     "title": "Meurtre raciste en région parisienne",
-     "text": "Un homme de 39 ans est mis en examen pour le meurtre de Pengo Bossio Wangi, 26 ans, et pour la tentative de meurtre de sept autres personnes, dont un enfant. Selon l'AFP, il visait des personnes qui lui semblaient musulmanes, africaines ou maghrébines.",
-     "why": "En droit français, le mobile raciste est une circonstance aggravante qui alourdit les peines.",
-     "source": "Morning Star (AFP)",
-     "url": "https://morningstaronline.co.uk/article/wibs"
-    },
-    {
-     "cat": "Politique",
-     "title": "Philippines : Sara Duterte face à sa destitution",
-     "text": "La vice-présidente témoigne à son procès en destitution, qu'elle qualifie de persécution politique. Si elle est condamnée pour enrichissement inexpliqué, elle pourrait être interdite de mandat, ce qui mettrait fin à sa candidature à la présidentielle de 2028.",
-     "why": "La famille Duterte est sous pression sur deux fronts : le père est jugé à la CPI, la fille devant le Sénat.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/wibs"
-    }
-   ],
-   "history": [
-    {
-     "title": "5 décembre 1791 : mort de Mozart",
-     "text": "Le compositeur meurt à Vienne à 35 ans, laissant son Requiem inachevé."
-    },
-    {
-     "title": "5 décembre 1933 : fin de la Prohibition aux États-Unis",
-     "text": "Le 21e amendement abroge l'interdiction de l'alcool, en vigueur depuis 1920."
-    },
-    {
-     "title": "5 décembre 2013 : mort de Nelson Mandela",
-     "text": "Le premier président noir d'Afrique du Sud, symbole de la lutte contre l'apartheid, meurt à 95 ans."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "8-9 déc.",
-     "t": "Réunion de la Fed"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Date limite du budget américain"
-    },
-    {
-     "date": "16 déc.",
-     "t": "Créer ton dossier Sciences Po"
-    },
-    {
-     "date": "Mi-déc.",
-     "t": "Tes partiels de finance"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Qui préside la Réserve fédérale américaine ?",
-     "options": [
-      "Jerome Powell",
-      "Kevin Warsh",
-      "Janet Yellen",
-      "Christine Lagarde"
-     ],
-     "answer": 1,
-     "explanation": "Kevin Warsh a succédé à Jerome Powell ; Christine Lagarde préside la BCE."
-    },
-    {
-     "prompt": "Pourquoi une hausse des taux pèse-t-elle souvent sur les valeurs technologiques ?",
-     "options": [
-      "Elles versent de gros dividendes",
-      "Leur valeur repose sur des profits futurs, qui sont plus fortement actualisés",
-      "Elles sont très endettées en euros",
-      "Elles ne sont pas cotées"
-     ],
-     "answer": 1,
-     "explanation": "Un taux d'actualisation plus élevé réduit davantage la valeur des flux lointains : les valeurs de croissance y sont très sensibles."
-    },
-    {
-     "prompt": "Quel amendement a mis fin à la Prohibition en 1933 ?",
-     "options": [
-      "Le 1er",
-      "Le 18e",
-      "Le 21e",
-      "Le 25e"
-     ],
-     "answer": 2,
-     "explanation": "Le 18e l'avait instaurée (1920), le 21e l'a abrogée (1933)."
     }
    ]
   }
