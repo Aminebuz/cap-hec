@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "cat": "Marchés",
+     "title": "Wall Street signe sa meilleure semaine depuis avril",
+     "text": "Vendredi, le S&P 500 gagne 1,46 % à 7 301 points et le Nasdaq 1,92 %. Sur trois séances, le S&P prend 5,9 %, le Nasdaq 5,5 % sur la semaine. Micron recule de 6 % malgré des résultats records, à cause de prévisions jugées faibles.",
+     "why": "Les marchés regardent les perspectives (guidance) plus que les résultats passés : un bon trimestre peut faire chuter l'action si l'avenir déçoit.",
+     "source": "US News America / Meskerem",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "ONU : pas d'accord sur le successeur de Guterres",
+     "text": "Le Conseil de sécurité n'a pas choisi de nouveau secrétaire général. Le mandat d'António Guterres finit le 31 décembre : une réunion lundi portera sur une personne chargée de l'intérim, et le nom de Catherine Pollard est avancé.",
+     "why": "Le secrétaire général est nommé par l'Assemblée générale sur recommandation du Conseil de sécurité, où les 5 membres permanents ont un droit de veto.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-saturday-december-19-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Golfe : Trump veut stopper les exportations de pétrole iranien",
+     "text": "Après au moins huit pétroliers touchés en 24 heures, Trump affirme que les exportations de brut iranien pourraient être arrêtées d'ici deux semaines. Le Conseil de sécurité vote aussi (13-0) le calendrier de retrait de la FINUL du Liban jusqu'en 2027.",
+     "why": "Le détroit d'Ormuz voit passer environ un cinquième du pétrole mondial : toute escalade pèse sur les prix de l'énergie.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    },
+    {
+     "cat": "Tech",
+     "title": "Puces IA : 47 entités ajoutées à la liste noire américaine",
+     "text": "Washington sanctionne des entités de 12 pays accusées de détourner des puces d'IA. Google lance un nouveau modèle, Gemini Helium, à prix réduit.",
+     "why": "Le contrôle des exportations de semi-conducteurs est au cœur de la rivalité technologique entre les États-Unis et la Chine.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "La confiance des consommateurs américains remonte",
+     "text": "L'indice final de l'Université du Michigan pour décembre atteint 56,4, contre 51,5 en novembre. Le Congressional Budget Office relève sa prévision de croissance mais prévoit une inflation plus élevée.",
+     "why": "La consommation des ménages pèse environ 70 % du PIB américain : leur moral est un indicateur avancé de l'activité.",
+     "source": "US News America",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    },
+    {
+     "cat": "Planète",
+     "title": "RDC : l'épidémie d'Ebola dépasse 13 000 cas",
+     "text": "L'OMS recense 13 392 cas confirmés et 6 710 décès au 15 décembre, dus à la souche Bundibugyo, pour laquelle il n'existe pas de vaccin approuvé. Le FMI débloque environ 755 millions de dollars pour la RDC.",
+     "why": "Une épidémie de cette ampleur montre l'importance de la santé mondiale et du financement des crises par les institutions internationales.",
+     "source": "US News America (OMS)",
+     "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "20 décembre 1848 : Louis-Napoléon Bonaparte prête serment",
+     "text": "Il devient le premier président de la République française élu au suffrage universel masculin."
+    },
+    {
+     "title": "20 décembre 1999 : Macao revient à la Chine",
+     "text": "Le Portugal rétrocède Macao, qui devient une région administrative spéciale chinoise."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "21 déc.",
+     "t": "Semaine du partiel de Quantitative methods"
+    },
+    {
+     "date": "31 déc.",
+     "t": "Fin du mandat d'António Guterres à l'ONU"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Qui nomme le secrétaire général de l'ONU ?",
+     "options": [
+      "Le Conseil de sécurité seul",
+      "L'Assemblée générale, sur recommandation du Conseil de sécurité",
+      "Les cinq membres permanents à l'unanimité",
+      "Le secrétaire général sortant"
+     ],
+     "answer": 1,
+     "explanation": "Le Conseil recommande un candidat (avec droit de veto des 5 permanents), puis l'Assemblée générale le nomme."
+    },
+    {
+     "prompt": "Que désigne la « guidance » d'une entreprise ?",
+     "options": [
+      "Son code éthique",
+      "Ses prévisions communiquées aux investisseurs",
+      "Le salaire de son PDG",
+      "Son conseil d'administration"
+     ],
+     "answer": 1,
+     "explanation": "La guidance correspond aux objectifs ou prévisions (chiffre d'affaires, marges) annoncés par la direction pour les trimestres à venir."
+    },
+    {
+     "prompt": "Quel pays a rétrocédé Macao à la Chine en 1999 ?",
+     "options": [
+      "Le Royaume-Uni",
+      "Le Portugal",
+      "L'Espagne",
+      "Les Pays-Bas"
+     ],
+     "answer": 1,
+     "explanation": "Macao était portugais ; Hong Kong, britannique, avait été rétrocédé en 1997."
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "Pearl Harbor, le 7 décembre 1941 ; le Congrès déclare la guerre au Japon le 8."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "items": [
-    {
-     "cat": "Marchés",
-     "title": "Le doute sur l'IA fait plonger le Nasdaq de 2,4 %",
-     "text": "Vendredi, le Nasdaq a perdu 2,36 % et le S&P 500 1,47 %. OpenAI a fini novembre avec 50 milliards de dollars de revenus annualisés, environ 20 % sous son objectif interne. Nvidia pourrait retarder la publication de son rapport trimestriel (10-Q), et Oracle tombe au plus bas depuis plus de trois ans.",
-     "why": "Un retard de publication des comptes inquiète toujours les investisseurs : il peut signaler un problème de contrôle interne.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "États-Unis : 6 000 emplois perdus en novembre",
-     "text": "L'économie américaine a perdu 6 000 emplois, alors qu'on attendait +90 000, mais le chômage baisse à 4,0 %. La confiance des consommateurs (Université du Michigan) remonte à 55,7. Les marchés attendent toujours une hausse des taux de 0,25 point mardi-mercredi, mais parient moins sur d'autres hausses en 2027.",
-     "why": "Monter les taux avec un marché du travail qui faiblit, c'est le dilemme de la stagflation : inflation forte, croissance faible.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Un F-16 américain abattu près d'Ormuz",
-     "text": "Le Pentagone pense à un missile sol-air iranien. Le pilote a été récupéré, d'abord par un drone naval Saronic, puis par une équipe de sauvetage. Les forces américaines ont détruit un nouveau drone iranien qui posait des mines.",
-     "why": "Chaque incident dans le détroit d'Ormuz fait monter le risque d'escalade et la prime de risque sur le pétrole.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-5-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Europe : la Belgique au bord de la crise, l'AfD vise un Land",
-     "text": "Le Premier ministre belge Bart De Wever relance lundi les discussions de coalition pour éviter la chute de son gouvernement. En Allemagne, l'AfD tente d'obtenir pour la première fois la présidence d'un Land, la Saxe-Anhalt ; l'issue reste incertaine.",
-     "why": "Une percée de l'extrême droite au pouvoir régional serait une première en Allemagne depuis 1945.",
-     "source": "Open Chronicle (Reuters)",
-     "url": "https://openchronicle.org/2026/12/05/global-news-brief-december-5-2026-open-chronicle/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Pakistan : attaque contre la mine géante de Reko Diq",
-     "text": "Des militants ont attaqué le projet de cuivre et d'or de Reko Diq, au Baloutchistan. Selon un titre ultérieur, 1 251 personnes ont été libérées ; le bilan définitif n'est pas confirmé.",
-     "why": "Le risque pays (sécurité, politique) pèse directement sur la valeur des grands projets miniers et sur leur financement.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/12/05/global-news-brief-december-5-2026-open-chronicle/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Le patron du MI6 alerte sur l'IA",
-     "text": "Blaise Metreweli, à la tête du renseignement extérieur britannique, met en garde contre des risques graves liés à l'IA et appelle à une coopération internationale.",
-     "why": "L'IA est devenue un enjeu de sécurité nationale, comme le nucléaire ou le cyber.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/12/05/global-news-brief-december-5-2026-open-chronicle/"
-    }
-   ],
-   "history": [
-    {
-     "title": "6 décembre 1917 : indépendance de la Finlande",
-     "text": "Profitant de la révolution russe, la Finlande proclame son indépendance vis-à-vis de la Russie."
-    },
-    {
-     "title": "6 décembre 1992 : destruction de la mosquée d'Ayodhya",
-     "text": "En Inde, des nationalistes hindous détruisent la mosquée Babri, déclenchant des violences intercommunautaires meurtrières."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "8-9 déc.",
-     "t": "Réunion de la Fed (hausse attendue)"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Date limite du budget américain"
-    },
-    {
-     "date": "16 déc.",
-     "t": "Créer ton dossier Sciences Po"
-    },
-    {
-     "date": "17 déc.",
-     "t": "Howard Lutnick auditionné sur l'affaire Nvidia"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Qu'est-ce que le « 10-Q » d'une entreprise américaine cotée ?",
-     "options": [
-      "Son rapport annuel",
-      "Son rapport trimestriel déposé auprès de la SEC",
-      "Sa déclaration d'impôts",
-      "Son prospectus d'introduction en Bourse"
-     ],
-     "answer": 1,
-     "explanation": "Le 10-Q est trimestriel ; le 10-K est annuel."
-    },
-    {
-     "prompt": "Comment appelle-t-on la combinaison d'une inflation élevée et d'une croissance faible ?",
-     "options": [
-      "Déflation",
-      "Stagflation",
-      "Récession",
-      "Reflation"
-     ],
-     "answer": 1,
-     "explanation": "La stagflation complique la tâche des banques centrales : monter les taux freine encore la croissance."
-    },
-    {
-     "prompt": "De quel pays la Finlande a-t-elle proclamé son indépendance en 1917 ?",
-     "options": [
-      "La Suède",
-      "L'Allemagne",
-      "La Russie",
-      "Le Danemark"
-     ],
-     "answer": 2,
-     "explanation": "La Finlande était un grand-duché de l'Empire russe depuis 1809."
     }
    ]
   }
