@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Mer Noire : la Roumanie accuse la Russie d'attaques de drones",
+     "text": "Le président roumain Nicușor Dan accuse Moscou d'être derrière les frappes de drones qui ont touché vendredi trois navires marchands dans les eaux roumaines ou à proximité. Un capitaine est porté disparu et un marin est blessé.",
+     "why": "La Roumanie est membre de l'OTAN : une attaque sur son territoire pourrait conduire à des consultations au titre de l'article 4 du traité.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-sunday-december-20-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Les Houthis menacent les ports saoudiens de la mer Rouge",
+     "text": "Après des frappes de la coalition menée par l'Arabie saoudite sur le port de Ras Isa, les Houthis menacent les ports saoudiens. Dimanche, un drone a frappé un site gazier à Djeddah.",
+     "why": "La mer Rouge et Bab el-Mandeb sont, avec Ormuz, des points de passage clés pour le pétrole et le commerce entre l'Asie et l'Europe.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-sunday-december-20-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Israël : des partisans de Netanyahou affrontent la police",
+     "text": "Des milliers de manifestants à Tel-Aviv réclament la chute du gouvernement du Premier ministre Gadi Eisenkot ; six policiers sont blessés.",
+     "why": "Benjamin Netanyahou, désormais dans l'opposition, mobilise la rue contre le nouveau gouvernement.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-sunday-december-20-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Liban : le Hezbollah refuse son désarmement",
+     "text": "Environ 75 000 partisans se rassemblent dans le sud de Beyrouth. Le chef du Hezbollah, Naïm Qassem, accuse le gouvernement de suivre Israël et les États-Unis.",
+     "why": "Le désarmement du Hezbollah est au cœur du cessez-le-feu avec Israël et du retour de l'État libanais dans le Sud.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-monday-december-21"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Cuba se dit prêt à une invasion américaine",
+     "text": "Le président Miguel Díaz-Canel assure que La Havane ne cherche pas la confrontation, alors que la presse évoque des plans militaires américains.",
+     "why": "Les relations cubano-américaines sont tendues depuis la révolution de 1959 et l'embargo de 1962.",
+     "source": "Meskerem (CNN)",
+     "url": "https://meskerem.net/morning-brief-sunday-december-20-2026/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Bilan de la semaine : Nasdaq +5,5 %, Nvidia +10,7 %",
+     "text": "Sur la semaine, le S&P 500 gagne 3,3 % et le Dow Jones 1,2 %, portés par l'IA. Nvidia termine à 141,22 $.",
+     "why": "Quand quelques géants de la tech pèsent lourd dans les indices, leurs mouvements suffisent à faire bouger tout le marché : c'est le risque de concentration.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-sunday-december-20-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "21 décembre 1898 : Pierre et Marie Curie découvrent le radium",
+     "text": "Ils annoncent leur découverte quelques jours plus tard à l'Académie des sciences."
+    },
+    {
+     "title": "21 décembre 1991 : naissance de la CEI",
+     "text": "Onze anciennes républiques soviétiques signent à Alma-Ata la création de la Communauté des États indépendants ; l'URSS disparaît quelques jours plus tard."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "Cette semaine",
+     "t": "Ton partiel de Quantitative methods"
+    },
+    {
+     "date": "25 déc.",
+     "t": "Noël"
+    },
+    {
+     "date": "31 déc.",
+     "t": "Fin du mandat de Guterres à l'ONU"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Que prévoit l'article 4 du traité de l'OTAN ?",
+     "options": [
+      "La défense collective automatique",
+      "Des consultations quand un membre se sent menacé",
+      "L'adhésion de nouveaux membres",
+      "Le retrait d'un membre"
+     ],
+     "answer": 1,
+     "explanation": "L'article 4 prévoit des consultations ; c'est l'article 5 qui établit la défense collective."
+    },
+    {
+     "prompt": "Quel détroit relie la mer Rouge au golfe d'Aden ?",
+     "options": [
+      "Ormuz",
+      "Bab el-Mandeb",
+      "Malacca",
+      "Le Bosphore"
+     ],
+     "answer": 1,
+     "explanation": "Bab el-Mandeb sépare le Yémen de Djibouti et de l'Érythrée."
+    },
+    {
+     "prompt": "Quel élément Pierre et Marie Curie ont-ils découvert en décembre 1898 ?",
+     "options": [
+      "L'uranium",
+      "Le radium",
+      "Le plutonium",
+      "Le radon"
+     ],
+     "answer": 1,
+     "explanation": "Ils avaient découvert le polonium plus tôt en 1898, puis le radium en décembre."
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 0,
      "explanation": "Signés le 8 décembre 1991 par la Russie, l'Ukraine et la Biélorussie, ils créent la CEI."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "Nvidia chute de 7,8 % : comptes en retard",
-     "text": "Nvidia annonce qu'il publiera en retard son rapport trimestriel (10-Q), une première depuis 2006. L'entreprise invoque des « faiblesses significatives » de contrôle interne, liées à une enquête du conseil d'administration sur son PDG Jensen Huang. L'action a clôturé à 138,81 $ vendredi ; la date limite est le 9 décembre.",
-     "why": "Une « material weakness » de contrôle interne est un signal d'alerte majeur depuis la loi Sarbanes-Oxley : l'auditeur doit la signaler.",
-     "source": "Meskerem Morning Brief",
-     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "Semaine décisive : Fed et inflation",
-     "text": "Après un vendredi rouge (Nasdaq -2,37 %) dû à des créations d'emplois négatives (-6 000), la Fed rend sa décision le 9 décembre et de nouveaux chiffres d'inflation tombent cette semaine.",
-     "why": "L'inflation (CPI) est l'indicateur que la Fed surveille le plus pour fixer ses taux.",
-     "source": "Meskerem / Specterworks",
-     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ormuz : cinq pétroliers en feu",
-     "text": "Les Gardiens de la révolution iraniens disent que cinq pétroliers ont pris feu après des explosions ; l'agence maritime britannique en compte trois. Washington se demande si le F-16 tombé vendredi a été abattu par un tir ami.",
-     "why": "Un détroit fermé ou risqué renchérit le fret et l'assurance maritime : c'est un coût pour toute l'économie mondiale.",
-     "source": "Meskerem (Al Jazeera, AP)",
-     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "Barrick suspend la mine de Reko Diq",
-     "text": "Des militants ont tué 8 otages sur le site de cuivre et d'or au Pakistan (5 Pakistanais, 1 Australien, 2 Sud-Africains). L'opérateur Barrick suspend les travaux.",
-     "why": "Exemple concret de risque pays : il peut geler un projet minier de plusieurs milliards.",
-     "source": "Meskerem (AP, CNN)",
-     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Corne de l'Afrique : combats Éthiopie-Érythrée",
-     "text": "Des affrontements sont signalés près de Badme, zone frontalière disputée. Le Premier ministre éthiopien Abiy Ahmed accuse l'Érythrée d'armer des groupes contre son gouvernement.",
-     "why": "Badme avait déjà déclenché la guerre de 1998-2000, qui a fait des dizaines de milliers de morts.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-6-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Grèce : le portail fiscal coupé après une cyberattaque",
-     "text": "Athènes a fermé son portail des impôts pendant trois heures samedi après une attaque contre le système numérique central de l'État. L'auteur est inconnu.",
-     "why": "La numérisation des États en fait des cibles : la cybersécurité devient une question de souveraineté.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-74"
-    }
-   ],
-   "history": [
-    {
-     "title": "7 décembre 1941 : attaque de Pearl Harbor",
-     "text": "Le Japon attaque la flotte américaine à Hawaï ; les États-Unis entrent dans la Seconde Guerre mondiale le lendemain."
-    },
-    {
-     "title": "7 décembre 1972 : la « Bille bleue »",
-     "text": "L'équipage d'Apollo 17 prend la célèbre photo de la Terre entière, l'une des images les plus diffusées de l'histoire."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed ; date limite du 10-Q de Nvidia"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Date limite du budget américain"
-    },
-    {
-     "date": "17 déc.",
-     "t": "Audition de Howard Lutnick sur l'affaire Nvidia"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que signale une « material weakness » dans les comptes d'une société cotée ?",
-     "options": [
-      "Une baisse du chiffre d'affaires",
-      "Une faiblesse significative du contrôle interne",
-      "Une dette trop élevée",
-      "Un dividende réduit"
-     ],
-     "answer": 1,
-     "explanation": "Elle signifie qu'une erreur importante dans les comptes pourrait ne pas être détectée à temps."
-    },
-    {
-     "prompt": "Quel indicateur d'inflation la Fed suit-elle de près chaque mois ?",
-     "options": [
-      "Le PIB",
-      "Le CPI (indice des prix à la consommation)",
-      "Le chômage",
-      "Le VIX"
-     ],
-     "answer": 1,
-     "explanation": "Le CPI (et le PCE) mesurent l'évolution des prix ; la Fed vise 2 % d'inflation."
-    },
-    {
-     "prompt": "Quel événement a fait entrer les États-Unis dans la Seconde Guerre mondiale ?",
-     "options": [
-      "Le débarquement de Normandie",
-      "L'attaque de Pearl Harbor",
-      "La bataille de Midway",
-      "L'invasion de la Pologne"
-     ],
-     "answer": 1,
-     "explanation": "Pearl Harbor, le 7 décembre 1941 ; le Congrès déclare la guerre au Japon le 8."
     }
    ]
   }
