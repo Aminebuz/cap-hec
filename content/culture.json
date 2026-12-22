@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "cat": "France",
+     "title": "Emmanuel Macron au Liban auprès des soldats de la FINUL",
+     "text": "Le président rend visite lundi aux soldats français de la force de l'ONU. Le mandat de la FINUL expire le 31 décembre, l'armée israélienne reste dans le sud du Liban et le Hezbollah refuse de désarmer.",
+     "why": "La France est historiquement proche du Liban (mandat français de 1920 à 1943) et l'un des principaux contributeurs de la FINUL.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-monday-december-21-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : la contre-offensive « Vivaldi » reprend 400 km²",
+     "text": "Kiev affirme avoir repris environ 100 km² de plus dans le Donetsk et le Louhansk, ce que Reuters n'a pas pu vérifier. Un commandant prévient que la bataille du Donbass est encore à venir.",
+     "why": "Le Donbass est la région industrielle de l'Est que la Russie veut contrôler entièrement.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-monday-december-21-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "États-Unis : le Sénat bloque le budget de la défense",
+     "text": "Les démocrates bloquent la loi de 1 150 milliards de dollars (56 voix contre 42, il en fallait 60) pour limiter le pouvoir de Trump de faire la guerre à l'Iran. Ce serait le premier échec de cette loi depuis 1961.",
+     "why": "Au Sénat, la règle du filibuster impose 60 voix sur 100 pour clore le débat sur la plupart des textes.",
+     "source": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Serbie : enquête européenne après une explosion meurtrière",
+     "text": "Des procureurs de l'UE viennent aider l'enquête sur l'explosion d'une usine de munitions qui a fait 16 morts, à quelques jours de la présidentielle du 27 décembre.",
+     "why": "La Serbie est candidate à l'UE depuis 2012 : l'État de droit et la lutte contre la corruption sont au cœur des négociations.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-monday-december-21-2026/"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Semaine de Noël : Wall Street en hausse avant l'inflation PCE",
+     "text": "Les contrats à terme montent lundi (Nasdaq-100 +0,65 %). Les puces progressent avant un vote de la Chambre sur le contrôle des exportations, et l'indice PCE « core » sort mercredi.",
+     "why": "Le PCE core (hors énergie et alimentation) est l'indicateur d'inflation préféré de la Fed.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-monday-december-21-2026/"
+    },
+    {
+     "cat": "Tech",
+     "title": "La FAA veut confier des tâches de contrôle aérien à l'IA",
+     "text": "L'autorité américaine de l'aviation pousse pour automatiser certaines tâches des contrôleurs, sans calendrier précis. Un lanceur d'alerte met en garde contre les risques.",
+     "why": "L'IA dans les secteurs critiques pose la question de la responsabilité et de la supervision humaine.",
+     "source": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "22 décembre 1894 : condamnation d'Alfred Dreyfus",
+     "text": "Le capitaine est condamné à tort pour trahison : l'affaire divisera la France jusqu'à sa réhabilitation en 1906."
+    },
+    {
+     "title": "22 décembre 1989 : chute de Ceaușescu",
+     "text": "Le dictateur roumain fuit Bucarest face au soulèvement populaire."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "Cette semaine",
+     "t": "Ton partiel de Quantitative methods"
+    },
+    {
+     "date": "23 déc.",
+     "t": "Inflation PCE aux États-Unis"
+    },
+    {
+     "date": "27 déc.",
+     "t": "Présidentielle en Serbie"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quel indicateur d'inflation la Fed suit-elle en priorité ?",
+     "options": [
+      "Le CPI",
+      "Le PCE core",
+      "L'indice des prix à la production",
+      "Le déflateur du PIB"
+     ],
+     "answer": 1,
+     "explanation": "La cible de 2 % de la Fed porte sur le PCE ; la version core exclut l'énergie et l'alimentation, trop volatiles."
+    },
+    {
+     "prompt": "Combien de voix faut-il au Sénat américain pour vaincre un filibuster ?",
+     "options": [
+      "51",
+      "60",
+      "67",
+      "75"
+     ],
+     "answer": 1,
+     "explanation": "60 voix pour la clôture du débat ; 67 (deux tiers) pour renverser un veto."
+    },
+    {
+     "prompt": "Quel écrivain publie « J'accuse… ! » pendant l'affaire Dreyfus ?",
+     "options": [
+      "Victor Hugo",
+      "Émile Zola",
+      "Anatole France",
+      "Guy de Maupassant"
+     ],
+     "answer": 1,
+     "explanation": "Émile Zola publie sa lettre ouverte dans L'Aurore le 13 janvier 1898."
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "Les deux parties n'ont pas trouvé d'accord sur la valeur de chaque entreprise."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "Nvidia : pas de crime selon la Justice, mais la pression reste",
-     "text": "Le ministre de la Justice Todd Blanche affirme n'avoir aucune preuve d'un crime de Nvidia ou de Jensen Huang. Mais le groupe doit déposer son 10-Q avant le 9 décembre, et Huang sera auditionné à huis clos le 10 décembre. L'action, tombée à 138,81 $ vendredi (-7,8 %), recule encore avant l'ouverture.",
-     "why": "La valeur d'une action dépend aussi de la confiance dans la gouvernance : un doute sur les comptes pèse sur le cours, même sans délit.",
-     "source": "Meskerem Morning Brief",
-     "url": "https://meskerem.net/morning-brief-monday-december-7-2026/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Wall Street ouvre bientôt 23 h sur 24",
-     "text": "Les Bourses américaines lancent la cotation 23 heures sur 24 en semaine. Les investisseurs attendent la décision de la Fed mercredi et l'inflation (CPI) de novembre.",
-     "why": "Coter en continu permet de réagir aux nouvelles d'Asie et d'Europe, mais la liquidité de nuit est faible, donc les prix peuvent être plus volatils.",
-     "source": "Meskerem (Reuters)",
-     "url": "https://meskerem.net/morning-brief-monday-december-7-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ormuz : le F-16 abattu par un tir ami",
-     "text": "L'armée américaine reconnaît que le F-16 tombé près du détroit a été abattu par erreur par un appareil allié ; le pilote est sauf. Dimanche, un drone houthi a touché la tour Faisaliah à Riyad, sans faire de blessés.",
-     "why": "Le Golfe reste sous très haute tension : le risque d'incident fait monter la prime de risque sur le pétrole.",
-     "source": "Meskerem (AP)",
-     "url": "https://meskerem.net/morning-brief-monday-december-7-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Israël : Netanyahou menacé par une nouvelle coalition",
-     "text": "Gadi Eisenkot annonce une coalition gouvernementale ; un vote de confiance à la Knesset est attendu dans la semaine et pourrait faire tomber Benyamin Netanyahou.",
-     "why": "En régime parlementaire, un gouvernement peut tomber sans élection, par un renversement de majorité.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-monday-december-7-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Gambie : Adama Barrow réélu pour un 3e mandat",
-     "text": "Le président sortant l'emporte avec 39,3 % des voix contre 34,5 % pour Ousainou Darboe ; la participation atteint 68,8 %. Les électeurs s'inquiétaient du coût de la vie et des réformes démocratiques bloquées.",
-     "why": "Un scrutin à un seul tour permet d'être élu sans majorité absolue.",
-     "source": "Morning Star / Meskerem (Reuters)",
-     "url": "https://morningstaronline.co.uk/article/world-brief-75"
-    },
-    {
-     "cat": "Politique",
-     "title": "États-Unis : Chuck Schumer ne se représentera pas",
-     "text": "Le chef des démocrates au Sénat annonce qu'il ne briguera pas de nouveau mandat en 2028, ouvrant une rare élection ouverte pour un siège de sénateur de New York.",
-     "why": "Un siège sans sortant attire beaucoup de candidats : les primaires deviennent décisives.",
-     "source": "Meskerem (AP)",
-     "url": "https://meskerem.net/morning-brief-monday-december-7-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "8 décembre 1980 : assassinat de John Lennon",
-     "text": "L'ancien Beatles est tué par balles devant son immeuble de New York."
-    },
-    {
-     "title": "8 décembre 1991 : fin de l'URSS actée",
-     "text": "Par les accords de Minsk (Belovej), la Russie, l'Ukraine et la Biélorussie fondent la CEI et constatent la fin de l'Union soviétique."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed ; date limite du 10-Q de Nvidia"
-    },
-    {
-     "date": "10 déc.",
-     "t": "Audition de Jensen Huang à la Chambre"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Date limite du budget américain"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel indice mesure l'inflation des prix à la consommation aux États-Unis ?",
-     "options": [
-      "Le S&P 500",
-      "Le CPI",
-      "Le PMI",
-      "Le VIX"
-     ],
-     "answer": 1,
-     "explanation": "Le CPI (Consumer Price Index) ; le PMI mesure l'activité, le VIX la volatilité."
-    },
-    {
-     "prompt": "Quel est le principal risque d'une cotation la nuit, quand peu d'investisseurs échangent ?",
-     "options": [
-      "Des frais plus bas",
-      "Une liquidité faible et des prix plus volatils",
-      "L'interdiction des ventes",
-      "La fermeture des banques"
-     ],
-     "answer": 1,
-     "explanation": "Avec peu d'acheteurs et de vendeurs, un ordre important peut déplacer fortement le prix."
-    },
-    {
-     "prompt": "Quels accords de décembre 1991 ont acté la fin de l'URSS ?",
-     "options": [
-      "Les accords de Minsk (Belovej)",
-      "Les accords d'Helsinki",
-      "Le traité de Maastricht",
-      "Les accords d'Oslo"
-     ],
-     "answer": 0,
-     "explanation": "Signés le 8 décembre 1991 par la Russie, l'Ukraine et la Biélorussie, ils créent la CEI."
     }
    ]
   }
