@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "cat": "France",
+     "title": "Le budget 2027 adopté après sept 49.3",
+     "text": "Le budget vise un déficit de 5 % du PIB. Le gouvernement de Sébastien Lecornu a utilisé sept fois l'article 49.3 et survécu à 14 motions de censure ; le texte, transmis au Conseil constitutionnel, doit être promulgué avant le 31 décembre.",
+     "why": "Le 49.3 permet d'adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement. La présidentielle a lieu dans environ quatre mois.",
+     "source": "Rio Times",
+     "url": "https://riotimesonline.com/europe-intelligence-brief-tuesday-december-22-2026"
+    },
+    {
+     "cat": "Tech",
+     "title": "Puces : le Congrès durcit les exportations vers la Chine",
+     "text": "Après le Sénat à l'unanimité, la Chambre vote 331-0 pour renforcer les contrôles sur les puces avancées. Nvidia perd plus de 5 % avant l'ouverture et Ursula von der Leyen « regrette » ce vote.",
+     "why": "Ces restrictions touchent aussi les alliés : les Européens dépendent des chaînes de valeur américaines et asiatiques des semi-conducteurs.",
+     "source": "Meskerem / Rio Times",
+     "url": "https://meskerem.net/morning-brief-tuesday-december-22-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "L'UE verse près de 10 milliards d'euros à l'Ukraine",
+     "text": "8,37 milliards vont à la défense et 1,45 milliard à l'aide macrofinancière. Une trêve est annoncée du 24 au 26 décembre, après une nouvelle frappe ukrainienne sur le pont de Crimée.",
+     "why": "L'aide macrofinancière soutient le budget de l'État ukrainien (salaires, retraites) pendant la guerre.",
+     "source": "Meskerem (Reuters) / Rio Times",
+     "url": "https://meskerem.net/morning-brief-tuesday-december-22-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "Italie : les prix de l'énergie bondissent de 50 % sur un an",
+     "text": "Électricité et gaz augmentent de 50,3 % en novembre ; Confindustria juge l'économie « proche de l'arrêt ». En Allemagne, la ministre Katherina Reiche veut reconsidérer le nucléaire.",
+     "why": "La guerre dans le Golfe fait remonter l'énergie, ce qui pèse sur l'industrie européenne et pousse la BCE à monter ses taux.",
+     "source": "Rio Times",
+     "url": "https://riotimesonline.com/europe-intelligence-brief-tuesday-december-22-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Serbie : 20 morts, un ex-Premier ministre arrêté",
+     "text": "Le bilan de l'explosion de l'usine Prva Iskra (12 décembre) atteint 20 morts et plus de 1 700 blessés. Le renseignement américain soupçonnerait la Russie, qui dément ; l'ancien Premier ministre Miloš Vučević est arrêté pour corruption.",
+     "why": "La Serbie est tiraillée entre sa candidature à l'UE et ses liens historiques avec Moscou.",
+     "source": "Rio Times",
+     "url": "https://riotimesonline.com/europe-intelligence-brief-tuesday-december-22-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Premier face-à-face Trump–Eisenkot à Mar-a-Lago",
+     "text": "Le nouveau Premier ministre israélien rencontre Donald Trump pour parler de l'Iran, de Gaza, de la Syrie et du Liban.",
+     "why": "L'alliance américano-israélienne pèse sur toute la région, notamment sur la guerre avec l'Iran.",
+     "source": "Meskerem (Reuters)",
+     "url": "https://meskerem.net/morning-brief-tuesday-december-22-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "23 décembre 1888 : Van Gogh se coupe l'oreille",
+     "text": "À Arles, après une dispute avec Paul Gauguin, le peintre se mutile l'oreille gauche."
+    },
+    {
+     "title": "23 décembre 1947 : invention du transistor",
+     "text": "Les chercheurs des Bell Labs présentent le premier transistor, base de toute l'électronique moderne."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "23 déc.",
+     "t": "Inflation PCE aux États-Unis"
+    },
+    {
+     "date": "24-26 déc.",
+     "t": "Trêve en Ukraine"
+    },
+    {
+     "date": "31 déc.",
+     "t": "Promulgation du budget 2027 ; fin du mandat de la FINUL"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Que permet l'article 49.3 de la Constitution ?",
+     "options": [
+      "De dissoudre l'Assemblée",
+      "De faire adopter un texte sans vote, sauf motion de censure adoptée",
+      "D'organiser un référendum",
+      "De gouverner par ordonnances sans délai"
+     ],
+     "answer": 1,
+     "explanation": "Le gouvernement engage sa responsabilité : le texte est adopté sauf si une motion de censure obtient la majorité absolue."
+    },
+    {
+     "prompt": "Quel est le plafond de déficit public fixé par les règles européennes ?",
+     "options": [
+      "1 % du PIB",
+      "3 % du PIB",
+      "5 % du PIB",
+      "60 % du PIB"
+     ],
+     "answer": 1,
+     "explanation": "3 % du PIB pour le déficit, et 60 % pour la dette (critères de Maastricht). La France vise 5 % en 2027, bien au-dessus."
+    },
+    {
+     "prompt": "Dans quel laboratoire le transistor a-t-il été inventé en 1947 ?",
+     "options": [
+      "IBM",
+      "Bell Labs",
+      "Intel",
+      "Xerox PARC"
+     ],
+     "answer": 1,
+     "explanation": "Bardeen, Brattain et Shockley, des Bell Labs, ont reçu le prix Nobel de physique en 1956 pour cette invention."
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 2,
      "explanation": "Au palais de Chaillot, à Paris, le 10 décembre 1948."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "La Fed devrait remonter ses taux aujourd'hui",
-     "text": "Une hausse d'un quart de point, de 3,75-4,00 % à 4,00-4,25 %, est jugée probable à environ 95 % par CME FedWatch, malgré la perte de 6 000 emplois en novembre. Le gouverneur Christopher Waller juge même un demi-point « probablement nécessaire ».",
-     "why": "Relever les taux alors que l'emploi faiblit montre que la Fed fait passer la lutte contre l'inflation avant la croissance.",
-     "source": "AND Magazine / US News America",
-     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Tesla -10 %, Nvidia -5 %, pétrole en baisse",
-     "text": "Le S&P 500 perd 1,02 % lundi. Tesla chute de 10,4 % après l'arrêt des discussions de fusion avec SpaceX, faute d'accord sur la valorisation. Le Brent recule pour la 4e séance, vers 89-90 $. La réserve stratégique de pétrole américaine tombe à 267 millions de barils, au plus bas depuis 1982.",
-     "why": "En fusion, tout se joue sur la valorisation relative : sans accord sur le prix, il n'y a pas d'opération.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
-    },
-    {
-     "cat": "Politique",
-     "title": "Shutdown vendredi soir ? Trump menace de retirer des troupes",
-     "text": "Le financement fédéral expire vendredi 11 décembre. Les républicains de la Chambre veulent prolonger le budget actuel jusqu'en mars ; le Sénat veut un paquet plus large. Trump affirme qu'un shutdown forcerait des retraits de troupes (Corée du Sud, Japon, Europe) et l'arrêt de l'aide à l'Ukraine.",
-     "why": "Environ 80 000 soldats américains sont stationnés en Europe : la sécurité européenne dépend en partie du budget américain.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Iran : Washington veut tarir ses revenus pétroliers",
-     "text": "Le secrétaire au Trésor Scott Bessent affirme que l'Iran perdra tous ses revenus pétroliers d'ici la fin du mois. Le Qatar condamne une attaque contre son méthanier Umm Slal. L'AIEA n'a plus accès aux sites nucléaires iraniens depuis juin 2025.",
-     "why": "Le Qatar est l'un des premiers exportateurs de GNL : toute attaque menace l'approvisionnement en gaz de l'Europe et de l'Asie.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
-    },
-    {
-     "cat": "Politique",
-     "title": "Israël : vote de confiance serré",
-     "text": "Le gouvernement minoritaire de Gadi Eisenkot compte 47 soutiens contre 46 pour le bloc de Netanyahou. Le vote doit avoir lieu d'ici le 14 décembre ; s'il échoue, des élections suivraient sous 90 jours.",
-     "why": "Avec un parlement fragmenté, de petits partis peuvent faire et défaire les gouvernements.",
-     "source": "AND Magazine (Reuters)",
-     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
-    },
-    {
-     "cat": "Tech",
-     "title": "Des hackers liés à la Chine auraient piraté la CIA et le FBI",
-     "text": "Selon le New York Times, ils auraient utilisé l'outil d'IA Artex pour pénétrer des réseaux fédéraux. Pékin dément. Un système de paiement des fournisseurs du Département d'État est en panne depuis deux semaines.",
-     "why": "L'IA accélère les attaques : les entreprises et les États doivent adapter leur cybersécurité.",
-     "source": "AND Magazine",
-     "url": "https://andmagazine.substack.com/p/morning-brief-8-december-2026"
-    }
-   ],
-   "history": [
-    {
-     "title": "9 décembre 1905 : loi de séparation des Églises et de l'État",
-     "text": "La France pose le principe de laïcité : l'État ne reconnaît ni ne finance aucun culte."
-    },
-    {
-     "title": "9 décembre 1948 : convention de l'ONU contre le génocide",
-     "text": "L'Assemblée générale adopte la convention qui définit et punit le crime de génocide."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "9 déc.",
-     "t": "Décision de la Fed ; date limite du 10-Q de Nvidia"
-    },
-    {
-     "date": "10 déc.",
-     "t": "Audition de Jensen Huang"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Fin du financement fédéral américain"
-    },
-    {
-     "date": "14 déc.",
-     "t": "Vote de confiance à la Knesset"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Si la Fed relève ses taux d'un quart de point depuis 3,75-4,00 %, quelle sera la nouvelle fourchette ?",
-     "options": [
-      "3,50-3,75 %",
-      "4,00-4,25 %",
-      "4,25-4,50 %",
-      "4,50-4,75 %"
-     ],
-     "answer": 1,
-     "explanation": "Un quart de point = 0,25 point : 3,75-4,00 % devient 4,00-4,25 %."
-    },
-    {
-     "prompt": "Quelle loi française date du 9 décembre 1905 ?",
-     "options": [
-      "La loi sur les congés payés",
-      "La loi de séparation des Églises et de l'État",
-      "La loi Ferry sur l'école",
-      "La loi sur le droit de vote des femmes"
-     ],
-     "answer": 1,
-     "explanation": "Elle fonde la laïcité ; l'école gratuite et obligatoire date des lois Ferry (1881-1882)."
-    },
-    {
-     "prompt": "Pourquoi les négociations de fusion Tesla-SpaceX ont-elles échoué ?",
-     "options": [
-      "Un refus des autorités de la concurrence",
-      "Un désaccord sur la valorisation",
-      "Une faillite de SpaceX",
-      "Une décision de justice"
-     ],
-     "answer": 1,
-     "explanation": "Les deux parties n'ont pas trouvé d'accord sur la valeur de chaque entreprise."
     }
    ]
   }
