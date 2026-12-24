@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Finlande : un drone abattu par des avions de chasse",
+     "text": "Des F/A-18 finlandais abattent un drone suspect au-dessus du centre du pays. Son origine est inconnue et les autorités recherchent l'épave.",
+     "why": "Membre de l'OTAN depuis 2023, la Finlande partage 1 340 km de frontière avec la Russie : les intrusions aériennes y sont prises très au sérieux.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : frappes russes à la veille de la trêve de Noël, le FMI débloque 1,6 Md $",
+     "text": "Une salve de missiles tue deux civils avant le cessez-le-feu du 24 au 26 décembre. Le FMI approuve environ 1,6 milliard de dollars mais juge la dette ukrainienne insoutenable sans restructuration.",
+     "why": "Le FMI conditionne souvent son aide à des réformes et à la soutenabilité de la dette.",
+     "source": "Morning Star / Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-23"
+    },
+    {
+     "cat": "Finance",
+     "title": "S&P abaisse la note de Nvidia à AA-",
+     "text": "L'agence passe de AA à AA- avec perspective négative, invoquant la gouvernance et la gestion des risques. Nvidia reste en catégorie « investissement » de haute qualité.",
+     "why": "La note de crédit mesure le risque de défaut d'un emprunteur : une baisse renchérit généralement son coût de financement.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-23"
+    },
+    {
+     "cat": "Tech",
+     "title": "Puces : Trump ne s'engage pas à signer la loi votée à l'unanimité",
+     "text": "Après le vote de la Chambre (331-0) et du Sénat, Trump n'a pas dit s'il signerait. Un « veto de poche » reste possible si le Congrès s'ajourne, ce que fera le Sénat sortant le 3 janvier. La Chine envisagerait de restreindre ses exportations de terres rares.",
+     "why": "La Chine raffine la grande majorité des terres rares mondiales : c'est son principal levier dans la guerre technologique.",
+     "source": "Specterworks (Reuters)",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-23"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Le pétrole recule après des propos de Trump sur l'Iran",
+     "text": "Les prix baissent après que Trump a déclaré n'avoir aucun projet immédiat de frappe contre l'Iran, avec en plus un dollar plus fort et une hausse surprise des stocks de brut américains.",
+     "why": "Le pétrole est coté en dollars : un dollar fort le rend plus cher pour les autres pays, ce qui pèse sur la demande.",
+     "source": "Specterworks (Reuters)",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-23"
+    },
+    {
+     "cat": "Planète",
+     "title": "Pérou : un glissement de terrain fait au moins 23 morts avec El Niño",
+     "text": "De fortes pluies liées à El Niño frappent le pays. Le Kenya, lui, se déclare libéré d'Ebola.",
+     "why": "El Niño réchauffe le Pacifique est et dérègle les pluies, de l'Amérique du Sud à l'Asie.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+    }
+   ],
+   "history": [
+    {
+     "title": "24 décembre 1968 : Apollo 8 en orbite lunaire",
+     "text": "Les premiers humains à faire le tour de la Lune photographient « Earthrise », le lever de Terre."
+    },
+    {
+     "title": "24 décembre 1979 : premier lancement d'Ariane",
+     "text": "La fusée européenne décolle pour la première fois de Kourou, en Guyane."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "24-26 déc.",
+     "t": "Trêve de Noël en Ukraine"
+    },
+    {
+     "date": "25 déc.",
+     "t": "Joyeux Noël 🎄"
+    },
+    {
+     "date": "3 jan.",
+     "t": "Ajournement du Sénat américain sortant"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "En quelle année la Finlande a-t-elle rejoint l'OTAN ?",
+     "options": [
+      "2019",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "answer": 1,
+     "explanation": "En avril 2023 ; la Suède l'a suivie en mars 2024."
+    },
+    {
+     "prompt": "Chez S&P, laquelle de ces notes est la plus élevée ?",
+     "options": [
+      "A+",
+      "AA-",
+      "BBB",
+      "A"
+     ],
+     "answer": 1,
+     "explanation": "L'ordre est AAA > AA+ > AA > AA- > A+ > A > … ; BBB- est la dernière note « investment grade »."
+    },
+    {
+     "prompt": "D'où décolle la fusée Ariane ?",
+     "options": [
+      "Toulouse",
+      "Kourou, en Guyane",
+      "Cap Canaveral",
+      "Baïkonour"
+     ],
+     "answer": 1,
+     "explanation": "Le Centre spatial guyanais de Kourou, proche de l'équateur, facilite les lancements."
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "Kyoto (1997) ; l'accord de Paris date de 2015 (COP 21)."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "La Fed relève ses taux à 4,00-4,25 %",
-     "text": "Décision unanime (12-0), deuxième hausse de 2026. Les projections des membres de la Fed (dot plot) placent le taux vers 4,6 % fin 2027, soit au moins deux nouvelles hausses ; les baisses ne viendraient qu'en 2028. L'inflation PCE reste à 3,8 % sur un an (3,3 % hors énergie et alimentation). Kevin Warsh répète que l'inflation est la priorité. Le taux américain à 10 ans tourne autour de 4,98 %.",
-     "why": "Un taux à 10 ans proche de 5 % renchérit tout le crédit (immobilier, entreprises) et fait baisser la valeur des obligations déjà émises.",
-     "source": "Latin Times",
-     "url": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494"
-    },
-    {
-     "cat": "Politique",
-     "title": "Allemagne : l'AfD prend la tête d'un Land",
-     "text": "Ulrich Siegmund, 36 ans, est élu ministre-président de Saxe-Anhalt avec 44 voix sur 83. C'est le premier chef de gouvernement régional d'extrême droite en Allemagne depuis 1945 ; son gouvernement compte huit hommes.",
-     "why": "Une rupture historique pour l'Allemagne, qui pèsera sur la politique européenne.",
-     "source": "Meskerem (Reuters, CNN)",
-     "url": "https://meskerem.net/morning-brief-wednesday-december-9-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Nvidia : 2,5 milliards de serveurs détournés vers la Chine ?",
-     "text": "La justice américaine inculpe Shuwei Shao, PDG de Megaspeed (Singapour), soupçonné d'avoir financé et organisé l'envoi en Chine de serveurs équipés de puces Nvidia, malgré les contrôles à l'export. Nvidia dit finaliser ses comptes en retard ; son action a baissé cinq jours de suite (129,86 $).",
-     "why": "Les contrôles à l'export sont contournés via des pays tiers : c'est tout l'enjeu de la traçabilité des puces d'IA.",
-     "source": "Meskerem (DOJ, Reuters)",
-     "url": "https://meskerem.net/morning-brief-wednesday-december-9-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Riyad : un projectile houthi frappe la Kingdom Tower",
-     "text": "13 blessés dans la capitale saoudienne ; la veille, un drone avait touché une installation gazière à Khamis Mushait.",
-     "why": "Les infrastructures du Golfe deviennent des cibles : un risque direct pour l'énergie mondiale.",
-     "source": "Meskerem (Reuters)",
-     "url": "https://meskerem.net/morning-brief-wednesday-december-9-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Pakistan-Afghanistan : frappes croisées",
-     "text": "Une frappe pakistanaise tue trois membres des forces afghanes dans la province de Nimroz ; les talibans disent avoir riposté contre des sites militaires au Baloutchistan.",
-     "why": "La région du Baloutchistan, déjà frappée par l'attaque de la mine de Reko Diq, concentre les tensions.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-wednesday-december-9-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Shutdown : ultimatum vendredi",
-     "text": "Trump menace de couper l'aide à l'Ukraine et de retirer des troupes d'Europe si le Congrès ne vote pas le budget d'ici vendredi. Zelensky appelle plutôt à faire pression sur la Russie.",
-     "why": "L'aide à l'Ukraine dépend des votes budgétaires du Congrès américain.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-wednesday-december-9-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "10 décembre 1948 : Déclaration universelle des droits de l'homme",
-     "text": "Adoptée à Paris, au palais de Chaillot, par l'Assemblée générale de l'ONU."
-    },
-    {
-     "title": "10 décembre 1901 : premiers prix Nobel",
-     "text": "Remis cinq ans après la mort d'Alfred Nobel ; c'est toujours le 10 décembre que les prix sont décernés."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "10 déc.",
-     "t": "Audition de Jensen Huang à la Chambre"
-    },
-    {
-     "date": "11 déc.",
-     "t": "Fin du financement fédéral américain"
-    },
-    {
-     "date": "14 déc.",
-     "t": "Vote de confiance à la Knesset"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que représente le « dot plot » de la Fed ?",
-     "options": [
-      "Les prévisions de taux de chaque membre du comité",
-      "Le niveau du S&P 500",
-      "Les réserves d'or des États-Unis",
-      "La liste des banques surveillées"
-     ],
-     "answer": 0,
-     "explanation": "Chaque point est la prévision de taux d'un membre ; la médiane donne la trajectoire attendue."
-    },
-    {
-     "prompt": "Quand les taux d'intérêt montent, que devient le prix des obligations déjà émises ?",
-     "options": [
-      "Il monte",
-      "Il baisse",
-      "Il ne change pas",
-      "Il est fixé par la Fed"
-     ],
-     "answer": 1,
-     "explanation": "Leur coupon devient moins attractif que celui des nouvelles obligations : leur prix baisse."
-    },
-    {
-     "prompt": "Dans quelle ville la Déclaration universelle des droits de l'homme a-t-elle été adoptée ?",
-     "options": [
-      "New York",
-      "Genève",
-      "Paris",
-      "Londres"
-     ],
-     "answer": 2,
-     "explanation": "Au palais de Chaillot, à Paris, le 10 décembre 1948."
     }
    ]
   }
