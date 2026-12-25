@@ -1,6 +1,130 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "cat": "France",
+     "title": "Présidentielle 2027 avancée aux 11 et 25 avril",
+     "text": "Le scrutin est avancé d'une semaine, ce qui évite un second tour au lendemain des manifestations du 1er mai.",
+     "why": "C'est le gouvernement qui fixe la date par décret, dans la fenêtre prévue par la Constitution (20 à 35 jours avant la fin du mandat).",
+     "source": "The Standard (HK)",
+     "url": "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
+    },
+    {
+     "cat": "Économie",
+     "title": "La trêve commerciale États-Unis–Chine prolongée jusqu'en juillet",
+     "text": "Le secrétaire au Trésor Scott Bessent annonce que l'accord de Busan est prolongé de six mois, jusqu'au 10 juillet. Les valeurs américaines des terres rares (MP Materials, USA Rare Earth) reculent avant l'ouverture.",
+     "why": "Une trêve réduit le risque de pénurie chinoise : les producteurs américains, protégés par la crise, perdent un avantage.",
+     "source": "The Standard / Current Logic",
+     "url": "https://currentlogic.substack.com/p/the-morning-brief-december-24-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Hongrie : 10 milliards d'euros de fonds européens débloqués",
+     "text": "Le nouveau Premier ministre Péter Magyar annonce la levée du gel de fonds européens bloqués du temps de Viktor Orbán pour des questions d'État de droit.",
+     "why": "L'UE peut suspendre ses versements via le mécanisme de conditionnalité lié à l'État de droit (2020).",
+     "source": "The Standard (HK)",
+     "url": "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
+    },
+    {
+     "cat": "Finance",
+     "title": "Taux longs américains au-dessus de 5 %",
+     "text": "Le rendement à 10 ans atteint 5,03 %, celui à 2 ans 4,86 %. Les chiffres d'inflation confortent les paris d'un nouveau resserrement de la Fed en 2027.",
+     "why": "Quand les taux montent, le prix des obligations déjà émises baisse : rendement et prix évoluent en sens inverse.",
+     "source": "Current Logic / The Standard",
+     "url": "https://currentlogic.substack.com/p/the-morning-brief-december-24-2026"
+    },
+    {
+     "cat": "Tech",
+     "title": "SpaceX achèterait 250 Md $ de puces Nvidia en 2027",
+     "text": "L'information n'est pas confirmée. Ce montant représenterait plus d'un tiers des ventes prévues de Nvidia pour 2027 (700 à 727 Md $), et SK hynix prévoit environ 10 Md $ pour un fonds IA et puces.",
+     "why": "Quand un seul client pèse autant, le risque de concentration devient important pour le fournisseur.",
+     "source": "Current Logic",
+     "url": "https://currentlogic.substack.com/p/the-morning-brief-december-24-2026"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Matières premières : cuivre en hausse, gazole sous 5 $",
+     "text": "Anglo American prolonge la suspension de sa mine chilienne de Los Bronces et le cuivre gagne près de 2 %. Aux États-Unis, le gazole repasse sous 5 $ le gallon ; le Brent est autour de 90,7 $.",
+     "why": "Le cuivre est surnommé « Dr Copper » : son prix est vu comme un baromètre de l'économie mondiale.",
+     "source": "Current Logic",
+     "url": "https://currentlogic.substack.com/p/the-morning-brief-december-24-2026"
+    },
+    {
+     "cat": "Planète",
+     "title": "Le Kenya déclare la fin de son épidémie d'Ebola",
+     "text": "Le ministère de la Santé l'annonce après 42 jours sans nouveau cas confirmé.",
+     "why": "42 jours correspondent à deux fois la durée maximale d'incubation du virus (21 jours) : c'est le critère de l'OMS.",
+     "source": "The Standard (HK)",
+     "url": "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
+    }
+   ],
+   "history": [
+    {
+     "title": "25 décembre 800 : Charlemagne sacré empereur",
+     "text": "Le pape Léon III le couronne à Rome, à Saint-Pierre."
+    },
+    {
+     "title": "25 décembre 1991 : démission de Gorbatchev",
+     "text": "Le drapeau soviétique est descendu du Kremlin : l'URSS cesse d'exister."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "26 déc.",
+     "t": "Fin de la trêve de Noël en Ukraine"
+    },
+    {
+     "date": "28 déc.",
+     "t": "Adjudications du Trésor américain (2 et 5 ans)"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "11 avr.",
+     "t": "Premier tour de la présidentielle"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quand le rendement d'une obligation monte, son prix…",
+     "options": [
+      "monte aussi",
+      "baisse",
+      "ne change pas",
+      "double"
+     ],
+     "answer": 1,
+     "explanation": "Prix et rendement évoluent en sens inverse : une obligation existante à coupon fixe vaut moins quand les nouveaux titres rapportent plus."
+    },
+    {
+     "prompt": "Pourquoi faut-il attendre 42 jours pour déclarer la fin d'Ebola ?",
+     "options": [
+      "C'est la durée d'un traitement",
+      "Deux fois la période d'incubation maximale de 21 jours",
+      "C'est un délai administratif de l'ONU",
+      "C'est la durée de vie du virus dehors"
+     ],
+     "answer": 1,
+     "explanation": "Le critère de l'OMS est de 2 × 21 jours sans nouveau cas après le dernier cas confirmé."
+    },
+    {
+     "prompt": "Qui a couronné Charlemagne empereur en l'an 800 ?",
+     "options": [
+      "Grégoire le Grand",
+      "Léon III",
+      "Urbain II",
+      "Clovis"
+     ],
+     "answer": 1,
+     "explanation": "Le pape Léon III, à Rome, le jour de Noël de l'an 800."
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "items": [
     {
@@ -1537,130 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "À la COP 21 : objectif bien en dessous de 2 °C, si possible 1,5 °C."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "items": [
-    {
-     "cat": "Économie",
-     "title": "Inflation à 3,7 %, le Canada monte aussi ses taux",
-     "text": "Aux États-Unis, les prix à la consommation (CPI) baissent de 0,1 % en novembre grâce à l'essence, mais l'inflation reste à 3,7 % sur un an. L'inflation sous-jacente (PCE hors énergie et alimentation) atteint 3,3 %, son rythme le plus rapide depuis novembre 2023. La Banque du Canada relève son taux à 2,75 %, deuxième hausse d'affilée.",
-     "why": "L'inflation sous-jacente, sans énergie ni alimentation, montre la tendance de fond : c'est elle que les banques centrales regardent le plus.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Shutdown : dernier jour pour voter le budget",
-     "text": "Le Sénat a bloqué un grand plan de fin d'année (45 voix contre 50, il en fallait 60). La Chambre a adopté un budget provisoire jusqu'au 19 mars 2027 (344-74), qui doit encore passer au Sénat aujourd'hui. Sans loi signée avant minuit, l'État fédéral ferme samedi.",
-     "why": "La règle des 60 voix (« filibuster ») oblige la majorité à trouver des voix dans l'opposition.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Israël : la Knesset vote sur la fin de l'ère Netanyahou",
-     "text": "Les députés votent aujourd'hui sur le gouvernement de Gadi Eisenkot ; s'il est approuvé, il mettrait fin au mandat de Benyamin Netanyahou.",
-     "why": "Netanyahou est le Premier ministre resté le plus longtemps au pouvoir dans l'histoire d'Israël.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : Moscou revendique Orikhiv, Poutine en conférence",
-     "text": "Le chef d'état-major russe affirme avoir pris Orikhiv, ce que Kiev dément. Une frappe ukrainienne sur Taganrog aurait fait 8 morts. Vladimir Poutine tient aujourd'hui sa grande conférence de presse annuelle.",
-     "why": "Les revendications territoriales pèsent sur les négociations : chaque camp veut négocier en position de force.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
-    },
-    {
-     "cat": "Finance",
-     "title": "Nvidia publie enfin ses comptes",
-     "text": "Le groupe a déposé son rapport trimestriel en retard. L'acte d'accusation du 8 décembre vise trois hommes pour la contrebande de puces Nvidia vers la Chine, pour environ 2,5 milliards de dollars, mais il n'inculpe ni Nvidia ni Megaspeed. Jensen Huang est auditionné à huis clos aujourd'hui.",
-     "why": "Publier ses comptes rassure les marchés : un retard prolongé aurait pu entraîner des sanctions de la SEC.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Cyberattaques : l'aéroport de Singapour et 17 États américains touchés",
-     "text": "L'aéroport de Changi annonce le vol des données de 1,7 million de passagers. Aux États-Unis, des attaques utilisant l'IA ont visé les systèmes d'allocations chômage d'au moins 17 États.",
-     "why": "Les données personnelles valent cher : le RGPD impose aux entreprises européennes de signaler toute fuite sous 72 heures.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-10-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Corée du Sud : la présidente de la Cour suprême destituée par le Parlement",
-     "text": "Les députés votent sa destitution (169 contre 4) ; la Cour constitutionnelle décidera si elle quitte ses fonctions. Les critiques y voient une atteinte à l'indépendance de la justice.",
-     "why": "La séparation des pouvoirs suppose que le Parlement ne contrôle pas les juges.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-77"
-    }
-   ],
-   "history": [
-    {
-     "title": "11 décembre 1946 : création de l'UNICEF",
-     "text": "L'ONU crée un fonds d'urgence pour les enfants victimes de la Seconde Guerre mondiale."
-    },
-    {
-     "title": "11 décembre 1997 : adoption du protocole de Kyoto",
-     "text": "Premier accord international fixant aux pays industrialisés des objectifs chiffrés de réduction de leurs émissions de gaz à effet de serre."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "11 déc.",
-     "t": "Date limite du budget américain ; vote à la Knesset"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen (budget, prêt à l'Ukraine)"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    },
-    {
-     "date": "26 jan.",
-     "t": "TOEIC à Aix"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que mesure l'inflation « sous-jacente » (core) ?",
-     "options": [
-      "L'inflation de l'énergie seule",
-      "L'inflation hors énergie et alimentation",
-      "Les salaires",
-      "Le prix de l'immobilier"
-     ],
-     "answer": 1,
-     "explanation": "On retire les prix les plus volatils pour voir la tendance de fond."
-    },
-    {
-     "prompt": "Combien de voix faut-il au Sénat américain pour mettre fin à un « filibuster » ?",
-     "options": [
-      "50",
-      "51",
-      "60",
-      "67"
-     ],
-     "answer": 2,
-     "explanation": "60 sur 100 ; 67 est la majorité des deux tiers (traités, destitution)."
-    },
-    {
-     "prompt": "Quel accord climatique a été adopté le 11 décembre 1997 ?",
-     "options": [
-      "L'accord de Paris",
-      "Le protocole de Kyoto",
-      "Le protocole de Montréal",
-      "La COP 21"
-     ],
-     "answer": 1,
-     "explanation": "Kyoto (1997) ; l'accord de Paris date de 2015 (COP 21)."
     }
    ]
   }
