@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Finlande : l'objet abattu était sans doute un missile de croisière russe",
+     "text": "Le président Alexander Stubb juge « hautement probable » que l'objet abattu le 23 décembre soit un missile de croisière russe. Rien n'indique que la Finlande ait été visée délibérément.",
+     "why": "Un missile égaré sur le sol d'un membre de l'OTAN montre les risques d'escalade involontaire.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-25"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : la trêve de Noël tient globalement",
+     "text": "Le cessez-le-feu de 48 heures, première de trois trêves courtes négociées par Washington, tient malgré des accusations de violations. Les prochaines doivent couvrir le Nouvel An et le Noël orthodoxe (7 janvier). Paris, Berlin, Londres et l'UE réclament un cessez-le-feu complet.",
+     "why": "Les orthodoxes fêtent Noël le 7 janvier car ils suivent le calendrier julien.",
+     "source": "The Moderate Case",
+     "url": "https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Le Congrès échoue à voter la loi de défense, une première en 65 ans",
+     "text": "Les démocrates voulaient une clause pour mettre fin à la guerre avec l'Iran, les républicains ont refusé. Trump dit qu'il signera la loi sur les exportations de puces, et Pékin promet des contre-mesures.",
+     "why": "La NDAA (loi d'autorisation de défense) était votée chaque année depuis 1961 : c'est un marqueur de la polarisation américaine.",
+     "source": "The Moderate Case / Specterworks",
+     "url": "https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026"
+    },
+    {
+     "cat": "Économie",
+     "title": "Japon : budget record de 151 700 milliards de yens",
+     "text": "Le gouvernement approuve un projet de budget record pour l'exercice d'avril 2027, financé par 39 500 milliards de yens de nouvelles obligations d'État. Le Parlement doit encore le voter.",
+     "why": "Le Japon a l'une des dettes publiques les plus élevées du monde (plus de 200 % du PIB) : la hausse des taux de la BoJ alourdit la facture.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-25"
+    },
+    {
+     "cat": "Finance",
+     "title": "Taux immobiliers américains : 7,21 % sur 30 ans",
+     "text": "Le taux fixe moyen à 30 ans de Freddie Mac monte à 7,21 %, contre 7,15 % la semaine précédente.",
+     "why": "Les taux immobiliers suivent les taux longs (10 ans) : quand ils montent, l'accès à la propriété se réduit.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-25"
+    },
+    {
+     "cat": "Tech",
+     "title": "Message de Noël du pape Léon XIV : « réveil des consciences »",
+     "text": "Dans sa bénédiction Urbi et Orbi, le pape appelle à un réveil des consciences face aux progrès technologiques. Il évoque les enfants d'Ukraine et de Gaza et la faim au Soudan.",
+     "why": "Il a publié cette année « Magnifica Humanitas », un grand texte sur l'intelligence artificielle.",
+     "source": "The Moderate Case",
+     "url": "https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026"
+    }
+   ],
+   "history": [
+    {
+     "title": "26 décembre 1991 : dissolution officielle de l'URSS",
+     "text": "Le Soviet suprême vote la fin de l'Union soviétique, au lendemain de la démission de Gorbatchev."
+    },
+    {
+     "title": "26 décembre 1898 : annonce de la découverte du radium",
+     "text": "Pierre et Marie Curie présentent leur découverte à l'Académie des sciences."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "27 déc.",
+     "t": "Présidentielle en Serbie"
+    },
+    {
+     "date": "31 déc. - 1er jan.",
+     "t": "Trêve du Nouvel An en Ukraine"
+    },
+    {
+     "date": "7 jan.",
+     "t": "Noël orthodoxe"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Pourquoi les orthodoxes fêtent-ils Noël le 7 janvier ?",
+     "options": [
+      "Par tradition locale",
+      "Ils suivent le calendrier julien",
+      "À cause d'un décret de Pierre le Grand",
+      "Pour se distinguer de Rome"
+     ],
+     "answer": 1,
+     "explanation": "Le calendrier julien a 13 jours de retard sur le calendrier grégorien adopté en 1582."
+    },
+    {
+     "prompt": "Les taux de crédit immobilier américains suivent surtout…",
+     "options": [
+      "le taux directeur de la BCE",
+      "le rendement des obligations du Trésor à 10 ans",
+      "le prix du pétrole",
+      "le cours de l'or"
+     ],
+     "answer": 1,
+     "explanation": "Les prêts à 30 ans sont indexés en pratique sur les taux longs, notamment le rendement à 10 ans."
+    },
+    {
+     "prompt": "Que signifie « Urbi et Orbi » ?",
+     "options": [
+      "Pour la paix et la justice",
+      "À la ville et au monde",
+      "Au nom du Père",
+      "Pour Rome éternelle"
+     ],
+     "answer": 1,
+     "explanation": "La bénédiction est adressée « à la ville (Rome) et au monde »."
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "Ouvert en 1545, il répond à la Réforme protestante."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "Israël : Eisenkot remplace Netanyahou",
-     "text": "La Knesset a approuvé par 58 voix contre 50 (11 abstentions) le gouvernement minoritaire de Gadi Eisenkot, ancien chef de l'armée. Il s'appuie notamment sur le parti ultra-orthodoxe Judaïsme unifié de la Torah. Benyamin Netanyahou quitte le pouvoir après plus de 19 ans au total, un record en Israël. Eisenkot promet une commission d'enquête sur les failles du 7 octobre.",
-     "why": "Un gouvernement minoritaire est fragile : il dépend de l'abstention d'une partie de l'opposition pour chaque vote important.",
-     "source": "GV Wire (AP)",
-     "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
-    },
-    {
-     "cat": "Politique",
-     "title": "États-Unis : le shutdown est évité",
-     "text": "Le Sénat a voté (82-14) quelques heures avant minuit un budget provisoire qui finance la plupart des administrations jusqu'au 19 mars. Le grand paquet législatif et l'amendement limitant les frappes contre l'Iran ont été écartés. Le Congrès passe sous contrôle démocrate le 3 janvier.",
-     "why": "Un budget provisoire (continuing resolution) ne règle rien : il repousse simplement la négociation de trois mois.",
-     "source": "The Thursday Times",
-     "url": "https://thursdaytimes.com/2026/12/12/news/international/senate-passes-stopgap-bill-averting-us-government-shutdown/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Wall Street : pire séance depuis début novembre",
-     "text": "Jeudi, le Dow Jones a chuté de 3,13 %, le S&P 500 de 2,91 % et le Nasdaq de 3,03 %. Les 11 secteurs sont en baisse, et l'indice de la peur VIX bondit de 26,5 %, à 26,23. En cause : la hausse des taux de la Fed et les doutes sur le financement de l'IA. Nvidia perd 5,5 %, à 125,57 $.",
-     "why": "Le VIX mesure la volatilité attendue sur le S&P 500 : au-dessus de 20-25, les investisseurs sont nerveux.",
-     "source": "Meskerem (Reuters, Dow Jones)",
-     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "Inflation : 3,7 % sur un an en novembre",
-     "text": "Les prix ont baissé de 0,1 % sur le mois grâce à l'essence ; l'inflation sous-jacente est à 2,9 % sur un an, conforme aux attentes.",
-     "why": "Même avec une inflation qui ralentit, la Fed prévoit d'autres hausses : elle veut ramener durablement les prix vers 2 %.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ormuz : l'Iran menace les navires liés à Israël",
-     "text": "Téhéran annonce que les navires faisant escale dans des ports israéliens seront interdits du détroit d'Ormuz pendant 24 mois à partir de début 2027. La Chambre des représentants a voté une résolution pour limiter les pouvoirs de guerre de Trump contre l'Iran.",
-     "why": "Le transport maritime pourrait devoir choisir entre Israël et le Golfe : un risque pour les chaînes logistiques.",
-     "source": "Meskerem (Newsquawk)",
-     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Corne de l'Afrique : l'Érythrée mobilise",
-     "text": "La BBC décrit une mobilisation militaire de grande ampleur en Érythrée ; des combats sont signalés dans le Tigré. L'agence Fitch avertit qu'un nouveau conflit menacerait la reprise économique de l'Éthiopie.",
-     "why": "Les agences de notation intègrent le risque de guerre dans la note souveraine, ce qui renchérit l'emprunt d'un pays.",
-     "source": "Meskerem (BBC, Fitch)",
-     "url": "https://meskerem.net/morning-brief-friday-december-11-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "12 décembre 2015 : adoption de l'accord de Paris",
-     "text": "195 pays s'engagent à la COP 21 à limiter le réchauffement « bien en dessous » de 2 °C."
-    },
-    {
-     "title": "12 décembre 1901 : premier signal radio transatlantique",
-     "text": "Guglielmo Marconi capte à Terre-Neuve un message envoyé depuis la Cornouailles anglaise."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    },
-    {
-     "date": "3 jan.",
-     "t": "Le Congrès américain passe aux démocrates"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    },
-    {
-     "date": "19 mars",
-     "t": "Nouvelle échéance budgétaire américaine"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que mesure l'indice VIX ?",
-     "options": [
-      "Le cours de l'or",
-      "La volatilité attendue du S&P 500",
-      "Le taux de chômage",
-      "L'inflation"
-     ],
-     "answer": 1,
-     "explanation": "Surnommé « indice de la peur », il monte quand les investisseurs anticipent de fortes variations."
-    },
-    {
-     "prompt": "Jusqu'à quand le budget provisoire américain finance-t-il la plupart des administrations ?",
-     "options": [
-      "31 décembre 2026",
-      "19 mars 2027",
-      "30 septembre 2027",
-      "3 janvier 2027"
-     ],
-     "answer": 1,
-     "explanation": "Le 19 mars ; quelques postes (anciens combattants, Congrès) sont financés jusqu'au 30 septembre."
-    },
-    {
-     "prompt": "Quel accord climatique a été adopté le 12 décembre 2015 ?",
-     "options": [
-      "Le protocole de Kyoto",
-      "L'accord de Paris",
-      "Le Pacte vert européen",
-      "L'accord de Glasgow"
-     ],
-     "answer": 1,
-     "explanation": "À la COP 21 : objectif bien en dessous de 2 °C, si possible 1,5 °C."
     }
    ]
   }
