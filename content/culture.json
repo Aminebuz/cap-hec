@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Kiev frappée juste après la fin de la trêve de Noël",
+     "text": "Des missiles touchent la capitale environ une heure après la fin du cessez-le-feu de 48 heures : un mort, 13 hospitalisés et des coupures d'eau. Moscou avait refusé de prolonger la trêve. Les prochaines pauses sont prévues du 31/12 au 2/01 et du 6 au 8/01.",
+     "why": "Des trêves courtes servent souvent de test de confiance avant une négociation plus large.",
+     "source": "Specterworks / Meskerem",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-26"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Wall Street : deuxième semaine de hausse, le Dow au-dessus de 50 000",
+     "text": "Sur cette semaine raccourcie, le S&P 500 prend 1,8 % (7 430 points) et le Dow 1,9 % (50 539). La prolongation de la trêve commerciale avec la Chine a soutenu la séance du 24 décembre.",
+     "why": "Le « rallye du Père Noël » désigne la tendance des marchés à monter entre la fin décembre et début janvier.",
+     "source": "Specterworks / Meskerem",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-26"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Soudan–Éthiopie : Khartoum parle de « déclaration de guerre »",
+     "text": "Le Soudan accuse l'Éthiopie d'agir via les paramilitaires des FSR (RSF) et ferme le poste-frontière de Gallabat–Metema ; Addis-Abeba dément. Le Conseil de sécurité se réunit le 28 décembre à la demande du Soudan.",
+     "why": "La Corne de l'Afrique concentre plusieurs conflits (Soudan, Tigré, Érythrée) qui risquent de se rejoindre.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-saturday-december-26-2026/"
+    },
+    {
+     "cat": "Économie",
+     "title": "La Chine va encadrer ses capacités dans le solaire et les batteries",
+     "text": "Pékin prévoit de réguler en 2027 la production de panneaux solaires et de batteries lithium, sans quota précis annoncé.",
+     "why": "La surcapacité chinoise fait baisser les prix mondiaux et alimente les accusations de dumping de l'UE et des États-Unis.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-26"
+    },
+    {
+     "cat": "Tech",
+     "title": "Cybersécurité : Nexi et Coinbase touchés",
+     "text": "Le groupe européen de paiement Nexi signale une fuite de données de cartes liée à environ 42 000 transactions. Coinbase dit avoir corrigé une faille exploitée pour voler un peu de trésorerie, sans toucher aux fonds des clients.",
+     "why": "Le règlement européen DORA impose depuis 2025 aux acteurs financiers des règles strictes de résilience numérique.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-26"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Corée du Sud : vers un sous-marin à propulsion nucléaire",
+     "text": "Le président Lee Jae-myung annonce le lancement prochain du projet, sous réserve d'un accord avec Washington sur le combustible nucléaire.",
+     "why": "Le traité de non-prolifération et les accords avec les États-Unis encadrent strictement l'usage du combustible nucléaire par Séoul.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-saturday-december-26-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "27 décembre 1831 : départ de Darwin sur le Beagle",
+     "text": "Ce voyage de cinq ans nourrit sa théorie de l'évolution par la sélection naturelle."
+    },
+    {
+     "title": "27 décembre 1945 : création du FMI et de la Banque mondiale",
+     "text": "Les accords de Bretton Woods entrent en vigueur avec la signature de 29 pays."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "28 déc.",
+     "t": "Conseil de sécurité de l'ONU sur le Soudan"
+    },
+    {
+     "date": "31 déc. - 2 jan.",
+     "t": "Trêve du Nouvel An en Ukraine"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quelles institutions sont nées des accords de Bretton Woods ?",
+     "options": [
+      "L'ONU et l'OTAN",
+      "Le FMI et la Banque mondiale",
+      "L'OMC et l'OCDE",
+      "La BCE et la BRI"
+     ],
+     "answer": 1,
+     "explanation": "Les accords signés en 1944 créent le FMI et la BIRD (Banque mondiale), en vigueur fin 1945 ; l'OMC date de 1995."
+    },
+    {
+     "prompt": "Qu'impose le règlement européen DORA ?",
+     "options": [
+      "Des règles de concurrence aux Gafam",
+      "Des exigences de résilience numérique aux acteurs financiers",
+      "Un plafond des frais bancaires",
+      "La protection des données personnelles"
+     ],
+     "answer": 1,
+     "explanation": "DORA (Digital Operational Resilience Act) s'applique depuis janvier 2025 ; la protection des données relève du RGPD."
+    },
+    {
+     "prompt": "Que désigne le « rallye du Père Noël » ?",
+     "options": [
+      "Une course caritative à Wall Street",
+      "La tendance haussière des marchés en fin d'année",
+      "Les soldes des distributeurs",
+      "Une hausse du prix des jouets"
+     ],
+     "answer": 1,
+     "explanation": "Les dernières séances de décembre et les premières de janvier sont historiquement souvent positives."
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "Négociés à Dayton (Ohio), signés à Paris le 14 décembre 1995."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "Broadcom : des résultats records grâce à l'IA",
-     "text": "Chiffre d'affaires trimestriel de 35,44 milliards de dollars (+97 %), dont 22,3 milliards liés aux puces d'IA (+245 %). Le groupe relève sa prévision 2027 de revenus IA à 125 milliards, augmente son dividende de 11 % et lance un rachat d'actions de 20 milliards. L'action bondit de 8,7 %.",
-     "why": "Rachat d'actions et hausse du dividende sont deux façons de rendre du cash aux actionnaires : un classique d'oral en finance d'entreprise.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Pétrole au plus bas depuis août",
-     "text": "Le Brent a perdu 5,41 $ à 84,77 $ et le WTI 4,71 $ à 77,20 $. Après la chute de jeudi (S&P 500 -2,9 %), Wall Street rebondit vendredi, portée par les semi-conducteurs (Nasdaq 100 +1,3 %).",
-     "why": "Un pétrole moins cher fait baisser l'inflation, ce qui peut freiner les futures hausses de taux.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : trêves de fêtes et échange de 3 404 prisonniers",
-     "text": "Donald Trump annonce que Vladimir Poutine accepte deux trêves (31 décembre-2 janvier et 6-8 janvier) et un échange de 1 702 prisonniers de chaque côté ; Volodymyr Zelensky soutient ces propositions. La veille, des frappes russes sur deux bus à Zaporijia ont fait au moins 25 morts, et une voiture piégée a tué un général à Kiev.",
-     "why": "Les trêves ponctuelles servent souvent de test de confiance avant de vraies négociations.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "G20 de Miami : Xi Jinping face à Trump",
-     "text": "Le sommet a lieu les 14 et 15 décembre au golf Trump National Doral. Au programme : IA, armes nucléaires et droits de douane. Trump dit vouloir prolonger la trêve commerciale avec la Chine, qui expire en janvier.",
-     "why": "Une trêve tarifaire entre les deux premières économies du monde pèse sur toutes les chaînes d'approvisionnement.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Iran : la Chambre veut encadrer les pouvoirs de guerre de Trump",
-     "text": "Les députés adoptent de justesse (213 voix contre 208) une résolution non contraignante demandant l'arrêt des hostilités avec l'Iran sans autorisation du Congrès.",
-     "why": "La Constitution américaine donne au Congrès le pouvoir de déclarer la guerre, mais les présidents l'ont souvent contourné.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Data centers IA : un chantier suspendu faute de financement",
-     "text": "Nscale, soutenu par Nvidia, met en pause un site en Virginie-Occidentale le temps de trouver des fonds. La nouvelle a contribué à la chute des valeurs de puces jeudi.",
-     "why": "Les data centers d'IA coûtent des milliards : leur financement par la dette devient un risque surveillé par les marchés.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "13 décembre 1545 : ouverture du concile de Trente",
-     "text": "L'Église catholique lance la Contre-Réforme en réponse au protestantisme."
-    },
-    {
-     "title": "13 décembre 2003 : capture de Saddam Hussein",
-     "text": "L'ancien dictateur irakien est retrouvé caché près de Tikrit par l'armée américaine."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "14-15 déc.",
-     "t": "Sommet du G20 à Miami"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    },
-    {
-     "date": "31 déc.",
-     "t": "Début de la trêve des fêtes en Ukraine"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel est l'effet d'un rachat d'actions sur le bénéfice par action (BPA), à bénéfice égal ?",
-     "options": [
-      "Il baisse",
-      "Il augmente",
-      "Il ne change pas",
-      "Il devient négatif"
-     ],
-     "answer": 1,
-     "explanation": "Moins d'actions en circulation : le même bénéfice est réparti sur moins de titres."
-    },
-    {
-     "prompt": "Où se tient le sommet du G20 de décembre 2026 ?",
-     "options": [
-      "Pékin",
-      "Miami",
-      "Johannesburg",
-      "Paris"
-     ],
-     "answer": 1,
-     "explanation": "Au Trump National Doral, à Miami, les 14 et 15 décembre."
-    },
-    {
-     "prompt": "Quel concile a lancé la Contre-Réforme catholique ?",
-     "options": [
-      "Vatican II",
-      "Le concile de Trente",
-      "Le concile de Nicée",
-      "Le concile de Constance"
-     ],
-     "answer": 1,
-     "explanation": "Ouvert en 1545, il répond à la Réforme protestante."
     }
    ]
   }
