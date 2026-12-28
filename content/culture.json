@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "cat": "Économie",
+     "title": "États-Unis : la confiance des ménages chute de 10 points",
+     "text": "L'indice du Conference Board pour décembre tombe à 92,2, contre 102,4 en novembre. Pourtant, les dépenses de consommation de novembre progressent de 0,3 % après inflation.",
+     "why": "Il existe deux grands baromètres du moral des ménages américains : le Conference Board, plus sensible à l'emploi, et l'Université du Michigan, plus sensible aux prix.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-27-week"
+    },
+    {
+     "cat": "Économie",
+     "title": "Immobilier neuf américain : ventes en baisse de 26 % sur un an",
+     "text": "Les ventes de logements neufs de novembre tombent à 562 000 en rythme annuel. Les inscriptions au chômage restent basses, à 181 000.",
+     "why": "Avec un crédit à 30 ans au-dessus de 7 %, l'immobilier est le secteur le plus sensible à la hausse des taux.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-27-week"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Riyad touchée par des débris de missile",
+     "text": "Les débris d'un missile intercepté tuent deux femmes et font 24 blessés dans la capitale saoudienne. Riyad accuse les Houthis, qui revendiquent des frappes sur des centrales électriques.",
+     "why": "Le conflit au Yémen oppose depuis 2015 une coalition menée par l'Arabie saoudite aux Houthis, soutenus par l'Iran.",
+     "source": "Specterworks / Morning Star",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-27-week"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Tchad : 56 soldats tués par Boko Haram",
+     "text": "Une attaque contre une patrouille dans la région du lac Tchad fait aussi 145 blessés. L'armée affirme avoir tué plus de 200 assaillants.",
+     "why": "Le bassin du lac Tchad, partagé entre quatre pays (Tchad, Nigeria, Niger, Cameroun), est un foyer jihadiste majeur.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-december-27"
+    },
+    {
+     "cat": "Tech",
+     "title": "SK hynix lance en avance la production de mémoire HBM4E",
+     "text": "Le sud-coréen démarre avant le calendrier prévu la production de masse de sa mémoire à huit couches, indispensable aux puces d'IA.",
+     "why": "La HBM (mémoire à haute bande passante) est un goulot d'étranglement de l'IA, dominé par SK hynix, Samsung et Micron.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-27-week"
+    },
+    {
+     "cat": "Économie",
+     "title": "BYD attaque le design du Defender de Jaguar Land Rover",
+     "text": "Le constructeur chinois demande à un tribunal britannique d'annuler les droits de JLR sur le design du Defender, alors que les marques chinoises progressent au Royaume-Uni.",
+     "why": "La propriété intellectuelle devient un terrain de bataille entre constructeurs européens et chinois.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-27-week"
+    }
+   ],
+   "history": [
+    {
+     "title": "28 décembre 1895 : première projection publique des frères Lumière",
+     "text": "Au Salon indien du Grand Café, à Paris, ils projettent dix films : c'est la naissance du cinéma."
+    },
+    {
+     "title": "28 décembre 1065 : consécration de l'abbaye de Westminster",
+     "text": "L'église d'Édouard le Confesseur devient le lieu des couronnements anglais."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "31 déc. - 2 jan.",
+     "t": "Trêve du Nouvel An en Ukraine"
+    },
+    {
+     "date": "1er jan.",
+     "t": "Bonne année ! 🎆"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Où a eu lieu la première projection publique payante des frères Lumière ?",
+     "options": [
+      "À l'Opéra Garnier",
+      "Au Grand Café, à Paris",
+      "À Lyon, dans leur usine",
+      "À l'Exposition universelle"
+     ],
+     "answer": 1,
+     "explanation": "Le 28 décembre 1895, au Salon indien du Grand Café, boulevard des Capucines."
+    },
+    {
+     "prompt": "Pourquoi la HBM est-elle stratégique pour l'IA ?",
+     "options": [
+      "Elle remplace les processeurs",
+      "Elle fournit très vite d'énormes volumes de données aux GPU",
+      "Elle réduit la consommation des écrans",
+      "Elle sert au stockage longue durée"
+     ],
+     "answer": 1,
+     "explanation": "La mémoire empilée à haute bande passante alimente les GPU d'entraînement ; elle est souvent le facteur limitant."
+    },
+    {
+     "prompt": "Quels pays bordent le lac Tchad ?",
+     "options": [
+      "Tchad, Soudan, Libye, Niger",
+      "Tchad, Nigeria, Niger, Cameroun",
+      "Tchad, Mali, Niger, Burkina Faso",
+      "Tchad, Centrafrique, Cameroun, Gabon"
+     ],
+     "answer": 1,
+     "explanation": "Le lac Tchad est partagé entre le Tchad, le Nigeria, le Niger et le Cameroun."
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "items": [
     {
@@ -1545,122 +1661,6 @@
      ],
      "answer": 1,
      "explanation": "Ratifié en 1791, il garantit notamment les libertés d'expression et de religion."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "items": [
-    {
-     "cat": "Politique",
-     "title": "Belgique : le gouvernement De Wever tombe sur le budget",
-     "text": "Le Premier ministre Bart De Wever a démissionné : sa coalition de cinq partis n'a pas réussi à s'entendre sur le budget 2027. Le roi a accepté la démission, et le gouvernement ne gère plus que les affaires courantes.",
-     "why": "Comme en France, le vote du budget est le moment où les coalitions fragiles se brisent : sans budget, l'État fonctionne au ralenti.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-13-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Serbie : explosions meurtrières dans une usine d'explosifs",
-     "text": "Les explosions de l'usine Prva Iskra, à Barič près de Belgrade, ont fait 13 morts et plus de 1 700 blessés. La Serbie décrète trois jours de deuil ; les autorités n'excluent pas un sabotage.",
-     "why": "Les usines de munitions européennes tournent à plein depuis la guerre en Ukraine : leur sécurité devient un enjeu stratégique.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-13-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "G20 de Miami : dîner Trump-Xi mardi",
-     "text": "Donald Trump recevra Xi Jinping pour un dîner restreint à la fin du sommet. Il doit aussi signer un accord commercial avec le Vietnam. La veille, il a signé le budget provisoire qui évite le shutdown jusqu'au 19 mars.",
-     "why": "Le Vietnam profite du découplage sino-américain : de nombreuses usines y ont été déplacées depuis la Chine.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-13-2026/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Wall Street : une semaine dans le rouge",
-     "text": "Sur la semaine, le Dow Jones perd 3,5 %, le S&P 500 environ 3,1 % et le Nasdaq 2,5 %, plombés par la hausse des taux de la Fed et les doutes sur le financement de l'IA. Nvidia (127,53 $) a touché son plus bas sur un an vendredi matin. Oracle et Micron publient leurs résultats cette semaine.",
-     "why": "Quand les taux montent, les valeurs de croissance (tech, IA) sont les plus touchées, car leur valeur dépend de profits lointains.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-13-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Les Houthis visent le pétrole saoudien",
-     "text": "Les rebelles yéménites revendiquent cinq opérations contre l'Arabie saoudite, dont le port de Djeddah et une station de pompage de l'oléoduc Est-Ouest.",
-     "why": "Cet oléoduc permet à Riyad d'exporter par la mer Rouge en contournant Ormuz : le viser menace cette alternative.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-13-2026/"
-    },
-    {
-     "cat": "Planète",
-     "title": "Éthiopie : la sécheresse frappe le Tigré",
-     "text": "Environ 1,2 million de personnes ont besoin d'aide alimentaire dans 14 districts du Tigré, dont sept n'ont encore rien reçu ; des décès liés à la sécheresse sont signalés.",
-     "why": "Sécheresse et conflit se renforcent : les tensions avec l'Érythrée compliquent l'acheminement de l'aide.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-sunday-december-13-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "14 décembre 1911 : Amundsen atteint le pôle Sud",
-     "text": "L'explorateur norvégien devance de cinq semaines l'expédition britannique de Robert Scott."
-    },
-    {
-     "title": "14 décembre 1995 : signature des accords de Dayton à Paris",
-     "text": "Ils mettent fin à la guerre de Bosnie-Herzégovine (1992-1995)."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "14-15 déc.",
-     "t": "Sommet du G20 à Miami"
-    },
-    {
-     "date": "Cette semaine",
-     "t": "Résultats d'Oracle et de Micron"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Pourquoi le vote du budget fait-il souvent tomber les gouvernements de coalition ?",
-     "options": [
-      "Parce qu'il est voté à l'unanimité",
-      "Parce qu'il oblige à trancher sur les impôts et les dépenses, où les partis s'opposent",
-      "Parce que le roi doit le signer",
-      "Parce qu'il est voté tous les 5 ans"
-     ],
-     "answer": 1,
-     "explanation": "Le budget traduit les choix politiques en chiffres : c'est là que les désaccords deviennent impossibles à masquer."
-    },
-    {
-     "prompt": "Qui a atteint le pôle Sud le premier, en 1911 ?",
-     "options": [
-      "Robert Scott",
-      "Roald Amundsen",
-      "Ernest Shackleton",
-      "Paul-Émile Victor"
-     ],
-     "answer": 1,
-     "explanation": "Amundsen, le 14 décembre 1911 ; Scott arrive cinq semaines plus tard."
-    },
-    {
-     "prompt": "Quels accords ont mis fin à la guerre de Bosnie ?",
-     "options": [
-      "Les accords d'Oslo",
-      "Les accords de Dayton",
-      "Les accords de Minsk",
-      "Les accords d'Évian"
-     ],
-     "answer": 1,
-     "explanation": "Négociés à Dayton (Ohio), signés à Paris le 14 décembre 1995."
     }
    ]
   }
