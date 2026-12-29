@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Frappe américaine sur un chantier naval à La Havane",
+     "text": "Des avions américains frappent un chantier naval militaire. Trump dit l'avoir détruit et met en garde contre toute riposte ; Cuba parle d'un blessé et d'un petit incendie et nie fabriquer des armes offensives. Des responsables américains évoquent une opération limitée.",
+     "why": "C'est la première frappe américaine sur Cuba depuis la crise des missiles de 1962, quand le monde a frôlé la guerre nucléaire.",
+     "source": "Specterworks / Everything Briefing",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-28-week"
+    },
+    {
+     "cat": "Tech",
+     "title": "Puces : la loi deviendra loi sans signature de Trump",
+     "text": "Trump ne signera pas l'Export Controls Modernization Act mais n'y mettra pas son veto : le texte devrait entrer en vigueur vers le 1er janvier. Les livraisons d'une puce concernée vers la Chine ne pourront pas dépasser la moitié des volumes livrés aux États-Unis.",
+     "why": "Aux États-Unis, une loi non signée au bout de 10 jours (hors dimanches) devient loi si le Congrès siège encore.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-28-week"
+    },
+    {
+     "cat": "Finance",
+     "title": "La Fed a relevé ses taux à 4-4,25 %, compte rendu le 30 décembre",
+     "text": "Le FOMC a voté à l'unanimité (12-0) le 9 décembre une hausse d'un quart de point. Le compte rendu (« minutes ») est publié mercredi.",
+     "why": "Les minutes révèlent les débats internes de la Fed et donnent des indices sur ses prochaines décisions.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-28-week"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Le yen au plus bas depuis cinq mois",
+     "text": "La devise japonaise recule face au dollar malgré les hausses de taux de la BoJ, sans intervention confirmée de Tokyo.",
+     "why": "L'écart de taux avec les États-Unis reste large : les capitaux vont vers le dollar, mieux rémunéré (stratégie de « carry trade »).",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-28-week"
+    },
+    {
+     "cat": "Politique",
+     "title": "Serbie : un nouveau venu revendique la présidentielle",
+     "text": "Le candidat Saičić, novice en politique, revendique la victoire, dans un contexte de crise après l'explosion de l'usine de munitions.",
+     "why": "La Serbie, candidate à l'UE, oscille entre Bruxelles et Moscou : son nouveau président pèsera sur cet équilibre.",
+     "source": "Everything Briefing",
+     "url": "https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "ONU : le mandat de Guterres s'achève, les États-Unis prennent la présidence du G7",
+     "text": "Le second mandat d'António Guterres expire jeudi, sans successeur désigné. Les États-Unis prennent la présidence tournante du G7 le 1er janvier.",
+     "why": "Le G7 réunit les États-Unis, le Japon, l'Allemagne, la France, le Royaume-Uni, l'Italie et le Canada ; l'UE y est associée.",
+     "source": "Everything Briefing",
+     "url": "https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays"
+    }
+   ],
+   "history": [
+    {
+     "title": "29 décembre 1959 : conférence de Richard Feynman sur les nanotechnologies",
+     "text": "« There's Plenty of Room at the Bottom » imagine de manipuler la matière atome par atome."
+    },
+    {
+     "title": "29 décembre 1989 : Václav Havel élu président",
+     "text": "Le dramaturge dissident devient président de la Tchécoslovaquie après la révolution de Velours."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "30 déc.",
+     "t": "Minutes de la Fed"
+    },
+    {
+     "date": "31 déc.",
+     "t": "Fin du mandat de Guterres ; PMI chinois"
+    },
+    {
+     "date": "1er jan.",
+     "t": "Présidence américaine du G7"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "En quelle année a eu lieu la crise des missiles de Cuba ?",
+     "options": [
+      "1959",
+      "1962",
+      "1968",
+      "1973"
+     ],
+     "answer": 1,
+     "explanation": "En octobre 1962, l'URSS installe des missiles à Cuba ; la crise se règle par leur retrait contre celui de missiles américains en Turquie."
+    },
+    {
+     "prompt": "Qu'est-ce que le « carry trade » ?",
+     "options": [
+      "Acheter de l'or en période de crise",
+      "Emprunter dans une devise à taux bas pour placer dans une devise à taux élevé",
+      "Vendre à découvert des actions",
+      "Couvrir un risque de change"
+     ],
+     "answer": 1,
+     "explanation": "On emprunte en yens à bas taux pour placer en dollars mieux rémunérés, ce qui pèse sur le yen."
+    },
+    {
+     "prompt": "Lequel de ces pays n'est PAS membre du G7 ?",
+     "options": [
+      "Le Canada",
+      "La Chine",
+      "L'Italie",
+      "Le Japon"
+     ],
+     "answer": 1,
+     "explanation": "Le G7 : États-Unis, Japon, Allemagne, France, Royaume-Uni, Italie, Canada. La Chine est membre du G20."
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "items": [
     {
@@ -1537,130 +1653,6 @@
      ],
      "answer": 1,
      "explanation": "Protestation contre les taxes britanniques (« no taxation without representation »)."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "items": [
-    {
-     "cat": "Géopolitique",
-     "title": "G20 de Miami : sommet sous tension",
-     "text": "Xi Jinping est présent en personne ; Vladimir Poutine intervient en vidéo. L'Afrique du Sud n'est pas invitée et le prince héritier saoudien a annulé sa venue à cause des combats avec les Houthis. Donald Trump signe un accord commercial avec le Vietnam. Le Royaume-Uni prendra la présidence du G20 l'an prochain.",
-     "why": "Le G20 représente environ 85 % du PIB mondial : c'est le principal forum de coordination économique entre grandes puissances.",
-     "source": "US News America / Just Security",
-     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
-    },
-    {
-     "cat": "Finance",
-     "title": "BP vend ses actifs de mer du Nord",
-     "text": "Le groupe pétrolier cède son activité britannique en mer du Nord à Serica Energy pour un montant pouvant atteindre 3,6 milliards de dollars.",
-     "why": "Céder des actifs matures permet de réduire la dette et de recentrer l'entreprise : une opération de cession classique en finance d'entreprise.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Rebond attendu, ventes au détail aujourd'hui",
-     "text": "Après une semaine noire (Dow -3,5 %), les contrats à terme remontent lundi ; le Nikkei japonais gagne 1,9 %. Le taux à 10 ans américain est proche de 4,90 %. Oracle publie ses résultats lundi soir, les ventes au détail de novembre tombent mardi et Micron publie jeudi.",
-     "why": "Les ventes au détail mesurent la consommation, moteur d'environ 70 % du PIB américain.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
-    },
-    {
-     "cat": "Planète",
-     "title": "Chine : séisme meurtrier dans le Gansu",
-     "text": "Un tremblement de terre de magnitude 5,8 a fait au moins 61 morts et plus de 90 blessés ; plus de 6 300 maisons sont endommagées.",
-     "why": "Les bâtiments ruraux, peu résistants, expliquent un bilan lourd pour un séisme de magnitude moyenne.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Espagne : Puigdemont rentre à Barcelone",
-     "text": "L'ancien président catalan revient après neuf ans d'exil, la Cour suprême ayant jugé qu'il pouvait rentrer sans être arrêté.",
-     "why": "Ce retour intervient alors que la droite (PP-Vox) vient de gagner les législatives : la question catalane revient au centre du jeu.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Israël : commission d'enquête sur le 7 octobre",
-     "text": "Le gouvernement de Gadi Eisenkot vote une enquête d'État sur les failles ayant mené à l'attaque du 7 octobre 2023. Des milliers de partisans de la droite manifestent à Tel-Aviv contre le nouveau gouvernement.",
-     "why": "Netanyahou avait toujours refusé une commission d'enquête d'État, plus indépendante qu'une enquête gouvernementale.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "Panne mondiale chez Meta",
-     "text": "Instagram, Facebook et WhatsApp ont été inaccessibles dans le monde entier dimanche soir ; les services sont revenus lundi matin.",
-     "why": "Quand quelques plateformes concentrent la communication de milliards de personnes, chaque panne devient un risque systémique.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-monday-december-14-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "15 décembre 1791 : ratification du Bill of Rights",
-     "text": "Les dix premiers amendements de la Constitution américaine (liberté d'expression, de religion…) entrent en vigueur."
-    },
-    {
-     "title": "15 décembre 1840 : retour des cendres de Napoléon",
-     "text": "Le corps de l'Empereur, ramené de Sainte-Hélène, est inhumé aux Invalides, à Paris."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "15 déc.",
-     "t": "Fin du G20 ; ventes au détail américaines"
-    },
-    {
-     "date": "17 déc.",
-     "t": "Résultats de Micron"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel pays prendra la présidence du G20 après les États-Unis ?",
-     "options": [
-      "La Chine",
-      "Le Royaume-Uni",
-      "L'Afrique du Sud",
-      "Le Brésil"
-     ],
-     "answer": 1,
-     "explanation": "La présidence tourne chaque année ; après les États-Unis (2026), c'est le Royaume-Uni."
-    },
-    {
-     "prompt": "Pourquoi une entreprise cède-t-elle souvent des actifs « matures » ?",
-     "options": [
-      "Pour augmenter sa dette",
-      "Pour se recentrer et réduire sa dette",
-      "Pour payer moins d'impôts uniquement",
-      "Pour quitter la Bourse"
-     ],
-     "answer": 1,
-     "explanation": "La cession rapporte du cash, qui sert à désendetter ou à investir dans les activités jugées plus stratégiques."
-    },
-    {
-     "prompt": "Que contient le Bill of Rights américain ?",
-     "options": [
-      "La déclaration d'indépendance",
-      "Les 10 premiers amendements de la Constitution",
-      "Le traité de Paris de 1783",
-      "La création de la Fed"
-     ],
-     "answer": 1,
-     "explanation": "Ratifié en 1791, il garantit notamment les libertés d'expression et de religion."
     }
    ]
   }
