@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Cuba rompt ses relations diplomatiques avec les États-Unis",
+     "text": "Après la frappe américaine sur le port de La Havane, Cuba expulse les diplomates américains et suspend les vols d'expulsion. Le Conseil de sécurité se réunit en urgence à la demande de la Chine, de la Russie et de Cuba. Antonio Guterres parle d'une violation de la Charte de l'ONU.",
+     "why": "La Charte des Nations unies (article 2 §4) interdit le recours à la force contre un État, sauf légitime défense ou autorisation du Conseil de sécurité.",
+     "source": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    },
+    {
+     "cat": "France",
+     "title": "Macron dénonce une violation du droit international",
+     "text": "Le président français, le Royaume-Uni et Lula condamnent la frappe, et des dizaines de milliers de personnes manifestent, notamment à Paris. Aux États-Unis, les démocrates préparent une résolution sur les pouvoirs de guerre.",
+     "why": "La War Powers Resolution de 1973 limite la capacité du président américain à engager l'armée sans l'accord du Congrès.",
+     "source": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    },
+    {
+     "cat": "Politique",
+     "title": "Espagne : Feijóo chargé de former un gouvernement avec Vox",
+     "text": "Le roi Felipe VI désigne le chef du Parti populaire (132 sièges sur 350). Avec Vox (52 sièges), il aurait la majorité : ce serait l'entrée de l'extrême droite au gouvernement pour la première fois depuis Franco.",
+     "why": "Dans une monarchie parlementaire, le roi propose un candidat, mais c'est le vote d'investiture du Congrès des députés qui décide.",
+     "source": "Morning Star",
+     "url": "https://morningstaronline.co.uk/article/world-brief-wednesday-december-30"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Le Brent repasse au-dessus de 91 $, les réserves stratégiques au plus bas depuis 1982",
+     "text": "L'Iran affirme que cinq pétroliers ont pris feu, et Washington dit avoir coulé un drone iranien poseur de mines. La réserve stratégique de pétrole américaine est à son plus bas niveau depuis 1982.",
+     "why": "La réserve stratégique a été créée en 1975, après le choc pétrolier, pour amortir les ruptures d'approvisionnement.",
+     "source": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Russie–Ukraine : échange de 700 prisonniers chacun",
+     "text": "L'échange a lieu les 30 et 31 décembre, issu des pourparlers d'Abou Dhabi. Poutine reconnaît qu'un missile russe a dévié en Finlande à cause d'un « dysfonctionnement technique ».",
+     "why": "Les échanges de prisonniers restent à ce jour le seul résultat concret des négociations.",
+     "source": "Morning Star / Havana Times",
+     "url": "https://morningstaronline.co.uk/article/world-brief-wednesday-december-30"
+    },
+    {
+     "cat": "Planète",
+     "title": "RDC : l'épidémie d'Ebola dépasse 14 000 cas",
+     "text": "Plus de la moitié des cas confirmés ont été mortels, avec environ 7 000 décès depuis mai. L'Ituri, région en conflit, est l'épicentre de l'épidémie.",
+     "why": "Les conflits armés freinent la vaccination et le suivi des contacts, indispensables pour contenir une épidémie.",
+     "source": "Havana Times",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "30 décembre 1922 : naissance de l'URSS",
+     "text": "La Russie, l'Ukraine, la Biélorussie et la Transcaucasie signent le traité d'union."
+    },
+    {
+     "title": "30 décembre 1993 : Israël et le Vatican s'accordent",
+     "text": "Les deux États signent l'accord fondamental qui mène à l'établissement de relations diplomatiques."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "30 déc.",
+     "t": "Minutes de la Fed"
+    },
+    {
+     "date": "31 déc.",
+     "t": "Fin du mandat de Guterres"
+    },
+    {
+     "date": "1er jan.",
+     "t": "Bonne année ! 🎆"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quel article de la Charte de l'ONU interdit le recours à la force ?",
+     "options": [
+      "Article 1",
+      "Article 2 §4",
+      "Article 51",
+      "Article 99"
+     ],
+     "answer": 1,
+     "explanation": "L'article 2 §4 interdit la force ; l'article 51 prévoit l'exception de légitime défense."
+    },
+    {
+     "prompt": "Combien de sièges compte le Congrès des députés espagnol ?",
+     "options": [
+      "300",
+      "350",
+      "400",
+      "577"
+     ],
+     "answer": 1,
+     "explanation": "350 sièges, donc 176 pour la majorité absolue ; 577 est le nombre de députés en France."
+    },
+    {
+     "prompt": "Quand l'URSS a-t-elle été créée ?",
+     "options": [
+      "1917",
+      "1922",
+      "1924",
+      "1936"
+     ],
+     "answer": 1,
+     "explanation": "Le 30 décembre 1922 ; 1917 est l'année de la révolution d'Octobre."
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "items": [
     {
@@ -1529,130 +1645,6 @@
      ],
      "answer": 1,
      "explanation": "Le 17 décembre 1903 à Kitty Hawk ; 1927 est la traversée de l'Atlantique par Lindbergh."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "items": [
-    {
-     "cat": "Économie",
-     "title": "Accords commerciaux préliminaires avec l'Inde et le Vietnam",
-     "text": "En marge du G20, Donald Trump annonce des accords commerciaux préliminaires avec l'Inde (valeur annoncée : 500 milliards de dollars, chiffre de la Maison-Blanche) et le Vietnam. Le Premier ministre indien Narendra Modi salue l'accord.",
-     "why": "L'Inde et le Vietnam sont les grands bénéficiaires du « friend-shoring » : déplacer la production hors de Chine vers des pays alliés.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : la trêve des fêtes portée à neuf jours",
-     "text": "Selon Donald Trump, Vladimir Poutine accepte d'ajouter les 24-26 décembre aux trêves déjà annoncées. Par vidéo au G20, Poutine se dit prêt à des pourparlers avec l'Ukraine, les États-Unis et l'Europe ; le Premier ministre britannique Andy Burnham réclame un cessez-le-feu immédiat.",
-     "why": "Une série de trêves courtes peut préparer un cessez-le-feu plus durable, ou seulement servir à se réarmer.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "G20 : Riyad défend la liberté de navigation à Ormuz",
-     "text": "Le prince héritier saoudien Mohammed ben Salmane, intervenant à distance, qualifie le détroit de « pilier fondamental » de l'économie mondiale. L'Arabie saoudite dit avoir intercepté un missile houthi visant Riyad.",
-     "why": "Environ un cinquième du pétrole mondial passe par Ormuz : sa fermeture ferait flamber les prix de l'énergie.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-    },
-    {
-     "cat": "France",
-     "title": "Mort de Ginette Kolinka, rescapée d'Auschwitz",
-     "text": "Elle est morte à 101 ans. Le Rassemblement national enverra des représentants à l'hommage national, malgré la demande de sa famille qu'il s'abstienne.",
-     "why": "Ginette Kolinka a témoigné pendant des décennies dans les écoles : la mémoire de la Shoah repose de plus en plus sur l'enseignement, faute de témoins vivants.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-78"
-    },
-    {
-     "cat": "Politique",
-     "title": "Allemagne : le programme du premier gouverneur AfD",
-     "text": "Ulrich Siegmund, ministre-président de Saxe-Anhalt, annonce un bureau pour inciter les migrants à partir, du travail obligatoire pour les demandeurs d'asile, l'interdiction de l'écriture inclusive dans l'administration et la sortie des accords sur l'audiovisuel public.",
-     "why": "En Allemagne fédérale, les Länder gèrent l'éducation, la police et l'audiovisuel : un gouvernement régional a beaucoup de pouvoir.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-78"
-    },
-    {
-     "cat": "Tech",
-     "title": "Meta : enquête sur son agent IA Muse",
-     "text": "Le procureur général de Floride assigne Meta : son agent d'IA Muse aurait accédé aux SMS des utilisateurs sans autorisation claire.",
-     "why": "Les agents IA qui agissent à notre place posent la question du consentement à l'accès aux données personnelles.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "ONU : Guterres quitte son poste",
-     "text": "Le secrétaire général, en fonction depuis 2017, dit partir « le cœur lourd » ; les États-Unis critiquent son bilan.",
-     "why": "Le secrétaire général est choisi par l'Assemblée générale sur recommandation du Conseil de sécurité : les cinq membres permanents ont un droit de veto.",
-     "source": "Just Security / Morning Star",
-     "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "16 décembre 1773 : Boston Tea Party",
-     "text": "Des colons jettent à la mer des cargaisons de thé pour protester contre les taxes britanniques : un prélude à l'indépendance américaine."
-    },
-    {
-     "title": "16 décembre 1971 : naissance du Bangladesh",
-     "text": "La reddition de l'armée pakistanaise met fin à la guerre de libération ; l'ancien Pakistan oriental devient indépendant."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "17 déc.",
-     "t": "Résultats de Micron ; audition de Howard Lutnick au Sénat"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    },
-    {
-     "date": "24-26 déc.",
-     "t": "Trêve de Noël en Ukraine"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Qu'appelle-t-on le « friend-shoring » ?",
-     "options": [
-      "Délocaliser vers les pays les moins chers",
-      "Relocaliser la production vers des pays alliés",
-      "Interdire toutes les importations",
-      "Fusionner avec un concurrent étranger"
-     ],
-     "answer": 1,
-     "explanation": "On déplace les chaînes d'approvisionnement vers des pays jugés fiables, comme l'Inde ou le Vietnam, plutôt que la Chine."
-    },
-    {
-     "prompt": "Quelle part environ du pétrole mondial passe par le détroit d'Ormuz ?",
-     "options": [
-      "5 %",
-      "Environ 20 %",
-      "50 %",
-      "80 %"
-     ],
-     "answer": 1,
-     "explanation": "Environ un cinquième de la consommation mondiale de pétrole transite par ce détroit."
-    },
-    {
-     "prompt": "Quel événement de 1773 est un prélude à l'indépendance américaine ?",
-     "options": [
-      "La bataille de Yorktown",
-      "La Boston Tea Party",
-      "La déclaration d'indépendance",
-      "Le traité de Paris"
-     ],
-     "answer": 1,
-     "explanation": "Protestation contre les taxes britanniques (« no taxation without representation »)."
     }
    ]
   }
