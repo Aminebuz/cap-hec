@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "cat": "France",
+     "title": "Suez toujours touchée par une cyberattaque",
+     "text": "Le portail clients et l'application nationale de Suez restent hors ligne depuis l'attaque du 24 décembre ; le groupe assure que les réseaux d'eau fonctionnent normalement. En Allemagne, Phoenix Contact a lui aussi été visé.",
+     "why": "La directive européenne NIS2 renforce depuis 2024 les obligations de cybersécurité des opérateurs essentiels comme l'eau ou l'énergie.",
+     "source": "The Verardo Group",
+     "url": "https://theverardogroup.substack.com/p/tvg-daily-brief-30-dec-2026"
+    },
+    {
+     "cat": "Tech",
+     "title": "Google : du code de Gemini volé",
+     "text": "Un intrus a copié du code de versions de test de Gemini les 24 et 25 décembre. Google affirme qu'aucune donnée d'utilisateur n'a été touchée, et l'action Alphabet recule de 1,6 %.",
+     "why": "Une entreprise cotée aux États-Unis doit signaler un incident important via un formulaire 8-K à la SEC.",
+     "source": "Specterworks / The Verardo Group",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-30"
+    },
+    {
+     "cat": "Finance",
+     "title": "Les marchés anticipent au moins deux hausses de la Fed en 2027",
+     "text": "Les projections de la Fed donnent un taux médian de 4,6 % fin 2027, contre 4-4,25 % aujourd'hui. Une enquête auprès de 488 directeurs financiers prévoit une hausse médiane des prix de 4 % en 2027.",
+     "why": "Les anticipations d'inflation des entreprises poussent la banque centrale à rester ferme.",
+     "source": "Specterworks / The Verardo Group",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2026-12-30"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Le pétrole recule, les stocks américains gonflent",
+     "text": "Le Brent baisse de 1,4 % à 88,12 $, après une hausse de 8,5 millions de barils des stocks américains selon l'API.",
+     "why": "Des stocks qui montent signalent une offre supérieure à la demande, donc une pression à la baisse sur les prix.",
+     "source": "The Verardo Group",
+     "url": "https://theverardogroup.substack.com/p/tvg-daily-brief-30-dec-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Houthis : ultimatum sur les ports saoudiens, Séoul vers Ormuz",
+     "text": "Les Houthis exigent l'évacuation de sept ports saoudiens de la mer Rouge, et un pétrolier est touché à la raffinerie de Jizan. Le Parlement sud-coréen élargit la zone d'action de son unité navale vers Ormuz, ce que critique l'Iran.",
+     "why": "Les pays importateurs d'Asie dépendent fortement du pétrole du Golfe : la sécurité maritime les concerne directement.",
+     "source": "The Verardo Group",
+     "url": "https://theverardogroup.substack.com/p/tvg-daily-brief-30-dec-2026"
+    },
+    {
+     "cat": "Économie",
+     "title": "Indonésie : une taxe de 60 % fait chuter les minières",
+     "text": "Un décret impose un prélèvement de 60 % sur certains bénéfices des entreprises, et les valeurs minières chutent de plus de 3 %.",
+     "why": "L'Indonésie est le premier producteur mondial de nickel, essentiel aux batteries : sa politique fiscale pèse sur toute la filière.",
+     "source": "The Verardo Group",
+     "url": "https://theverardogroup.substack.com/p/tvg-daily-brief-30-dec-2026"
+    }
+   ],
+   "history": [
+    {
+     "title": "31 décembre 1999 : le Panama récupère son canal",
+     "text": "Les États-Unis transfèrent le contrôle du canal au Panama, comme prévu par les traités Torrijos-Carter de 1977."
+    },
+    {
+     "title": "31 décembre 1600 : création de la Compagnie anglaise des Indes orientales",
+     "text": "Élisabeth Ire lui accorde une charte royale : c'est l'ancêtre des grandes sociétés par actions."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "31 déc.",
+     "t": "Réveillon 🎉 ; fin du mandat de Guterres"
+    },
+    {
+     "date": "1er jan.",
+     "t": "Présidence américaine du G7"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quels traités ont prévu le transfert du canal de Panama ?",
+     "options": [
+      "Les traités de Versailles",
+      "Les traités Torrijos-Carter",
+      "Les accords de Camp David",
+      "Le traité Hay-Bunau-Varilla"
+     ],
+     "answer": 1,
+     "explanation": "Signés en 1977 par Omar Torrijos et Jimmy Carter ; le traité Hay-Bunau-Varilla (1903) avait au contraire donné la zone aux États-Unis."
+    },
+    {
+     "prompt": "Qu'est-ce qu'un formulaire 8-K ?",
+     "options": [
+      "Une déclaration d'impôts",
+      "Un rapport à la SEC sur un événement important",
+      "Un bilan annuel",
+      "Une demande d'introduction en Bourse"
+     ],
+     "answer": 1,
+     "explanation": "Le 8-K signale à la SEC un événement important ; le rapport annuel est le 10-K."
+    },
+    {
+     "prompt": "Quel pays est le premier producteur mondial de nickel ?",
+     "options": [
+      "La Russie",
+      "L'Indonésie",
+      "Le Canada",
+      "L'Australie"
+     ],
+     "answer": 1,
+     "explanation": "L'Indonésie domine très largement la production mondiale grâce à ses gisements de latérite."
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "items": [
     {
@@ -1521,130 +1637,6 @@
      ],
      "answer": 1,
      "explanation": "Le 13e amendement (1865) ; le 19e accorde le droit de vote aux femmes (1920)."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "items": [
-    {
-     "cat": "Marchés",
-     "title": "Le Dow Jones efface ses gains de 2026",
-     "text": "Cinquième baisse d'affilée : le Dow perd 1,62 % (47 713 points) et le S&P 500 1,30 %, à son plus bas depuis avril. Nvidia recule encore (119,22 $), tandis qu'Oracle bondit de près de 10 % après ses résultats.",
-     "why": "Une même journée peut punir un secteur et récompenser une entreprise : les résultats trimestriels restent le moteur des cours individuels.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-16-2026/"
-    },
-    {
-     "cat": "Finance",
-     "title": "Inflation à la production : une hausse en janvier quasi certaine",
-     "text": "Les prix à la production hors énergie et alimentation (PPI) progressent de 0,4 % en novembre, deux fois plus que prévu. John Williams (Fed de New York) note que l'inflation des services ne baisse plus. Les marchés voient à 80 % une nouvelle hausse de taux en janvier.",
-     "why": "Le PPI mesure les prix payés par les entreprises : il annonce souvent l'inflation qui arrivera ensuite chez les consommateurs.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-16-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Fin du G20 : la déclaration de Doral ignore l'Ukraine",
-     "text": "Le texte final ne mentionne pas l'Ukraine et le Brésil ne l'a pas signé. Le dîner Trump-Xi n'a débouché ni sur une prolongation de la trêve commerciale ni sur un accord sur l'IA.",
-     "why": "Une déclaration finale de sommet reflète le plus petit dénominateur commun : ce qui manque compte autant que ce qui y figure.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-16-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Ukraine : premier échange de prisonniers, frappes sur Kiev",
-     "text": "1 000 prisonniers ont été échangés en Biélorussie, première étape d'un échange de 3 404. Le même jour, un missile balistique russe a tué au moins 7 personnes à Kiev. Zelensky se dit prêt à se retirer si cela mettait fin à la guerre.",
-     "why": "Les échanges de prisonniers sont souvent la première mesure de confiance avant des négociations plus larges.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "Argentine : Washington prolonge son filet de sécurité",
-     "text": "Les États-Unis renouvellent une ligne d'échange de devises (swap) de 20 milliards de dollars avec l'Argentine jusqu'à la présidentielle de 2027 ; le FMI débloque environ 900 millions.",
-     "why": "Un swap de devises permet à une banque centrale d'obtenir des dollars en cas de crise : c'est une assurance contre l'effondrement du peso.",
-     "source": "US News America / Just Security",
-     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-16-2026/"
-    },
-    {
-     "cat": "Planète",
-     "title": "RDC : Ebola a fait plus de 6 600 morts",
-     "text": "13 278 cas confirmés et 6 635 décès au 13 décembre, soit une létalité de 50 %. Plus de 60 % des morts surviennent hors des centres de soins ; l'OMS alerte sur l'insécurité qui freine la riposte.",
-     "why": "Les épidémies prospèrent là où les conflits empêchent l'accès aux soins.",
-     "source": "US News America",
-     "url": "https://usnewsamerica.com/the-morning-briefing-wednesday-december-16-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "200 millions de dollars de puces Nvidia volées retrouvées",
-     "text": "La police a récupéré en Californie du Sud un stock de puces Nvidia volées. OpenAI propose de créer une agence fédérale de l'IA et un équivalent international.",
-     "why": "Les puces d'IA sont devenues si précieuses qu'elles attirent le crime organisé, comme l'or ou les médicaments.",
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "17 décembre 1903 : premier vol des frères Wright",
-     "text": "À Kitty Hawk (Caroline du Nord), le Flyer vole 12 secondes : c'est la naissance de l'aviation motorisée."
-    },
-    {
-     "title": "17 décembre 1819 : naissance de la Grande Colombie",
-     "text": "Simón Bolívar proclame la république regroupant les actuels Venezuela, Colombie, Équateur et Panama."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "17 déc.",
-     "t": "Résultats de Micron"
-    },
-    {
-     "date": "17-18 déc.",
-     "t": "Sommet européen"
-    },
-    {
-     "date": "24-26 déc.",
-     "t": "Trêve de Noël en Ukraine"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que mesure le PPI ?",
-     "options": [
-      "Les prix à la consommation",
-      "Les prix à la production payés par les entreprises",
-      "Le prix des logements",
-      "Les salaires"
-     ],
-     "answer": 1,
-     "explanation": "Le Producer Price Index anticipe souvent l'évolution du CPI (prix à la consommation)."
-    },
-    {
-     "prompt": "À quoi sert une ligne de swap de devises entre banques centrales ?",
-     "options": [
-      "À fixer les taux d'intérêt",
-      "À fournir des devises (souvent des dollars) en cas de crise",
-      "À imprimer de la monnaie",
-      "À rembourser la dette publique"
-     ],
-     "answer": 1,
-     "explanation": "C'est un filet de sécurité contre les crises de liquidité en devises."
-    },
-    {
-     "prompt": "En quelle année les frères Wright ont-ils effectué le premier vol motorisé ?",
-     "options": [
-      "1890",
-      "1903",
-      "1914",
-      "1927"
-     ],
-     "answer": 1,
-     "explanation": "Le 17 décembre 1903 à Kitty Hawk ; 1927 est la traversée de l'Atlantique par Lindbergh."
     }
    ]
   }
