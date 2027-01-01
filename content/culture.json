@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "cat": "Finance",
+     "title": "Minutes de la Fed : de nouvelles hausses de taux probables en 2027",
+     "text": "Lors de la réunion des 8 et 9 décembre, une nette majorité des responsables ont jugé d'autres hausses nécessaires, car l'inflation reste élevée. Mercredi, Wall Street a reculé (Dow -1 % à 49 962 points).",
+     "why": "Les marchés réagissent au ton des minutes : un discours « faucon » (hawkish) annonce des taux plus hauts, ce qui pèse sur les actions.",
+     "source": "The Standard / Meskerem",
+     "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Ukraine : trêve du Nouvel An et pourparlers en janvier",
+     "text": "Moscou et Kiev échangent encore 350 prisonniers chacun. La trêve court du 31 décembre au 2 janvier. Un conseiller du Kremlin évoque de nouveaux pourparlers coordonnés par les États-Unis en janvier, après un appel entre Poutine et Trump.",
+     "why": "Les trêves courtes et les échanges de prisonniers servent de mesures de confiance avant une négociation de fond.",
+     "source": "The Standard / Meskerem",
+     "url": "https://meskerem.net/morning-brief-thursday-december-31-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Cuba : le renseignement américain contredit Trump",
+     "text": "Selon trois sources citées par Reuters, le renseignement américain ne confirme pas que Cuba développe des missiles capables d'atteindre les États-Unis. Díaz-Canel assure que les drones montrés par Washington ne menaçaient pas le pays.",
+     "why": "La justification d'une frappe préventive repose sur la réalité de la menace : c'est un enjeu clé en droit international.",
+     "source": "Meskerem (Reuters) / The Standard",
+     "url": "https://meskerem.net/morning-brief-thursday-december-31-2026/"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Corée du Nord : la Chine, priorité de Pyongyang en 2027",
+     "text": "Kim Jong-un fait des relations avec Pékin sa priorité diplomatique, quelques jours après avoir appelé à renforcer ses forces nucléaires.",
+     "why": "La Chine est de loin le premier partenaire commercial de la Corée du Nord et son principal soutien face aux sanctions.",
+     "source": "The Standard",
+     "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+    },
+    {
+     "cat": "Politique",
+     "title": "Grèce : le gouvernement refuse que ses ministres témoignent sur les écoutes",
+     "text": "Athènes invoque la sécurité nationale dans le procès du scandale des écoutes téléphoniques, à quelques mois des législatives.",
+     "why": "L'affaire, qui visait des journalistes et des opposants, a relancé en Europe le débat sur les logiciels espions comme Predator.",
+     "source": "The Standard",
+     "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Ormuz : l'Iran dit que sept pétroliers ont heurté des mines",
+     "text": "Reuters n'a pas pu vérifier l'information. Les contrats à terme américains reculent d'environ 0,4 % avec la hausse du pétrole.",
+     "why": "Chaque incident dans le détroit fait monter la prime de risque sur le pétrole.",
+     "source": "Meskerem",
+     "url": "https://meskerem.net/morning-brief-thursday-december-31-2026/"
+    }
+   ],
+   "history": [
+    {
+     "title": "1er janvier 1999 : naissance de l'euro",
+     "text": "La monnaie unique est lancée dans 11 pays, d'abord sous forme scripturale ; les billets arrivent le 1er janvier 2002."
+    },
+    {
+     "title": "1er janvier 1958 : entrée en vigueur du traité de Rome",
+     "text": "La Communauté économique européenne (CEE) naît avec six pays fondateurs."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "2 jan.",
+     "t": "Fin de la trêve du Nouvel An en Ukraine"
+    },
+    {
+     "date": "6-8 jan.",
+     "t": "Trêve du Noël orthodoxe"
+    },
+    {
+     "date": "8 jan.",
+     "t": "Ton dossier Sciences Po complet"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Dans combien de pays l'euro a-t-il été lancé en 1999 ?",
+     "options": [
+      "6",
+      "11",
+      "12",
+      "15"
+     ],
+     "answer": 1,
+     "explanation": "11 pays en 1999 ; la Grèce a rejoint la zone en 2001, d'où 12 pays lors de l'arrivée des billets en 2002."
+    },
+    {
+     "prompt": "Que veut dire « hawkish » pour une banque centrale ?",
+     "options": [
+      "Favorable à une baisse des taux",
+      "Favorable à un resserrement monétaire",
+      "Neutre",
+      "Favorable aux achats d'actifs"
+     ],
+     "answer": 1,
+     "explanation": "« Hawkish » (faucon) : priorité à la lutte contre l'inflation, donc des taux plus hauts ; « dovish » (colombe) : l'inverse."
+    },
+    {
+     "prompt": "Combien de pays ont fondé la CEE en 1957 ?",
+     "options": [
+      "4",
+      "6",
+      "9",
+      "12"
+     ],
+     "answer": 1,
+     "explanation": "France, Allemagne de l'Ouest, Italie, Belgique, Pays-Bas et Luxembourg."
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "items": [
     {
@@ -1513,130 +1629,6 @@
      ],
      "answer": 1,
      "explanation": "De la meilleure à la moins bonne : Caa1 > Caa2 > Caa3 > Ca > C. Toutes sont en catégorie spéculative."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "La BCE relève ses taux pour la 3e fois cette année",
-     "text": "D'après Open Chronicle, la Banque centrale européenne monte ses taux de 0,25 point face à une inflation tirée par l'énergie. Pablo Hernández de Cos serait confirmé comme prochain président de la BCE. La Banque d'Angleterre, elle, maintient son taux à 4 %.",
-     "why": "Comme la Fed, la BCE privilégie la lutte contre l'inflation : le crédit devient plus cher pour les ménages et les entreprises en zone euro.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/12/17/global-news-brief-december-17-2026/"
-    },
-    {
-     "cat": "Économie",
-     "title": "L'UE et l'Inde signent un accord de libre-échange",
-     "text": "Signé à Bruxelles, l'accord concerne environ 2 milliards de personnes. Il supprime ou réduit les droits de douane sur 96,6 % des exportations européennes vers l'Inde.",
-     "why": "Après le Mercosur, l'UE diversifie ses partenaires commerciaux pour moins dépendre des États-Unis et de la Chine.",
-     "source": "Meskerem (Commission européenne, France 24)",
-     "url": "https://meskerem.net/morning-brief-thursday-december-17-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Sommet européen : nouvelles sanctions, l'Ukraine avance vers l'UE",
-     "text": "Les dirigeants ouvrent les derniers chapitres de négociation d'adhésion de l'Ukraine, la Hongrie et la Slovaquie ayant levé leur veto. Un 22e paquet de sanctions vise les réseaux financiers, l'industrie de défense et les cryptomonnaies russes.",
-     "why": "L'adhésion à l'UE se négocie par chapitres (« clusters ») : les ouvrir tous est une étape clé, même si l'entrée prendra des années.",
-     "source": "Meskerem / Open Chronicle",
-     "url": "https://meskerem.net/morning-brief-thursday-december-17-2026/"
-    },
-    {
-     "cat": "France",
-     "title": "Réseaux sociaux interdits aux moins de 15 ans",
-     "text": "La France dépose un projet de loi révisé pour restreindre l'accès des moins de 15 ans aux réseaux sociaux. Des manifestations nationales sont prévues le 19 décembre.",
-     "why": "Le droit européen (DSA) encadre les plateformes : une loi nationale doit être compatible avec les règles de l'UE.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/12/17/global-news-brief-december-17-2026/"
-    },
-    {
-     "cat": "Tech",
-     "title": "L'UE inflige environ 1,9 milliard d'euros d'amende à TikTok",
-     "text": "La sanction viserait le « design addictif » de l'application, selon Open Chronicle.",
-     "why": "Le Digital Services Act permet des amendes allant jusqu'à 6 % du chiffre d'affaires mondial d'une plateforme.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/12/17/global-news-brief-december-17-2026/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Ormuz : nouveaux pétroliers touchés, Wall Street rebondit",
-     "text": "L'Iran affirme que quatre pétroliers ont heurté des mines ; un tanker a coulé au large de Djibouti, et le pétrole gagne environ 2 %. Les actions remontent mercredi (S&P 500 +1,17 %) : Nvidia profite d'informations sur un financement d'Anthropic destiné à acheter ses puces.",
-     "why": "Les marchés réagissent en même temps aux risques géopolitiques (pétrole) et aux nouvelles d'entreprises (IA).",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-thursday-december-17-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Philippines : Sara Duterte destituée",
-     "text": "Le Sénat philippin a démis la vice-présidente, qui contestait un procès pour enrichissement inexpliqué.",
-     "why": "La destitution pourrait l'empêcher de se présenter à la présidentielle de 2028.",
-     "source": "Open Chronicle",
-     "url": "https://openchronicle.org/2026/12/17/global-news-brief-december-17-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "18 décembre 1865 : abolition de l'esclavage aux États-Unis",
-     "text": "Le 13e amendement de la Constitution, qui interdit l'esclavage, est officiellement proclamé."
-    },
-    {
-     "title": "18 décembre 2022 : l'Argentine championne du monde",
-     "text": "Elle bat la France aux tirs au but en finale de la Coupe du monde au Qatar."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "19 déc.",
-     "t": "Manifestations nationales en France"
-    },
-    {
-     "date": "24-26 déc.",
-     "t": "Trêve de Noël en Ukraine"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    },
-    {
-     "date": "26 jan.",
-     "t": "TOEIC à Aix"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Quel est l'objectif principal de la BCE ?",
-     "options": [
-      "Le plein emploi",
-      "La stabilité des prix (inflation proche de 2 %)",
-      "Un euro fort",
-      "Financer les États"
-     ],
-     "answer": 1,
-     "explanation": "Contrairement à la Fed (double mandat emploi + prix), la BCE a pour mandat principal la stabilité des prix."
-    },
-    {
-     "prompt": "Quelle amende maximale le Digital Services Act européen prévoit-il ?",
-     "options": [
-      "1 % du CA mondial",
-      "6 % du CA mondial",
-      "10 % du CA européen",
-      "Un montant fixe de 1 milliard"
-     ],
-     "answer": 1,
-     "explanation": "Jusqu'à 6 % du chiffre d'affaires mondial annuel."
-    },
-    {
-     "prompt": "Quel amendement a aboli l'esclavage aux États-Unis ?",
-     "options": [
-      "Le 1er",
-      "Le 13e",
-      "Le 19e",
-      "Le 21e"
-     ],
-     "answer": 1,
-     "explanation": "Le 13e amendement (1865) ; le 19e accorde le droit de vote aux femmes (1920)."
     }
    ]
   }
