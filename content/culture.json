@@ -1,6 +1,122 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "cat": "Géopolitique",
+     "title": "Les États-Unis et Israël reprennent leurs frappes sur l'Iran",
+     "text": "Le 1er janvier, Trump confirme une attaque « par missiles, avions et drones », et Israël annonce la reprise de ses frappes. Des explosions sont signalées dans une douzaine de villes, dont Téhéran, Ispahan et Mashhad. Aucun bilan officiel n'est connu et l'Iran tire des missiles sur Israël.",
+     "why": "La reprise de la guerre fait peser un risque majeur sur le détroit d'Ormuz et donc sur le prix de l'énergie en Europe.",
+     "source": "Middle East Forum / Specterworks",
+     "url": "https://www.meforum.org/mef-reports/flash-brief-u-s-and-israeli-strikes-on-iran-january-1-2027"
+    },
+    {
+     "cat": "Économie",
+     "title": "Droits de douane à 35 % sur les voitures canadiennes",
+     "text": "La Maison-Blanche relève ses droits de douane de 25 % à 35 % sur les véhicules et pièces auto canadiens ; pour les produits conformes à l'accord USMCA, seule la part non américaine est taxée. Le Premier ministre Mark Carney y voit une violation de l'accord.",
+     "why": "L'USMCA (ex-ALENA) organise le commerce entre les États-Unis, le Canada et le Mexique ; l'automobile y est très intégrée.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2027-01-01"
+    },
+    {
+     "cat": "Tech",
+     "title": "New York : entrée en vigueur du RAISE Act sur l'IA",
+     "text": "Depuis le 1er janvier, les développeurs d'IA de pointe doivent signaler tout incident de sécurité critique sous 72 heures, et sous 24 heures en cas de danger de mort imminent. Ils doivent aussi publier des rapports de transparence.",
+     "why": "En Europe, l'AI Act impose déjà des obligations comparables aux modèles d'IA à usage général.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2027-01-01"
+    },
+    {
+     "cat": "Finance",
+     "title": "Europe : au moins 18 banques limitent leurs services en ligne",
+     "text": "Dans six pays, des banques ont restreint certains services après des intrusions ou par précaution ; le néerlandais ASN Bank suspend l'ouverture de comptes aux nouveaux clients.",
+     "why": "Le règlement DORA oblige les banques européennes à tester leur résilience et à signaler les incidents graves.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2027-01-01"
+    },
+    {
+     "cat": "Marchés",
+     "title": "Wall Street finit 2026 en baisse, le pétrole monte",
+     "text": "Le 31 décembre, le S&P 500 perd 65 points à 7 265 et le Nasdaq 237 points à 24 493. Le pétrole grimpe sur les rumeurs de frappes contre l'Iran.",
+     "why": "En cas de tension géopolitique, les investisseurs délaissent les actions pour des valeurs refuges et le pétrole.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2027-01-01"
+    },
+    {
+     "cat": "Géopolitique",
+     "title": "Taïwan répond à Trump",
+     "text": "Le président Lai Ching-te rejette l'idée avancée par Trump que Taïwan ferait partie de la Chine, en rappelant les investissements de TSMC aux États-Unis.",
+     "why": "TSMC produit la grande majorité des puces les plus avancées du monde : c'est le « bouclier de silicium » de Taïwan.",
+     "source": "Specterworks",
+     "url": "https://specterworks.substack.com/p/the-morning-brief-2027-01-01"
+    }
+   ],
+   "history": [
+    {
+     "title": "2 janvier 1959 : Fidel Castro entre à Santiago de Cuba",
+     "text": "Au lendemain de la fuite de Batista, la révolution cubaine triomphe."
+    },
+    {
+     "title": "2 janvier 1492 : chute de Grenade",
+     "text": "Le dernier royaume musulman de la péninsule Ibérique se rend aux Rois catholiques : c'est la fin de la Reconquista."
+    }
+   ],
+   "agenda": [
+    {
+     "date": "6-8 jan.",
+     "t": "Trêve du Noël orthodoxe en Ukraine"
+    },
+    {
+     "date": "8 jan.",
+     "t": "⚠️ Ton dossier Sciences Po complet (J-6)"
+    },
+    {
+     "date": "14 jan.",
+     "t": "Ouverture des candidatures Dauphine"
+    },
+    {
+     "date": "26 jan.",
+     "t": "TOEIC à Aix"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Quels pays composent l'accord USMCA ?",
+     "options": [
+      "États-Unis, Canada, Royaume-Uni",
+      "États-Unis, Canada, Mexique",
+      "États-Unis, Mexique, Brésil",
+      "Canada, Mexique, Cuba"
+     ],
+     "answer": 1,
+     "explanation": "L'USMCA (ACEUM en français) a remplacé l'ALENA en 2020."
+    },
+    {
+     "prompt": "Que désigne le « bouclier de silicium » de Taïwan ?",
+     "options": [
+      "Un système antimissile",
+      "Sa domination des puces avancées, qui dissuade une attaque",
+      "Une barrière douanière",
+      "Un satellite militaire"
+     ],
+     "answer": 1,
+     "explanation": "Une attaque contre Taïwan bloquerait TSMC et l'économie mondiale : cela protège indirectement l'île."
+    },
+    {
+     "prompt": "En quelle année Grenade est-elle tombée ?",
+     "options": [
+      "1453",
+      "1492",
+      "1515",
+      "1571"
+     ],
+     "answer": 1,
+     "explanation": "Le 2 janvier 1492, l'année même du premier voyage de Christophe Colomb."
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "items": [
     {
@@ -1513,122 +1629,6 @@
      ],
      "answer": 1,
      "explanation": "Macao était portugais ; Hong Kong, britannique, avait été rétrocédé en 1997."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "items": [
-    {
-     "cat": "Finance",
-     "title": "La Banque du Japon porte son taux à 1,5 %, un record depuis 31 ans",
-     "text": "La BoJ relève son taux de 25 points de base (7 voix contre 2). Le même jour, la BCE monte à 2,75 % et la Banque d'Angleterre reste à 4 %.",
-     "why": "Le Japon a longtemps eu des taux nuls ou négatifs : chaque hausse peut renforcer le yen et pousser des capitaux japonais à rentrer au pays.",
-     "source": "Meskerem (Reuters)",
-     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
-    },
-    {
-     "cat": "Marchés",
-     "title": "Wall Street s'envole, Nvidia bondit de près de 12 %",
-     "text": "Jeudi, le S&P 500 gagne 3,19 % et le Nasdaq 4,14 % ; Nvidia clôture à 137,77 $. Vendredi matin, les contrats à terme reculent, Micron perd 5,4 % après ses résultats. C'est aussi un jour de « triple witching ».",
-     "why": "Triple witching : options sur actions, options sur indices et contrats à terme sur indices expirent le même jour, ce qui gonfle les volumes et la volatilité.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "L'Iran frappe au moins huit pétroliers en une journée",
-     "text": "C'est un record depuis le début de la guerre, en février. Le Brent est autour de 89,5 $ et prend environ 5 % sur la semaine.",
-     "why": "Une hausse durable du pétrole alimente l'inflation : c'est l'une des raisons des hausses de taux en Europe.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
-    },
-    {
-     "cat": "Politique",
-     "title": "Fichiers Epstein : premier veto de Trump renversé",
-     "text": "La Chambre (415-5) puis le Sénat (98-1) passent outre son veto. La loi qui force la publication de nouveaux documents entre en vigueur.",
-     "why": "Aux États-Unis, il faut une majorité des deux tiers dans chaque chambre pour renverser un veto présidentiel : c'est rare.",
-     "source": "Meskerem (Reuters) / Morning Star",
-     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
-    },
-    {
-     "cat": "Géopolitique",
-     "title": "Le Japon adopte une nouvelle stratégie de sécurité nationale",
-     "text": "Le gouvernement prévoit plus de 66 300 milliards de yens (environ 321 milliards de livres) sur cinq ans pour l'armée et l'industrie de défense.",
-     "why": "La Constitution pacifiste japonaise (article 9) rend ce réarmement très débattu dans le pays.",
-     "source": "Morning Star",
-     "url": "https://morningstaronline.co.uk/article/world-brief-december-18"
-    },
-    {
-     "cat": "Économie",
-     "title": "Moody's relève la note de l'Éthiopie",
-     "text": "La note passe de Caa3 à Caa1, avec perspective positive, après l'accord des créanciers sur la restructuration d'une euro-obligation de 1 milliard de dollars.",
-     "why": "Une restructuration de dette réussie peut faire remonter la note d'un pays, ce qui réduit son coût d'emprunt futur.",
-     "source": "Meskerem",
-     "url": "https://meskerem.net/morning-brief-friday-december-18-2026/"
-    }
-   ],
-   "history": [
-    {
-     "title": "19 décembre 1932 : premier service international de la BBC",
-     "text": "Le BBC Empire Service, ancêtre de BBC World Service, commence à émettre."
-    },
-    {
-     "title": "19 décembre 1997 : sortie de Titanic",
-     "text": "Le film de James Cameron sort aux États-Unis et devient un record mondial au box-office."
-    }
-   ],
-   "agenda": [
-    {
-     "date": "21 déc.",
-     "t": "Semaine du partiel de Quantitative methods"
-    },
-    {
-     "date": "25 déc.",
-     "t": "Noël"
-    },
-    {
-     "date": "8 jan.",
-     "t": "Ton dossier Sciences Po complet"
-    },
-    {
-     "date": "26 jan.",
-     "t": "TOEIC à Aix"
-    }
-   ],
-   "quiz": [
-    {
-     "prompt": "Que désigne le « triple witching » ?",
-     "options": [
-      "Trois hausses de taux d'affilée",
-      "L'expiration simultanée de trois types de dérivés",
-      "Trois krachs en une semaine",
-      "La clôture de trois Bourses mondiales"
-     ],
-     "answer": 1,
-     "explanation": "Options sur actions, options sur indices et futures sur indices expirent le même jour (3e vendredi de mars, juin, septembre, décembre)."
-    },
-    {
-     "prompt": "Quelle majorité faut-il au Congrès américain pour renverser un veto ?",
-     "options": [
-      "La majorité simple",
-      "Les deux tiers dans chaque chambre",
-      "Les trois quarts du Sénat seulement",
-      "L'unanimité"
-     ],
-     "answer": 1,
-     "explanation": "Il faut les deux tiers de la Chambre et du Sénat (article I de la Constitution)."
-    },
-    {
-     "prompt": "Chez Moody's, quelle note est la plus élevée ?",
-     "options": [
-      "Caa3",
-      "Caa1",
-      "Ca",
-      "C"
-     ],
-     "answer": 1,
-     "explanation": "De la meilleure à la moins bonne : Caa1 > Caa2 > Caa3 > Ca > C. Toutes sont en catégorie spéculative."
     }
    ]
   }
